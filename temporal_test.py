@@ -83,7 +83,7 @@ def load(tm, quick, hold=("etree",)):
         ok = d["src_sr"] >= 44100
         rows.append({k: v[ok] for k, v in d.items() if getattr(v, "ndim", 0) and len(v) == len(ok)})
     keys = [k for k in ["fp0", "fp1", "tstd0", "tstd1", "tco0", "tco1", "shape0", "shape1", "stereo", "sharp0",
-                        "sharp1", "sources", "groups", "origin"] if k not in SKIP]
+                        "sharp1", "spacing0", "spacing1", "sources", "groups", "origin"] if k not in SKIP]
     d = {k: np.concatenate([r[k] for r in rows]) for k in keys}
     d["sources"], d["origin"] = d["sources"].astype(str), d["origin"].astype(str)
     held = {}

@@ -1271,6 +1271,40 @@ not more than 1 point worse on never-seen families (with bank).
 values. The averaged model is kept as an option (`--model model_twoband_sqrtavg.joblib`, not in git); `detect.py`
 and the demo export accept a (raw, sqrt) model pair.
 
+## Undoing speed changes before scoring (speed_test.py)
+
+A speed change by a factor s moves the comb from the generator's spacing to s times it, so the classifier and the
+spacing bank (+-0.3% around each known spacing) both miss it. The idea: each song's strongest comb (precise comb,
+per band) is already known. If it is clear (above that band's 5%-of-real-songs cut-off) and within 7% of a known
+spacing (or half or double it) but not within 0.3%, take s = found / known, stretch both fakeprints back, and score
+the corrected fakeprints. 7% also covers a pitch shift of one semitone. Songs with no clear comb are unchanged.
+
+Rule fixed before running: replaces the default if, on never-trained songs, it catches 20+ points more of the
+speed-changed AI, at most 1 point less of fresh44's AI and in cv, and flags at most 6% of never-used real songs (and at
+most 0.5 points more). Two versions: one cut-off for everyone ("B speed"), and separate cut-offs for corrected and
+other songs, with the classifier alone for corrected songs ("B split"; added after a quick 2,000-song run, see the
+docstring).
+
+| | Default (B) | B speed | B split | `--joint` (for reference) |
+|---|---|---|---|---|
+| AI caught, cv | 85.0% | 80.6% | 85.1% | – |
+| fresh44 AI caught | 83.4% | 81.2% | 83.4% | 80.8% |
+| Never-used real songs flagged | 5.2% | 6.3% | 4.8% | 6.0% |
+| Speed-changed AI caught (±1, ±3%) | 1.9% | **61.5%** | 12.3% | 59.2% |
+| Pitch-shifted AI caught (±1 semitone) | 2.9% | 37.1% | 3.3% | – |
+| Training songs corrected | – | real 5.0%, AI 0.4% | | |
+
+**Result: neither is used.** About 5% of real songs have a clear comb near a known spacing. Once "corrected", they
+line up with the bank exactly and the classifier scores them as AI too: inside the corrected group the cut-off that
+flags 5% of real songs is P(AI) > 0.9998, so almost no sped-up AI song passes it ("B split"). With one shared cut-off
+("B speed") those real songs raise the false alarms and the cut-off for everyone, and it ends up where `--joint`
+already is (classifier or precise comb: 59% of speed-changed AI at 6% false alarms). The quick 2,000-song run looked
+better (39% for "B split") only because it had 52 corrected real songs, too few to set that cut-off.
+
+**What it shows:** with the average spectrum alone, a sped-up AI song and a real song with a clear comb near a known
+spacing look the same. Speed robustness costs about one point of false alarms however it is done here; `--joint`
+remains the option for that trade.
+
 ## Status and next steps (Nov 25, 2026)
 
 - Bump removal (`remove_bumps()`, `comb_score(..., bump_hz=15)`) and the precise comb (`precise_comb()`) are in
@@ -1316,6 +1350,8 @@ and the demo export accept a (raw, sqrt) model pair.
      79% → 83%, never-used real songs flagged 5.7% → 5.1%. Still weak: speed changes, Lyria, Mubert.
   11. Done: classifier trial and error (`model_zoo.py`): 17 variants. The best, an average of raw and square-root
      models (+1.2 points on never-seen families), was no better on never-used songs, so the default is unchanged.
+  12. Done: undoing speed changes (`speed_test.py`): sped-up AI and real songs with a clear comb near a known
+     spacing look the same, so it ends where `--joint` already is (about 60% at 6% false alarms). Not used.
   6. fresh44 and the live concerts have now also been used to judge the new features, so a model chosen from
      these results needs a new, unused test set.
 
@@ -1500,6 +1536,7 @@ the model can learn "MP3 vs WAV" instead of "AI vs real".
 | `bank_check.py` | The spacing bank of `model_twoband.joblib` on never-used songs (fresh44, new real songs, robustness changes): three joint rules → `reports/bank_check.json` |
 | `family_bank_test.py` | LR one boundary vs per family, each alone and with the spacing bank: cv, leave one family out, fresh44 / new real / robustness songs → `reports/family_bank_test.json` |
 | `model_zoo.py` | Classifier settings, feature transforms (sqrt, log, pooling, standardizing, PCA) and other linear models (SVM, ridge, LDA, raw + sqrt average), each with and without the bank: cv, fresh, `--logo` → `reports/model_zoo.json` |
+| `speed_test.py` | Undo a small speed change (comb near a known spacing → stretch the fakeprints back), one shared or two separate cut-offs, vs the default: cv, fresh44, new real songs, robustness songs → `reports/speed_test.json` |
 | `robust_test.py` | Robustness: 220 songs changed 11 ways (speed, pitch, tempo, MP3/Ogg re-encode, EQ, noise), scored by every model → `reports\robust_test.json` (`--rescore` re-scores saved fakeprints) |
 | `more_real.py` | 1,500 more varied real songs (FMA large, Internet Archive netlabels and Live Music Archive), fakeprints only → `features_hq\more_real\` |
 | `more44_test.py` | 2,762 more AI songs (Udio, Mureka, HeartMuLa, Sonauto, Lyria Pro 3) read from tar, parquet and single files; before/after tests (`--family`: per-family classifier) |
