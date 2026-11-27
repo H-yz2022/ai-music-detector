@@ -235,19 +235,29 @@ def content_top_khz(freqs, spec, drop_db=30.0):
     return (lo[ok[-1]] + 500) / 1000 if len(ok) else 0.0
 
 
+def class_proba(model, X):
+    """(class probabilities, class names). A model may also be a pair (model on the raw fakeprint, model on its
+    square root; train_twoband.py --sqrt-avg, model_zoo.py "famens"): the two probabilities are averaged."""
+    if isinstance(model, (tuple, list)):
+        raw, sq = model
+        S = np.sqrt(np.clip(np.asarray(X, np.float32), 0, None))
+        return 0.5 * (raw.predict_proba(X) + sq.predict_proba(S)), [str(c) for c in raw.classes_]
+    return model.predict_proba(X), [str(c) for c in model.classes_]
+
+
 def ai_proba(model, X):
     """P(AI) per row. Yes/no models give it directly; one-class-per-family models (family_test.py,
     train_twoband.py --family) give 1 - P(real)."""
-    proba, classes = model.predict_proba(X), [str(c) for c in model.classes_]
+    proba, classes = class_proba(model, X)
     return 1 - proba[:, classes.index("real")] if "real" in classes else proba[:, 1]
 
 
 def most_like(model, x):
     """', most like <family>' for a one-class-per-family model, else ''."""
-    classes = [str(c) for c in model.classes_]
+    proba, classes = class_proba(model, x[None, :])
     if "real" not in classes:
         return ""
-    proba = model.predict_proba(x[None, :])[0]
+    proba = proba[0]
     return f", most like {max((q, c) for q, c in zip(proba, classes) if c != 'real')[1]}"
 
 

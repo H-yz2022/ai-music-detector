@@ -22,6 +22,8 @@ comb (training generators plus --bank-extra songs), with real-song scores, for p
       # also the songs from more44_test.py (Udio, Mureka, HeartMuLa, Sonauto, Lyria Pro 3)
   python -I train_twoband.py --extra-dir features_hq\more44 --family --out model_twoband_family.joblib
       # the same, with one boundary per generator family
+  python -I train_twoband.py --extra-dir features_hq\more_real features_hq\more44 --family --sqrt-avg
+      # the current default: per-family models on the raw fakeprint and on its square root, averaged
 """
 import argparse
 import os
@@ -61,6 +63,9 @@ def main():
                     help="also train on the songs in these folders or .npz files (features_hq\\more44 from "
                          "more44_test.py: AI songs; features_hq\\more_real from more_real.py: real songs)")
     ap.add_argument("--family", action="store_true", help="one boundary per generator family (multi-class)")
+    ap.add_argument("--sqrt-avg", action="store_true",
+                    help="with --family: average a model on the raw fakeprint and one on its square root "
+                         "(model_zoo.py famens: +1.2 points on never-seen families with the bank)")
     ap.add_argument("--bank-extra", nargs="+", default=[str(HERE / "features_hq" / "more44")],
                     help="AI songs used only to learn comb spacings for the spacing bank (not to train the classifier)")
     args = ap.parse_args()
@@ -133,7 +138,13 @@ def main():
         from family_test import fit_family
         from more44_test import FAMILY
         fam = np.array([FAMILY.get(str(s), str(s)) for s in labels])
-        train = lambda use: fit_family(X, fam, use)  # noqa: E731
+        if args.sqrt_avg:
+            S = np.maximum(X, 0, dtype=np.float32)  # one copy only, square root in place
+            np.sqrt(S, out=S)
+            train = lambda use: (fit_family(X, fam, use), fit_family(S, fam, use))  # noqa: E731
+            print("Average of raw and square-root models")
+        else:
+            train = lambda use: fit_family(X, fam, use)  # noqa: E731
         print(f"One boundary per generator family: {len(set(fam)) - 1} families")
     else:
         train = lambda use: fit(X, y, use)  # noqa: E731

@@ -67,27 +67,33 @@ def _unflatten(node, arrays):
 def export(out=MODELS):
     """demo_models/{twoband,family}.{npz,json} from the trained models."""
     import joblib
+
+    import detect
     out.mkdir(exist_ok=True)
     for name, src in (("twoband", "model_twoband.joblib"), ("family", "model_family.joblib")):
         b = dict(joblib.load(HERE / src))
         m = b.pop("model")
-        b["model"] = {"coef": m.coef_, "intercept": m.intercept_, "classes": [str(c) for c in m.classes_]}
+        lin = lambda m: {"coef": m.coef_, "intercept": m.intercept_, "classes": [str(c) for c in m.classes_]}  # noqa: E731
+        b["model"] = [lin(x) for x in m] if isinstance(m, (tuple, list)) else lin(m)
         b.pop("trained_on", None)
         arrays = {}
         meta = _flatten(b, name, arrays, None)
         np.savez_compressed(out / f"{name}.npz", **arrays)
         (out / f"{name}.json").write_text(json.dumps(meta, indent=1))
-        X = np.random.default_rng(0).random((5, m.coef_.shape[1]))
+        first = m[0] if isinstance(m, (tuple, list)) else m
+        X = np.random.default_rng(0).random((5, first.coef_.shape[1]))
         lm = load_bundle(name, out)["model"]
-        err = np.abs(lm.predict_proba(X) - m.predict_proba(X)).max()
-        print(f"  {name}: {m.coef_.shape[1]} features, {len(m.classes_)} classes; same probabilities (max diff {err:.1e})")
+        err = np.abs(detect.class_proba(lm, X)[0] - detect.class_proba(m, X)[0]).max()
+        print(f"  {name}: {first.coef_.shape[1]} features, {len(first.classes_)} classes"
+              f"{', raw + square root' if first is not m else ''}; same probabilities (max diff {err:.1e})")
 
 
 def load_bundle(name, folder=MODELS):
     arrays = dict(np.load(folder / f"{name}.npz"))
     b = _unflatten(json.loads((folder / f"{name}.json").read_text()), arrays)
     m = b["model"]
-    b["model"] = LinearModel(m["coef"], m["intercept"], m["classes"])
+    lin = lambda m: LinearModel(m["coef"], m["intercept"], m["classes"])  # noqa: E731
+    b["model"] = tuple(lin(x) for x in m) if isinstance(m, list) else lin(m)
     return b
 
 

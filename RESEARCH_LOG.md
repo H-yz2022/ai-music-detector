@@ -1223,6 +1223,54 @@ the old one is kept as `model_twoband_v1.joblib`): 17 generators in 16 families,
 - `predict`, the web demo and the Colab demo use the new default; `--no-bank` gives the classifier alone, and
   `--model model_twoband_v1.joblib` the old model.
 
+## Trial and error on the classifier (model_zoo.py)
+
+The per-family logistic regression was never tuned (sklearn's C=1, raw fakeprint values). `model_zoo.py` tries
+other strengths, feature transforms and classic linear models on the same songs and tests as `family_bank_test.py`,
+each also "+ bank" (classifier or spacing bank, the default rule).
+
+Screening rule fixed before the full run: worth the slow leave-one-family-out test if, with the bank, it catches at
+least 1 point more AI than the default in cv or on fresh44 and flags at most 6% of never-used real songs. (The first
+version used fresh44 only; a quick 3,000-song timing run showed fresh44 with the bank saturating near 83–85% for
+almost every variant, so cv was added before any full result existed.) A variant replaces the default only if it is
+not more than 1 point worse on never-seen families (with bank).
+
+| Variant | cv AI | cv AI + bank | fresh44 AI | fresh44 + bank | real + bank | never-seen + bank |
+|---|---|---|---|---|---|---|
+| family, raw, C=1 (default) | 90.3% | 85.0% | 76.7% | 83.4% | 5.2% | 66.6% |
+| family, raw, C=0.3 / 0.1 / 3 | 90.8 / 91.4 / 89.6% | 85.2 / 85.8 / 84.3% | 79.6 / 82.1 / 74.4% | 83.4 / 83.4 / 83.1% | 5.2 / 5.4 / 5.1% | – |
+| family, sqrt, C=1 | 89.7% | **86.7%** | 68.7% | 83.4% | 5.4% | 67.5% |
+| family, sqrt, C=0.1 / 0.3 | 90.1 / 90.0% | 86.6 / 86.4% | 70.6 / 69.3% | 83.4% | 5.4 / 5.5% | – |
+| family, log1p(20x), C=1 / 0.1 | 89.4 / 89.9% | 86.5 / **87.1%** | 67.4% | 83.4% | 5.5 / 5.6% | 67.3% (C=1) |
+| family, max over 3 bins | 87.2% | 82.3% | 77.0% | 83.4% | 5.1% | – |
+| family, standardized bins, C=0.01 | 90.8% | 85.0% | 78.9% | 83.1% | 5.2% | – |
+| one boundary, C=1 / 0.1 | 87.5 / 89.3% | 83.6 / 84.7% | 78.3 / 82.4% | 83.1 / 83.4% | 5.4 / 5.6% | – |
+| linear SVM, C=0.1 | 84.2% | 81.7% | 71.9% | 83.1% | 5.7% | – |
+| ridge classifier | 36.9% | 74.1% | 27.8% | 83.1% | 4.7% | – (ill-conditioned, broken) |
+| LDA on 256 PCA components | 87.8% | 85.5% | **83.7%** | 83.4% | 5.4% | – |
+| **average of family raw + family sqrt** | 90.3% | 86.5% | 73.5% | 83.4% | 5.2% | **67.8%** |
+
+- fresh44 with the bank is 83.1–83.4% for every variant: the bank decides most of those songs.
+- Square root and log help on generators the model trained on (+1.5–2 points with the bank), but alone they lose 7–9
+  points on fresh44 at every C: squashing the tallest peaks throws away the clearest signal on new songs.
+- Averaging a raw and a square-root model keeps most of both: +1.5 cv, +1.2 never-seen (Lyria 4 → 6%, Producer
+  71 → 76%, ElevenLabs 90 → 92%), same false alarms in cv. It passed the rule, so it was trained as a full model
+  (`train_twoband.py --extra-dir features_hq\more_real features_hq\more44 --family --sqrt-avg`, cut-off 0.211,
+  AUC 0.974) and checked on the never-used songs (`bank_check.py`, `reports/bank_check_sqrtavg.json`):
+
+| Default rule (classifier or bank) | Current default | Averaged raw + sqrt |
+|---|---|---|
+| fresh44 AI caught | 83.1% | 83.7% |
+| Suno V5.5 / MiniMax / Lyria 3 | 100 / 96.4 / 3.9% | 100 / 96.4 / 7.8% |
+| Never-used real songs flagged (1,454) | **5.1%** | 5.6% |
+| Robustness clean / MP3 / noise | 96.7 / 95.8 / 83.3% | 97.5 / 96.7 / 82.5% |
+| Speed-changed AI caught | 5.6% | 5.4% |
+
+**Result: not adopted.** On the never-used songs it trades +0.6 points of AI caught for +0.5 points of false alarms
+(about 7 songs of 1,454), both within noise, for twice the model. The default stays the per-family model on raw
+values. The averaged model is kept as an option (`--model model_twoband_sqrtavg.joblib`, not in git); `detect.py`
+and the demo export accept a (raw, sqrt) model pair.
+
 ## Status and next steps (Nov 25, 2026)
 
 - Bump removal (`remove_bumps()`, `comb_score(..., bump_hz=15)`) and the precise comb (`precise_comb()`) are in
@@ -1266,6 +1314,8 @@ the old one is kept as `model_twoband_v1.joblib`): 17 generators in 16 families,
      it is an option, `predict --bank`, and `--joint` is unchanged.
   10. Done: per-family classifier + spacing bank (`family_bank_test.py`) is the new default: new AI songs
      79% → 83%, never-used real songs flagged 5.7% → 5.1%. Still weak: speed changes, Lyria, Mubert.
+  11. Done: classifier trial and error (`model_zoo.py`): 17 variants. The best, an average of raw and square-root
+     models (+1.2 points on never-seen families), was no better on never-used songs, so the default is unchanged.
   6. fresh44 and the live concerts have now also been used to judge the new features, so a model chosen from
      these results needs a new, unused test set.
 
@@ -1449,6 +1499,7 @@ the model can learn "MP3 vs WAV" instead of "AI vs real".
 | `known_spacing_test.py` | Comb check at known spacings (a bank learned from half of each family's songs) vs the precise comb, alone and with the classifier → `reports/known_spacing_test.json` |
 | `bank_check.py` | The spacing bank of `model_twoband.joblib` on never-used songs (fresh44, new real songs, robustness changes): three joint rules → `reports/bank_check.json` |
 | `family_bank_test.py` | LR one boundary vs per family, each alone and with the spacing bank: cv, leave one family out, fresh44 / new real / robustness songs → `reports/family_bank_test.json` |
+| `model_zoo.py` | Classifier settings, feature transforms (sqrt, log, pooling, standardizing, PCA) and other linear models (SVM, ridge, LDA, raw + sqrt average), each with and without the bank: cv, fresh, `--logo` → `reports/model_zoo.json` |
 | `robust_test.py` | Robustness: 220 songs changed 11 ways (speed, pitch, tempo, MP3/Ogg re-encode, EQ, noise), scored by every model → `reports\robust_test.json` (`--rescore` re-scores saved fakeprints) |
 | `more_real.py` | 1,500 more varied real songs (FMA large, Internet Archive netlabels and Live Music Archive), fakeprints only → `features_hq\more_real\` |
 | `more44_test.py` | 2,762 more AI songs (Udio, Mureka, HeartMuLa, Sonauto, Lyria Pro 3) read from tar, parquet and single files; before/after tests (`--family`: per-family classifier) |
