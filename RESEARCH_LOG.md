@@ -1305,6 +1305,37 @@ better (39% for "B split") only because it had 52 corrected real songs, too few 
 spacing look the same. Speed robustness costs about one point of false alarms however it is done here; `--joint`
 remains the option for that trade.
 
+## Generators with no comb: a trace in time? (frame_probe.py)
+
+Lyria, Mubert and (mostly) Mureka leave no comb in the average spectrum. A decoder that builds audio from fixed frames
+could instead make the loudness flicker at its frame rate, which the average spectrum cannot see. `frame_probe.py`
+streamed the first 30 s of 679 songs (about 1.45 GB; only the measurements are kept, `features_tm\frame_probe\`, 28 MB)
+and measured each song's modulation spectrum: the power envelope of 1–5 kHz and 5–16 kHz, slow changes removed, its
+spectrum from 5 to 400 Hz at 1/30 Hz. Songs: Lyria 3 (51), Lyria Pro 3 (100), Mubert (149), Mureka v9 (100), Suno (50,
+as a check), real FMA small (150) and Jamendo (79).
+
+Rule fixed before looking: a trace counts if a source's average has a thin peak at a fixed rate that is not an MP3
+frame or granule rate, and at that rate at least half of its songs score above 95% of the real songs.
+
+| Source | Tallest peaks above the real songs' average (both bands) | Songs above 95% of real, at the best peak |
+|---|---|---|
+| Lyria 3 | 8, 10, 12, 20, 75, 100, 300 Hz | 28% |
+| Lyria Pro 3 | 8, 10, 12, 20, 40, 50, 200, 300 Hz | 28% |
+| Mubert | 12, 20, 30, 40, 60, 105, 210 Hz | 26% |
+| Mureka | no clear peak (21.0, 148.6 Hz) | 14% |
+| Suno (check) | no clear peak | 12% |
+| Real FMA / Jamendo | no clear peak | 7–9% |
+
+**Result: no frame trace by the rule.** No generator has a fixed-rate peak that most of its songs share.
+
+- The peaks Lyria and Mubert do show are at exact whole-number rates. The likely reason is **tempo, not the decoder**:
+  songs at a perfectly steady round tempo (120 BPM = a 2 Hz beat, 150 BPM = 2.5 Hz, 105 BPM = 1.75 Hz) have beat
+  harmonics on exact rates, and many songs share them. Real songs drift and vary in tempo, so their peaks blur. A
+  "perfectly steady grid" feature could add a little, but music made in a DAW to a click would share it (a shortcut),
+  and only about a quarter of the songs stand out.
+- Suno, which has a strong comb, shows no flicker either. So this does not prove the decoders leave no time trace; it
+  shows none is visible at this resolution in 30 s of MP3 audio. A sharper test would need lossless audio.
+
 ## Status and next steps (Nov 25, 2026)
 
 - Bump removal (`remove_bumps()`, `comb_score(..., bump_hz=15)`) and the precise comb (`precise_comb()`) are in
@@ -1352,6 +1383,8 @@ remains the option for that trade.
      models (+1.2 points on never-seen families), was no better on never-used songs, so the default is unchanged.
   12. Done: undoing speed changes (`speed_test.py`): sped-up AI and real songs with a clear comb near a known
      spacing look the same, so it ends where `--joint` already is (about 60% at 6% false alarms). Not used.
+  13. Done: a frame-rate trace in time for Lyria / Mubert / Mureka (`frame_probe.py`): none by the rule. Their
+     whole-number peaks look like steady round tempos, not a decoder trace.
   6. fresh44 and the live concerts have now also been used to judge the new features, so a model chosen from
      these results needs a new, unused test set.
 
@@ -1537,6 +1570,7 @@ the model can learn "MP3 vs WAV" instead of "AI vs real".
 | `family_bank_test.py` | LR one boundary vs per family, each alone and with the spacing bank: cv, leave one family out, fresh44 / new real / robustness songs → `reports/family_bank_test.json` |
 | `model_zoo.py` | Classifier settings, feature transforms (sqrt, log, pooling, standardizing, PCA) and other linear models (SVM, ridge, LDA, raw + sqrt average), each with and without the bank: cv, fresh, `--logo` → `reports/model_zoo.json` |
 | `speed_test.py` | Undo a small speed change (comb near a known spacing → stretch the fakeprints back), one shared or two separate cut-offs, vs the default: cv, fresh44, new real songs, robustness songs → `reports/speed_test.json` |
+| `frame_probe.py` | Streams 30 s of Lyria, Mubert, Mureka, Suno and real songs; modulation spectrum (loudness flicker 5–400 Hz) per song → `features_tm\frame_probe\`, `reports/frame_probe.json` |
 | `robust_test.py` | Robustness: 220 songs changed 11 ways (speed, pitch, tempo, MP3/Ogg re-encode, EQ, noise), scored by every model → `reports\robust_test.json` (`--rescore` re-scores saved fakeprints) |
 | `more_real.py` | 1,500 more varied real songs (FMA large, Internet Archive netlabels and Live Music Archive), fakeprints only → `features_hq\more_real\` |
 | `more44_test.py` | 2,762 more AI songs (Udio, Mureka, HeartMuLa, Sonauto, Lyria Pro 3) read from tar, parquet and single files; before/after tests (`--family`: per-family classifier) |

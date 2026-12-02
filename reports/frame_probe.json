@@ -1,0 +1,725 @@
+{
+ "peaks": {
+  "lyria3": {
+   "1000-5000 Hz": [
+    {
+     "rate": 10.0,
+     "height": 0.521,
+     "above 95% of real": 0.137,
+     "mp3": false
+    },
+    {
+     "rate": 12.0,
+     "height": 0.472,
+     "above 95% of real": 0.196,
+     "mp3": false
+    },
+    {
+     "rate": 100.0,
+     "height": 0.429,
+     "above 95% of real": 0.216,
+     "mp3": false
+    },
+    {
+     "rate": 8.0,
+     "height": 0.427,
+     "above 95% of real": 0.196,
+     "mp3": false
+    },
+    {
+     "rate": 20.0,
+     "height": 0.395,
+     "above 95% of real": 0.157,
+     "mp3": false
+    },
+    {
+     "rate": 17.0,
+     "height": 0.348,
+     "above 95% of real": 0.118,
+     "mp3": false
+    },
+    {
+     "rate": 13.967,
+     "height": 0.329,
+     "above 95% of real": 0.02,
+     "mp3": false
+    },
+    {
+     "rate": 162.5,
+     "height": 0.324,
+     "above 95% of real": 0.078,
+     "mp3": false
+    }
+   ],
+   "5000-16000 Hz": [
+    {
+     "rate": 12.0,
+     "height": 0.575,
+     "above 95% of real": 0.216,
+     "mp3": false
+    },
+    {
+     "rate": 8.0,
+     "height": 0.481,
+     "above 95% of real": 0.235,
+     "mp3": false
+    },
+    {
+     "rate": 75.0,
+     "height": 0.449,
+     "above 95% of real": 0.196,
+     "mp3": false
+    },
+    {
+     "rate": 300.0,
+     "height": 0.43,
+     "above 95% of real": 0.275,
+     "mp3": false
+    },
+    {
+     "rate": 100.033,
+     "height": 0.364,
+     "above 95% of real": 0.137,
+     "mp3": false
+    },
+    {
+     "rate": 16.0,
+     "height": 0.36,
+     "above 95% of real": 0.196,
+     "mp3": false
+    },
+    {
+     "rate": 23.967,
+     "height": 0.359,
+     "above 95% of real": 0.176,
+     "mp3": false
+    },
+    {
+     "rate": 25.0,
+     "height": 0.336,
+     "above 95% of real": 0.098,
+     "mp3": false
+    }
+   ]
+  },
+  "lyria_pro3": {
+   "1000-5000 Hz": [
+    {
+     "rate": 8.0,
+     "height": 0.505,
+     "above 95% of real": 0.19,
+     "mp3": false
+    },
+    {
+     "rate": 12.0,
+     "height": 0.494,
+     "above 95% of real": 0.28,
+     "mp3": false
+    },
+    {
+     "rate": 10.0,
+     "height": 0.445,
+     "above 95% of real": 0.23,
+     "mp3": false
+    },
+    {
+     "rate": 40.0,
+     "height": 0.4,
+     "above 95% of real": 0.18,
+     "mp3": false
+    },
+    {
+     "rate": 16.0,
+     "height": 0.391,
+     "above 95% of real": 0.24,
+     "mp3": false
+    },
+    {
+     "rate": 20.0,
+     "height": 0.353,
+     "above 95% of real": 0.26,
+     "mp3": false
+    },
+    {
+     "rate": 25.0,
+     "height": 0.324,
+     "above 95% of real": 0.07,
+     "mp3": false
+    },
+    {
+     "rate": 38.0,
+     "height": 0.314,
+     "above 95% of real": 0.11,
+     "mp3": true
+    }
+   ],
+   "5000-16000 Hz": [
+    {
+     "rate": 20.0,
+     "height": 0.528,
+     "above 95% of real": 0.2,
+     "mp3": false
+    },
+    {
+     "rate": 300.0,
+     "height": 0.505,
+     "above 95% of real": 0.25,
+     "mp3": false
+    },
+    {
+     "rate": 10.0,
+     "height": 0.5,
+     "above 95% of real": 0.2,
+     "mp3": false
+    },
+    {
+     "rate": 200.0,
+     "height": 0.489,
+     "above 95% of real": 0.24,
+     "mp3": false
+    },
+    {
+     "rate": 40.0,
+     "height": 0.46,
+     "above 95% of real": 0.17,
+     "mp3": false
+    },
+    {
+     "rate": 50.0,
+     "height": 0.422,
+     "above 95% of real": 0.17,
+     "mp3": false
+    },
+    {
+     "rate": 100.0,
+     "height": 0.416,
+     "above 95% of real": 0.16,
+     "mp3": false
+    },
+    {
+     "rate": 12.0,
+     "height": 0.416,
+     "above 95% of real": 0.14,
+     "mp3": false
+    }
+   ]
+  },
+  "mubert": {
+   "1000-5000 Hz": [
+    {
+     "rate": 60.0,
+     "height": 0.356,
+     "above 95% of real": 0.248,
+     "mp3": false
+    },
+    {
+     "rate": 12.0,
+     "height": 0.352,
+     "above 95% of real": 0.221,
+     "mp3": false
+    },
+    {
+     "rate": 13.5,
+     "height": 0.347,
+     "above 95% of real": 0.094,
+     "mp3": false
+    },
+    {
+     "rate": 17.0,
+     "height": 0.345,
+     "above 95% of real": 0.154,
+     "mp3": false
+    },
+    {
+     "rate": 20.0,
+     "height": 0.303,
+     "above 95% of real": 0.148,
+     "mp3": false
+    },
+    {
+     "rate": 30.0,
+     "height": 0.291,
+     "above 95% of real": 0.121,
+     "mp3": false
+    },
+    {
+     "rate": 5.833,
+     "height": 0.282,
+     "above 95% of real": 0.074,
+     "mp3": false
+    },
+    {
+     "rate": 28.3,
+     "height": 0.274,
+     "above 95% of real": 0.148,
+     "mp3": false
+    }
+   ],
+   "5000-16000 Hz": [
+    {
+     "rate": 40.0,
+     "height": 0.473,
+     "above 95% of real": 0.188,
+     "mp3": false
+    },
+    {
+     "rate": 105.0,
+     "height": 0.469,
+     "above 95% of real": 0.188,
+     "mp3": false
+    },
+    {
+     "rate": 60.0,
+     "height": 0.442,
+     "above 95% of real": 0.262,
+     "mp3": false
+    },
+    {
+     "rate": 210.0,
+     "height": 0.436,
+     "above 95% of real": 0.161,
+     "mp3": false
+    },
+    {
+     "rate": 30.0,
+     "height": 0.412,
+     "above 95% of real": 0.221,
+     "mp3": false
+    },
+    {
+     "rate": 18.367,
+     "height": 0.404,
+     "above 95% of real": 0.168,
+     "mp3": false
+    },
+    {
+     "rate": 35.0,
+     "height": 0.384,
+     "above 95% of real": 0.128,
+     "mp3": false
+    },
+    {
+     "rate": 12.033,
+     "height": 0.381,
+     "above 95% of real": 0.154,
+     "mp3": false
+    }
+   ]
+  },
+  "mureka": {
+   "1000-5000 Hz": [
+    {
+     "rate": 21.033,
+     "height": 0.263,
+     "above 95% of real": 0.09,
+     "mp3": false
+    },
+    {
+     "rate": 239.733,
+     "height": 0.258,
+     "above 95% of real": 0.05,
+     "mp3": false
+    },
+    {
+     "rate": 17.0,
+     "height": 0.252,
+     "above 95% of real": 0.11,
+     "mp3": false
+    },
+    {
+     "rate": 31.433,
+     "height": 0.241,
+     "above 95% of real": 0.06,
+     "mp3": false
+    },
+    {
+     "rate": 138.3,
+     "height": 0.238,
+     "above 95% of real": 0.02,
+     "mp3": false
+    },
+    {
+     "rate": 100.567,
+     "height": 0.234,
+     "above 95% of real": 0.07,
+     "mp3": false
+    },
+    {
+     "rate": 125.9,
+     "height": 0.23,
+     "above 95% of real": 0.07,
+     "mp3": false
+    },
+    {
+     "rate": 279.633,
+     "height": 0.229,
+     "above 95% of real": 0.03,
+     "mp3": false
+    }
+   ],
+   "5000-16000 Hz": [
+    {
+     "rate": 148.567,
+     "height": 0.282,
+     "above 95% of real": 0.14,
+     "mp3": false
+    },
+    {
+     "rate": 325.4,
+     "height": 0.274,
+     "above 95% of real": 0.03,
+     "mp3": false
+    },
+    {
+     "rate": 152.567,
+     "height": 0.265,
+     "above 95% of real": 0.06,
+     "mp3": false
+    },
+    {
+     "rate": 38.5,
+     "height": 0.252,
+     "above 95% of real": 0.03,
+     "mp3": true
+    },
+    {
+     "rate": 18.367,
+     "height": 0.251,
+     "above 95% of real": 0.07,
+     "mp3": false
+    },
+    {
+     "rate": 147.533,
+     "height": 0.25,
+     "above 95% of real": 0.02,
+     "mp3": false
+    },
+    {
+     "rate": 107.567,
+     "height": 0.25,
+     "above 95% of real": 0.05,
+     "mp3": false
+    },
+    {
+     "rate": 72.167,
+     "height": 0.248,
+     "above 95% of real": 0.03,
+     "mp3": false
+    }
+   ]
+  },
+  "real_fma": {
+   "1000-5000 Hz": [
+    {
+     "rate": 212.067,
+     "height": 0.115,
+     "above 95% of real": 0.067,
+     "mp3": false
+    },
+    {
+     "rate": 303.967,
+     "height": 0.114,
+     "above 95% of real": 0.073,
+     "mp3": false
+    },
+    {
+     "rate": 203.533,
+     "height": 0.107,
+     "above 95% of real": 0.067,
+     "mp3": false
+    },
+    {
+     "rate": 249.5,
+     "height": 0.099,
+     "above 95% of real": 0.06,
+     "mp3": false
+    },
+    {
+     "rate": 15.367,
+     "height": 0.098,
+     "above 95% of real": 0.073,
+     "mp3": false
+    },
+    {
+     "rate": 158.1,
+     "height": 0.098,
+     "above 95% of real": 0.047,
+     "mp3": false
+    },
+    {
+     "rate": 166.133,
+     "height": 0.097,
+     "above 95% of real": 0.06,
+     "mp3": false
+    },
+    {
+     "rate": 264.533,
+     "height": 0.092,
+     "above 95% of real": 0.053,
+     "mp3": false
+    }
+   ],
+   "5000-16000 Hz": [
+    {
+     "rate": 48.867,
+     "height": 0.125,
+     "above 95% of real": 0.073,
+     "mp3": false
+    },
+    {
+     "rate": 27.2,
+     "height": 0.106,
+     "above 95% of real": 0.06,
+     "mp3": false
+    },
+    {
+     "rate": 275.367,
+     "height": 0.101,
+     "above 95% of real": 0.067,
+     "mp3": false
+    },
+    {
+     "rate": 30.367,
+     "height": 0.1,
+     "above 95% of real": 0.06,
+     "mp3": false
+    },
+    {
+     "rate": 258.9,
+     "height": 0.1,
+     "above 95% of real": 0.053,
+     "mp3": false
+    },
+    {
+     "rate": 349.9,
+     "height": 0.099,
+     "above 95% of real": 0.073,
+     "mp3": false
+    },
+    {
+     "rate": 388.467,
+     "height": 0.097,
+     "above 95% of real": 0.067,
+     "mp3": false
+    },
+    {
+     "rate": 398.6,
+     "height": 0.096,
+     "above 95% of real": 0.053,
+     "mp3": false
+    }
+   ]
+  },
+  "real_jamendo": {
+   "1000-5000 Hz": [
+    {
+     "rate": 75.7,
+     "height": 0.208,
+     "above 95% of real": 0.063,
+     "mp3": false
+    },
+    {
+     "rate": 80.667,
+     "height": 0.205,
+     "above 95% of real": 0.076,
+     "mp3": false
+    },
+    {
+     "rate": 241.067,
+     "height": 0.194,
+     "above 95% of real": 0.051,
+     "mp3": false
+    },
+    {
+     "rate": 195.067,
+     "height": 0.193,
+     "above 95% of real": 0.038,
+     "mp3": false
+    },
+    {
+     "rate": 340.967,
+     "height": 0.191,
+     "above 95% of real": 0.076,
+     "mp3": false
+    },
+    {
+     "rate": 128.467,
+     "height": 0.191,
+     "above 95% of real": 0.051,
+     "mp3": false
+    },
+    {
+     "rate": 359.3,
+     "height": 0.188,
+     "above 95% of real": 0.063,
+     "mp3": false
+    },
+    {
+     "rate": 159.633,
+     "height": 0.182,
+     "above 95% of real": 0.051,
+     "mp3": false
+    }
+   ],
+   "5000-16000 Hz": [
+    {
+     "rate": 355.833,
+     "height": 0.212,
+     "above 95% of real": 0.076,
+     "mp3": false
+    },
+    {
+     "rate": 276.467,
+     "height": 0.201,
+     "above 95% of real": 0.076,
+     "mp3": false
+    },
+    {
+     "rate": 214.033,
+     "height": 0.197,
+     "above 95% of real": 0.013,
+     "mp3": false
+    },
+    {
+     "rate": 60.0,
+     "height": 0.193,
+     "above 95% of real": 0.089,
+     "mp3": false
+    },
+    {
+     "rate": 194.667,
+     "height": 0.192,
+     "above 95% of real": 0.038,
+     "mp3": false
+    },
+    {
+     "rate": 18.3,
+     "height": 0.184,
+     "above 95% of real": 0.038,
+     "mp3": false
+    },
+    {
+     "rate": 8.667,
+     "height": 0.178,
+     "above 95% of real": 0.101,
+     "mp3": false
+    },
+    {
+     "rate": 245.7,
+     "height": 0.178,
+     "above 95% of real": 0.076,
+     "mp3": false
+    }
+   ]
+  },
+  "suno": {
+   "1000-5000 Hz": [
+    {
+     "rate": 268.967,
+     "height": 0.35,
+     "above 95% of real": 0.06,
+     "mp3": false
+    },
+    {
+     "rate": 63.467,
+     "height": 0.324,
+     "above 95% of real": 0.04,
+     "mp3": false
+    },
+    {
+     "rate": 5.067,
+     "height": 0.313,
+     "above 95% of real": 0.08,
+     "mp3": false
+    },
+    {
+     "rate": 142.333,
+     "height": 0.311,
+     "above 95% of real": 0.02,
+     "mp3": false
+    },
+    {
+     "rate": 250.833,
+     "height": 0.307,
+     "above 95% of real": 0.08,
+     "mp3": false
+    },
+    {
+     "rate": 59.667,
+     "height": 0.305,
+     "above 95% of real": 0.04,
+     "mp3": false
+    },
+    {
+     "rate": 202.967,
+     "height": 0.3,
+     "above 95% of real": 0.16,
+     "mp3": false
+    },
+    {
+     "rate": 304.5,
+     "height": 0.292,
+     "above 95% of real": 0.08,
+     "mp3": false
+    }
+   ],
+   "5000-16000 Hz": [
+    {
+     "rate": 155.433,
+     "height": 0.369,
+     "above 95% of real": 0.08,
+     "mp3": false
+    },
+    {
+     "rate": 353.4,
+     "height": 0.32,
+     "above 95% of real": 0.08,
+     "mp3": false
+    },
+    {
+     "rate": 200.0,
+     "height": 0.318,
+     "above 95% of real": 0.12,
+     "mp3": false
+    },
+    {
+     "rate": 218.367,
+     "height": 0.31,
+     "above 95% of real": 0.0,
+     "mp3": false
+    },
+    {
+     "rate": 11.8,
+     "height": 0.305,
+     "above 95% of real": 0.1,
+     "mp3": false
+    },
+    {
+     "rate": 166.833,
+     "height": 0.301,
+     "above 95% of real": 0.08,
+     "mp3": true
+    },
+    {
+     "rate": 56.4,
+     "height": 0.297,
+     "above 95% of real": 0.06,
+     "mp3": false
+    },
+    {
+     "rate": 146.067,
+     "height": 0.285,
+     "above 95% of real": 0.04,
+     "mp3": false
+    }
+   ]
+  }
+ },
+ "verdict": {
+  "lyria3": false,
+  "lyria_pro3": false,
+  "mubert": false,
+  "mureka": false,
+  "suno": false
+ }
+}
