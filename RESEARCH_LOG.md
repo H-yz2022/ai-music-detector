@@ -1364,6 +1364,47 @@ better here.
   too few to say anything alone.
 - This set is now used: a later model checked on it must say so.
 
+### Does MP3 hide a frame trace? (lossless_probe.py)
+
+frame_probe.py found no loudness flicker for Lyria or Mubert, but it only had MP3 audio. fresh_test.py kept the
+modulation spectrum of each lossless song both as it came and after an MP3 round trip, so the question could be asked
+on the lossless generators we have (rule fixed and committed first; reference: MUSDB real songs in the same format).
+
+| Source | Trace (rates where at least half the songs beat 95% of real) | After MP3 |
+|---|---|---|
+| YuE2 (decoder frames: 25 per second) | 175, 200, 350 Hz (5-16 kHz band) | 350 Hz |
+| ACE-Step 1.5 | 200, 275, 300, 325, 350 Hz | 300, 350 Hz |
+
+Both flicker at multiples of 25 Hz, and the trace survives MP3: the rates that "fail" after MP3 drop only a few points,
+to just under 50% (for example 52% to 48%). So **MP3 does not hide frame traces**, and frame_probe's "no trace" for
+Lyria and Mubert stands more firmly.
+
+## A classifier that a speed change cannot fool (shift_test.py)
+
+A speed change by s moves every frequency f to s*f: on a log-frequency axis, a plain shift. So both fakeprints were
+put on one log grid (step 0.025%, area-preserving), the usual per-family LR trained on it, and each song scored at
+every shift within +-3.5% (S3) or +-7% (S7), keeping the highest P(AI). Rule as speed_test.py, fixed first.
+
+| | B (default) | L0 (log grid, no shift) | S3 + bank | S7 + bank | S3 alone |
+|---|---|---|---|---|---|
+| cv AI | 85.0% | 84.8% | 75.9% | 75.1% | 59.3% |
+| fresh44 AI | 83.4% | 83.4% | 83.1% | 83.1% | 30.0% |
+| never-used real flagged | 5.2% | 5.2% | 4.9% | 5.3% | 5.5% |
+| speed-changed AI (+-1/3%) | 1.9% | 2.3% | 11.5% | 9.0% | **39.6%** |
+| pitch +-1 st AI | 2.9% | 3.3% | 0.8% | 1.7% | 1.7% |
+
+**Result: not used** (fails "speed +20 points" and "cv at most 1 point lower").
+- The log grid itself costs nothing (L0 = B).
+- The best shift does undo speed changes (S3 alone: 40% of sped-up AI songs caught, vs 2%), but real songs also get
+  their best shift, so the cut-off rises and normal AI songs are missed (S3 alone: fresh44 30%). With the bank, the
+  bank keeps normal songs but only 11.5% of sped-up ones are caught.
+- Pitch shifts were not helped even with +-7%: a pitch shift changes the content but (unlike a speed change) the
+  shifting tools also re-synthesize the audio, which likely blurs the comb.
+- On fresh_test's YuE2 songs (used once already) L0 caught 74% vs 95% for the shipped model: the refit bank and
+  cut-offs are not identical to the shipped ones, so that row is information only.
+- What might work next: train with the shift inside the model (a small CNN with pooling over shifts, or training on
+  speed-changed copies at the best shift), so the model learns which shifts real songs never need.
+
 ## Status and next steps (Nov 25, 2026)
 
 - Bump removal (`remove_bumps()`, `comb_score(..., bump_hz=15)`) and the precise comb (`precise_comb()`) are in
@@ -1415,6 +1456,9 @@ better here.
      whole-number peaks look like steady round tempos, not a decoder trace.
   14. Done: fresh test on never-used sources (`fresh_test.py`, rules committed first): YuE2 95%, ACE-Step 1.5 100%,
      real studio mixes 3.3% flagged. New generators with a 25 Hz-family comb are caught; no-comb ones remain the gap.
+  15. Done: lossless check (`lossless_probe.py`): MP3 keeps YuE2's and ACE-Step's 25 Hz flicker, so it does not
+     hide frame traces. Shift-tolerant log-frequency classifier (`shift_test.py`): undoes speed changes alone (40% vs
+     2%) but loses too much elsewhere; not used.
   6. fresh44 and the live concerts have now also been used to judge the new features, so a model chosen from
      these results needs a new, unused test set.
 
@@ -1602,6 +1646,8 @@ the model can learn "MP3 vs WAV" instead of "AI vs real".
 | `speed_test.py` | Undo a small speed change (comb near a known spacing → stretch the fakeprints back), one shared or two separate cut-offs, vs the default: cv, fresh44, new real songs, robustness songs → `reports/speed_test.json` |
 | `frame_probe.py` | Streams 30 s of Lyria, Mubert, Mureka, Suno and real songs; modulation spectrum (loudness flicker 5–400 Hz) per song → `features_tm\frame_probe\`, `reports/frame_probe.json` |
 | `fresh_test.py` | Fresh test, rules fixed first: YuE2, ACE-Step 1.5, YuE2 web MP3, MUSDB18-HQ, scored once with `predict`'s pipeline → `features_tm\fresh_test\`, `reports/fresh_test.json` (picks: `reports/fresh_test_plan.json`) |
+| `lossless_probe.py` | Frame trace in lossless vs MP3 (YuE2, ACE-Step 1.5, MUSDB), from fresh_test's features → `reports/lossless_probe.json` |
+| `shift_test.py` | Log-frequency fakeprint, per-family LR scored at the best shift within ±3.5% / ±7%, with and without the bank → `reports/shift_test.json` |
 | `robust_test.py` | Robustness: 220 songs changed 11 ways (speed, pitch, tempo, MP3/Ogg re-encode, EQ, noise), scored by every model → `reports\robust_test.json` (`--rescore` re-scores saved fakeprints) |
 | `more_real.py` | 1,500 more varied real songs (FMA large, Internet Archive netlabels and Live Music Archive), fakeprints only → `features_hq\more_real\` |
 | `more44_test.py` | 2,762 more AI songs (Udio, Mureka, HeartMuLa, Sonauto, Lyria Pro 3) read from tar, parquet and single files; before/after tests (`--family`: per-family classifier) |
