@@ -1340,29 +1340,35 @@ frame or granule rate, and at that rate at least half of its songs score above 9
 
 The rules and the song picks were committed before any song was scored (commit 1e7fbe2): the shipped model,
 `predict`'s exact pipeline (30 s windows, median, classifier or spacing bank), the 5% cut-off of that rule, and
-Wilson 95% intervals. All four sources are new to the project. **(Dec 3: these numbers are too high; see "Bug fix: predict's spacing bank".)** About 7.9 GB streamed; only scores and features kept
-(`features_tm\fresh_test\`, 110 MB). ccMixter was planned as a second real source but its server refuses script
-downloads (HTTP 403), so it was dropped before scoring.
+Wilson 95% intervals. All four sources are new to the project. About 7.9 GB streamed per run; only scores and
+features kept. ccMixter was planned as a second real source but its server refuses script downloads (HTTP 403), so
+it was dropped before scoring.
 
-| Source | Songs | Flagged | 95% interval | Classifier alone | predict's levels: likely real / unsure / likely AI |
-|---|---|---|---|---|---|
-| YuE2 (a generator family never trained on, lossless) | 120 | **95.0%** | 89.5–97.7% | 84.2% | 2 / 33 / 65% |
-| ACE-Step 1.5 Turbo (newer version of a trained family, 30 s clips) | 150 | **100%** | 97.5–100% | 92.7% | 0 / 1 / 99% |
-| YuE2 through a web service (MP3) | 10 | 90% | 60–98% | 100% | 0 / 30 / 70% |
-| MUSDB18-HQ (real studio mixes, lossless) | 150 | **3.3%** | 1.4–7.6% | 2.7% | 84 / 15 / 1% |
+The first run used predict's bank score with a bug (see "Bug fix: predict's spacing bank" below), so it was run again
+on the same songs after the fix (Dec 3). Same rules, same picks; the first run's report is kept as
+`reports/fresh_test_before_fix.json`.
+
+| Source | Songs | Flagged (fixed) | 95% interval | Before the fix | Classifier alone | predict's levels (fixed): likely real / unsure / likely AI |
+|---|---|---|---|---|---|---|
+| YuE2 (a generator family never trained on, lossless) | 120 | **82.5%** | 74.7–88.3% | 95.0% | 84.2% | 7 / 52 / 41% |
+| ACE-Step 1.5 Turbo (newer version of a trained family, 30 s clips) | 150 | **99.3%** | 96.3–99.9% | 100% | 92.7% | 0 / 5 / 95% |
+| YuE2 through a web service (MP3) | 10 | 90% | 60–98% | 90% | 100% | 0 / 70 / 30% |
+| MUSDB18-HQ (real studio mixes, lossless) | 150 | **0.7%** | 0.1–3.7% | 3.3% | 2.7% | 97 / 3 / 0% |
 
 What earlier tests predicted: 66.6% for a family never trained on, 5.2% of real songs flagged. Both came out
 better here.
 
-- **Why YuE2 is caught so well:** both new generators make 48 kHz audio with combs at multiples of 25 Hz (exact
-  spacings 150, 250, 100 Hz). The bank catches them through spacings already in it (HeartMuLa 75 Hz, AudioLDM 100 Hz,
-  SongGen 50 Hz). So "a new family" here still shares a comb family with trained ones. A new generator with no comb
-  (like Lyria) would not be caught this way. 82% of YuE2's flags come from the bank, not the classifier.
-- **Real songs:** 3.3% flagged at the 5% cut-off, in line with earlier tests. But predict's "unsure" level (above
-  90% of real training songs) shows for 15% of these studio mixes, not 10%. So "unsure" is a weak signal on its own.
+- **Why YuE2 is caught:** both new generators make 48 kHz audio with combs at multiples of 25 Hz (exact spacings
+  150, 250, 100 Hz). The classifier alone already catches 84% of YuE2; the bank adds a few songs through spacings
+  already in it (HeartMuLa 75 Hz, AudioLDM 100 Hz, SongGen 50 Hz). A new generator with no comb (like Lyria) would
+  not be caught this way.
+- **Real songs:** 0.7% flagged, and predict's "unsure" level now shows for 3% of the studio mixes (15% before the
+  fix). Studio mixes are cleaner than the training real songs, so fewer than 5% is expected.
+- Many YuE2 songs land in "unsure" (52%) rather than "likely AI": for a generator never trained on, "unsure" is
+  where most of them show up.
 - Limits: only one real source (150 songs, wide interval); ACE-Step clips are 30 s (one window); 10 web MP3s is
   too few to say anything alone.
-- This set is now used: a later model checked on it must say so.
+- This set has now been used twice (same rules): a later model checked on it must say so.
 
 ### Does MP3 hide a frame trace? (lossless_probe.py)
 
@@ -1439,9 +1445,8 @@ too high. Found because embed_test.py's real songs were flagged 17% by the shipp
 
 - Every number from the test scripts that compute the bank themselves (`family_bank_test.py`, `bank_check.py`,
   `speed_test.py`, `shift_test.py`) is unaffected: they rank the same way as training.
-- **fresh_test.py's results above are too high**, for AI and real songs alike: it scored with predict's pipeline,
-  bug included (82% of YuE2's flags came from the bank). Its features were deleted to save space, so the corrected
-  numbers need the songs streamed again. The "unsure" level showing for 15% of MUSDB songs was most likely this bug.
+- fresh_test.py's first run scored with predict's pipeline, bug included, so its numbers were too high. It was
+  run again on the same songs after the fix (YuE2 95% -> 82.5%, real studio songs 3.3% -> 0.7%, "unsure" 15% -> 3%).
 - The example songs still give the same verdicts (human: likely real; Suno, MiniMax: likely AI).
 
 ## Status and next steps (Nov 25, 2026)
@@ -1493,14 +1498,14 @@ too high. Found because embed_test.py's real songs were flagged 17% by the shipp
      spacing look the same, so it ends where `--joint` already is (about 60% at 6% false alarms). Not used.
   13. Done: a frame-rate trace in time for Lyria / Mubert / Mureka (`frame_probe.py`): none by the rule. Their
      whole-number peaks look like steady round tempos, not a decoder trace.
-  14. Done: fresh test on never-used sources (`fresh_test.py`, rules committed first): YuE2 95%, ACE-Step 1.5 100%,
-     real studio mixes 3.3% flagged. New generators with a 25 Hz-family comb are caught; no-comb ones remain the gap.
+  14. Done: fresh test on never-used sources (`fresh_test.py`, rules committed first; re-run after the bank fix):
+     YuE2 82.5%, ACE-Step 1.5 99.3%, real studio mixes 0.7% flagged. New generators with a 25 Hz-family comb are caught; no-comb ones remain the gap.
   15. Done: lossless check (`lossless_probe.py`): MP3 keeps YuE2's and ACE-Step's 25 Hz flicker, so it does not
      hide frame traces. Shift-tolerant log-frequency classifier (`shift_test.py`): undoes speed changes alone (40% vs
      2%) but loses too much elsewhere; not used.
   16. Done: CLAP embeddings for no-comb generators (`embed_test.py`): research only (no carry-over to unseen
      generators; a hip-hop shortcut). Found and fixed a bug in predict's bank score (16% of real songs flagged
-     instead of 5%). fresh_test.py's numbers need a re-run with the fix.
+     instead of 5%). fresh_test.py re-run with the fix: YuE2 82.5%, ACE-Step 1.5 99.3%, real 0.7%.
   6. fresh44 and the live concerts have now also been used to judge the new features, so a model chosen from
      these results needs a new, unused test set.
 

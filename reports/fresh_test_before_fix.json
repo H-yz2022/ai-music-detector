@@ -1,0 +1,90 @@
+{
+ "yue2": {
+  "AI": true,
+  "songs": 120,
+  "skipped": 0,
+  "flagged (rule B, 5% cut-off)": 0.95,
+  "95% interval": [
+   0.8951958053541377,
+   0.9768859506955258
+  ],
+  "flagged by the bank, not the classifier": 0.8166666666666667,
+  "classifier alone (5% cut-off)": 0.8416666666666667,
+  "levels": {
+   "likely real": 0.016666666666666666,
+   "unsure": 0.3333333333333333,
+   "likely AI": 0.65
+  },
+  "windows (median)": 6.0,
+  "seconds (median)": 180.0,
+  "content top under 16 kHz": 0.041666666666666664
+ },
+ "acestep15": {
+  "AI": true,
+  "songs": 150,
+  "skipped": 0,
+  "flagged (rule B, 5% cut-off)": 1.0,
+  "95% interval": [
+   0.9750288608542812,
+   1.0
+  ],
+  "flagged by the bank, not the classifier": 0.7733333333333333,
+  "classifier alone (5% cut-off)": 0.9266666666666666,
+  "levels": {
+   "likely real": 0.0,
+   "unsure": 0.013333333333333334,
+   "likely AI": 0.9866666666666667
+  },
+  "windows (median)": 1.0,
+  "seconds (median)": 30.0,
+  "content top under 16 kHz": 0.0
+ },
+ "yue2_web": {
+  "AI": true,
+  "songs": 10,
+  "skipped": 0,
+  "flagged (rule B, 5% cut-off)": 0.9,
+  "95% interval": [
+   0.5958436145024278,
+   0.9821242504842788
+  ],
+  "flagged by the bank, not the classifier": 0.8,
+  "classifier alone (5% cut-off)": 1.0,
+  "levels": {
+   "likely real": 0.0,
+   "unsure": 0.3,
+   "likely AI": 0.7
+  },
+  "windows (median)": 2.5,
+  "seconds (median)": 75.0,
+  "content top under 16 kHz": 0.0
+ },
+ "musdb": {
+  "real": true,
+  "songs": 150,
+  "skipped": 0,
+  "flagged (rule B, 5% cut-off)": 0.03333333333333333,
+  "95% interval": [
+   0.014320220695575196,
+   0.07565284250709559
+  ],
+  "flagged by the bank, not the classifier": 0.03333333333333333,
+  "classifier alone (5% cut-off)": 0.02666666666666667,
+  "levels": {
+   "likely real": 0.84,
+   "unsure": 0.15333333333333332,
+   "likely AI": 0.006666666666666667
+  },
+  "windows (median)": 4.0,
+  "seconds (median)": 120.0,
+  "content top under 16 kHz": 0.02666666666666667
+ },
+ "all real": {
+  "songs": 150,
+  "flagged (rule B, 5% cut-off)": 0.03333333333333333,
+  "95% interval": [
+   0.014320220695575196,
+   0.07565284250709559
+  ]
+ }
+}
