@@ -344,7 +344,10 @@ def report():
             continue
         d = data[h]
         sc = final.predict_proba(d["clap"])[:, 1]
-        bflag = np.maximum(rank(d["p"]), d["bank_p"]) > b["bank"]["clf_bank_cutoff"]
+        # bank_p holds the best share over the known spacings; it is ranked once more among the real training
+        # songs (bank["real_bank"]), as train_twoband.py does (detect.py was missing this step before Dec 3, 2026)
+        rb = b["bank"]["real_bank"]
+        bflag = np.maximum(rank(d["p"]), np.searchsorted(rb, d["bank_p"], side="right") / len(rb))             > b["bank"]["clf_bank_cutoff"]
         row = {"songs": int(len(sc)), "B": float(bflag.mean()), "CLAP 5%": float(np.mean(sc > c5)),
                "CLAP 2%": float(np.mean(sc > c2)), "B or CLAP 2%": float(np.mean(bflag | (sc > c2)))}
         res["T3" if h in HELD_AI else "T4"][h] = row

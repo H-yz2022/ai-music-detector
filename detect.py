@@ -365,7 +365,12 @@ def two_band_scores(data, src_sr, bundle, mode="windows", bank=False):
         n0 = len(bundle["bands"][0]["freqs"])
         shares, idx = fpm.bank_score(np.asarray(bundle["bands"][1]["freqs"], dtype=np.float64),
                                      np.array([r[0][n0:] for r in res]), bundle["bank"])
-        extra = {"bank_p": float(np.median(shares)), "bank_i": int(idx[int(np.argmax(shares))])}
+        # The best share over all known spacings is ranked once more among the real training songs' best shares
+        # (bank["real_bank"]), as in train_twoband.py, where the cut-off was set on that rank. Before Dec 3, 2026
+        # this step was missing, so predict flagged about 16% of new real songs instead of about 5%.
+        real_bank = bundle["bank"]["real_bank"]
+        ranked = np.searchsorted(real_bank, shares, side="right") / len(real_bank)
+        extra = {"bank_p": float(np.median(ranked)), "bank_i": int(idx[int(np.argmax(shares))])}
     return dict(cal=bundle, p=float(np.median(ps)), **extra,
                 s16=float(np.median([r[1][0] for r in res])), e16=res[best][1][1],
                 s44=float(np.median([r[2][0] for r in res])), e44=res[best][2][1], c16=c16, c44=c44,

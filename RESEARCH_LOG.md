@@ -1340,7 +1340,7 @@ frame or granule rate, and at that rate at least half of its songs score above 9
 
 The rules and the song picks were committed before any song was scored (commit 1e7fbe2): the shipped model,
 `predict`'s exact pipeline (30 s windows, median, classifier or spacing bank), the 5% cut-off of that rule, and
-Wilson 95% intervals. All four sources are new to the project. About 7.9 GB streamed; only scores and features kept
+Wilson 95% intervals. All four sources are new to the project. **(Dec 3: these numbers are too high; see "Bug fix: predict's spacing bank".)** About 7.9 GB streamed; only scores and features kept
 (`features_tm\fresh_test\`, 110 MB). ccMixter was planned as a second real source but its server refuses script
 downloads (HTTP 403), so it was dropped before scoring.
 
@@ -1405,6 +1405,45 @@ every shift within +-3.5% (S3) or +-7% (S7), keeping the highest P(AI). Rule as 
 - What might work next: train with the shift inside the model (a small CNN with pooling over shifts, or training on
   speed-changed copies at the best shift), so the model learns which shifts real songs never need.
 
+## No-comb generators with a pretrained music model (embed_test.py)
+
+Lyria, Mubert and (mostly) Mureka leave no comb and no frame trace. So this tried a different kind of feature: CLAP
+(laion/larger_clap_music), a model trained on music and text that turns 10 s of audio into 512 numbers. 30 s from 40%
+into each song, three 10 s pieces averaged, logistic regression on top. About 1,700 songs streamed (2.8 GB, no audio
+kept). Rule and song picks committed first (f10922c).
+
+| Test | Lyria | Mubert | Mureka |
+|---|---|---|---|
+| cv, family in training (2% / 5% of real flagged) | 2% / 9% | 5% / 14% | 78% / 91% |
+| family left out (2% / 5%) | 1% / 3% | 1% / 2% | 3% / 17% |
+
+Held out: Lyria 3 caught 5.9% at the 2% cut-off. Real songs never trained on: CLAP alone flags 3.0% (2% cut-off), but
+13.3% of the hip-hop mixtapes at the 5% cut-off, against 4.7% for the other collections: a genre shortcut. Together
+with the shipped detector: 8.3% of real songs flagged (B alone 5.5%).
+
+**Result: research only** (all three checks fail). CLAP learns Mureka when it has Mureka songs, but nothing that
+carries over to a generator it has not seen, and it barely sees Lyria or Mubert even when trained on them. A general
+music model describes style, not how the audio was made.
+
+## Bug fix: predict's spacing bank (Dec 3, 2026)
+
+The bank score was ranked twice in training (`train_twoband.py`: the best share over the known spacings, ranked again
+among the real training songs, `bank["real_bank"]`), and the cut-off was set on that second rank. `detect.py`
+(`two_band_scores`, used by `predict`, `demo.py` and the web demo) skipped the second step, so its bank score was
+too high. Found because embed_test.py's real songs were flagged 17% by the shipped detector.
+
+| New real songs (`features_tm\newreal\`) | jamendo | mixtapes | community |
+|---|---|---|---|
+| predict before the fix | 16.0% | 16.6% | 17.0% |
+| as trained (now) | 4.2% | 4.8% | 4.9% |
+
+- Every number from the test scripts that compute the bank themselves (`family_bank_test.py`, `bank_check.py`,
+  `speed_test.py`, `shift_test.py`) is unaffected: they rank the same way as training.
+- **fresh_test.py's results above are too high**, for AI and real songs alike: it scored with predict's pipeline,
+  bug included (82% of YuE2's flags came from the bank). Its features were deleted to save space, so the corrected
+  numbers need the songs streamed again. The "unsure" level showing for 15% of MUSDB songs was most likely this bug.
+- The example songs still give the same verdicts (human: likely real; Suno, MiniMax: likely AI).
+
 ## Status and next steps (Nov 25, 2026)
 
 - Bump removal (`remove_bumps()`, `comb_score(..., bump_hz=15)`) and the precise comb (`precise_comb()`) are in
@@ -1459,6 +1498,9 @@ every shift within +-3.5% (S3) or +-7% (S7), keeping the highest P(AI). Rule as 
   15. Done: lossless check (`lossless_probe.py`): MP3 keeps YuE2's and ACE-Step's 25 Hz flicker, so it does not
      hide frame traces. Shift-tolerant log-frequency classifier (`shift_test.py`): undoes speed changes alone (40% vs
      2%) but loses too much elsewhere; not used.
+  16. Done: CLAP embeddings for no-comb generators (`embed_test.py`): research only (no carry-over to unseen
+     generators; a hip-hop shortcut). Found and fixed a bug in predict's bank score (16% of real songs flagged
+     instead of 5%). fresh_test.py's numbers need a re-run with the fix.
   6. fresh44 and the live concerts have now also been used to judge the new features, so a model chosen from
      these results needs a new, unused test set.
 
@@ -1648,6 +1690,7 @@ the model can learn "MP3 vs WAV" instead of "AI vs real".
 | `fresh_test.py` | Fresh test, rules fixed first: YuE2, ACE-Step 1.5, YuE2 web MP3, MUSDB18-HQ, scored once with `predict`'s pipeline → `features_tm\fresh_test\`, `reports/fresh_test.json` (picks: `reports/fresh_test_plan.json`) |
 | `lossless_probe.py` | Frame trace in lossless vs MP3 (YuE2, ACE-Step 1.5, MUSDB), from fresh_test's features → `reports/lossless_probe.json` |
 | `shift_test.py` | Log-frequency fakeprint, per-family LR scored at the best shift within ±3.5% / ±7%, with and without the bank → `reports/shift_test.json` |
+| `embed_test.py` | CLAP music-model embeddings (separate PyTorch environment) for Lyria / Mubert / Mureka vs real: cv, family left out, held-out real and Lyria 3, combined with the shipped detector → `reports/embed_test.json` |
 | `robust_test.py` | Robustness: 220 songs changed 11 ways (speed, pitch, tempo, MP3/Ogg re-encode, EQ, noise), scored by every model → `reports\robust_test.json` (`--rescore` re-scores saved fakeprints) |
 | `more_real.py` | 1,500 more varied real songs (FMA large, Internet Archive netlabels and Live Music Archive), fakeprints only → `features_hq\more_real\` |
 | `more44_test.py` | 2,762 more AI songs (Udio, Mureka, HeartMuLa, Sonauto, Lyria Pro 3) read from tar, parquet and single files; before/after tests (`--family`: per-family classifier) |
