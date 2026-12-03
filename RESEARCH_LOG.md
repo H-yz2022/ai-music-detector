@@ -1601,7 +1601,7 @@ the model can learn "MP3 vs WAV" instead of "AI vs real".
 | `model_zoo.py` | Classifier settings, feature transforms (sqrt, log, pooling, standardizing, PCA) and other linear models (SVM, ridge, LDA, raw + sqrt average), each with and without the bank: cv, fresh, `--logo` → `reports/model_zoo.json` |
 | `speed_test.py` | Undo a small speed change (comb near a known spacing → stretch the fakeprints back), one shared or two separate cut-offs, vs the default: cv, fresh44, new real songs, robustness songs → `reports/speed_test.json` |
 | `frame_probe.py` | Streams 30 s of Lyria, Mubert, Mureka, Suno and real songs; modulation spectrum (loudness flicker 5–400 Hz) per song → `features_tm\frame_probe\`, `reports/frame_probe.json` |
-| `fresh_test.py` | Fresh test, rules fixed first: YuE2, ACE-Step 1.5, YuE2 web MP3, MUSDB18-HQ, scored once with `predict`'s pipeline → `features_tmresh_test\`, `reports/fresh_test.json` (picks: `reports/fresh_test_plan.json`) |
+| `fresh_test.py` | Fresh test, rules fixed first: YuE2, ACE-Step 1.5, YuE2 web MP3, MUSDB18-HQ, scored once with `predict`'s pipeline → `features_tm\fresh_test\`, `reports/fresh_test.json` (picks: `reports/fresh_test_plan.json`) |
 | `robust_test.py` | Robustness: 220 songs changed 11 ways (speed, pitch, tempo, MP3/Ogg re-encode, EQ, noise), scored by every model → `reports\robust_test.json` (`--rescore` re-scores saved fakeprints) |
 | `more_real.py` | 1,500 more varied real songs (FMA large, Internet Archive netlabels and Live Music Archive), fakeprints only → `features_hq\more_real\` |
 | `more44_test.py` | 2,762 more AI songs (Udio, Mureka, HeartMuLa, Sonauto, Lyria Pro 3) read from tar, parquet and single files; before/after tests (`--family`: per-family classifier) |
