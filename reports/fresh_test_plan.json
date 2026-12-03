@@ -1,0 +1,2330 @@
+{
+ "yue2": [
+  {
+   "name": "yue2/mf-1-004133",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-004133/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-004900",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-004900/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000331",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000331/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002338",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002338/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-009225",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-009225/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-007427",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-007427/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-004537",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-004537/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002861",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002861/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-006937",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-006937/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003659",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003659/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001891",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001891/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-008672",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-008672/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001156",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001156/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002600",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002600/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001160",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001160/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000778",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000778/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002238",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002238/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-011244",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-011244/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001224",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001224/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002945",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002945/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000811",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000811/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000604",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000604/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003213",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003213/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-006716",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-006716/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-015663",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-015663/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000827",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000827/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003589",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003589/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-005288",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-005288/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003020",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003020/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001750",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001750/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-014273",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-014273/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-006975",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-006975/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-005560",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-005560/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-010075",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-010075/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002354",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002354/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000510",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000510/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-013662",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-013662/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000115",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000115/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000766",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000766/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-004401",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-004401/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000009",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000009/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-007911",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-007911/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003264",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003264/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002162",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002162/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003145",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003145/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000515",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000515/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001623",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001623/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-018822",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-018822/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001926",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001926/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002104",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002104/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001185",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001185/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-012576",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-012576/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-005740",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-005740/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000749",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000749/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000661",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000661/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003069",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003069/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-008970",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-008970/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-007608",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-007608/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000896",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000896/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002837",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002837/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-014036",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-014036/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002710",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002710/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001030",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001030/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-013449",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-013449/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003259",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003259/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-012219",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-012219/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001737",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001737/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-013409",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-013409/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002668",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002668/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-005617",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-005617/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000752",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000752/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-004129",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-004129/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003031",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003031/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-026419",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-026419/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002142",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002142/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002702",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002702/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001555",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001555/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001606",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001606/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001582",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001582/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000270",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000270/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002351",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002351/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-006921",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-006921/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000565",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000565/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000737",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000737/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001076",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001076/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001248",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001248/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000316",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000316/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000659",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000659/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-012235",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-012235/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-004252",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-004252/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-010393",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-010393/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002529",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002529/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-010116",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-010116/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002072",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002072/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001855",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001855/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-004867",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-004867/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002526",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002526/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-005819",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-005819/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-007837",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-007837/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003645",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003645/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000676",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000676/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003132",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003132/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000948",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000948/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-007443",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-007443/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003292",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003292/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001617",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001617/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002150",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002150/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000132",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000132/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-002476",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-002476/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000963",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000963/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001913",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001913/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003888",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003888/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001435",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001435/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-003258",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-003258/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-005062",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-005062/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000509",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000509/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001219",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001219/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-001894",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-001894/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-000370",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-000370/audio.flac"
+  },
+  {
+   "name": "yue2/mf-1-023505",
+   "url": "https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus/resolve/main/tracks/mf-1-023505/audio.flac"
+  }
+ ],
+ "acestep15": [
+  {
+   "name": "acestep15/42312cf7-9f0c-29f5-8f8a-9585ee42cdc5.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/es/seed_42/42312cf7-9f0c-29f5-8f8a-9585ee42cdc5.wav"
+  },
+  {
+   "name": "acestep15/d1a3cd2c-88db-b1c9-2223-09eb87735259.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/en/seed_42/d1a3cd2c-88db-b1c9-2223-09eb87735259.wav"
+  },
+  {
+   "name": "acestep15/d943d2fe-61ce-b247-44c6-90c7373148f5.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/es/seed_789/d943d2fe-61ce-b247-44c6-90c7373148f5.wav"
+  },
+  {
+   "name": "acestep15/b5728b7a-0af3-b0fd-f4bf-c40edd932232.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/es/seed_1337/b5728b7a-0af3-b0fd-f4bf-c40edd932232.wav"
+  },
+  {
+   "name": "acestep15/f5b85bcf-6b0a-0a04-036c-9f2a1a496cf5.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/de/seed_789/f5b85bcf-6b0a-0a04-036c-9f2a1a496cf5.wav"
+  },
+  {
+   "name": "acestep15/2595be4a-8168-b3ab-bc6f-915ad76570d8.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/sv/seed_789/2595be4a-8168-b3ab-bc6f-915ad76570d8.wav"
+  },
+  {
+   "name": "acestep15/979af29e-9fb7-b3ba-da7a-573f69ab112a.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/fr/seed_456/979af29e-9fb7-b3ba-da7a-573f69ab112a.wav"
+  },
+  {
+   "name": "acestep15/3b67e3f9-5870-3831-f599-83f96fc1e405.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/en/seed_1337/3b67e3f9-5870-3831-f599-83f96fc1e405.wav"
+  },
+  {
+   "name": "acestep15/3ae41366-ab61-9082-3ce1-2b6c7fb4660b.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/en/seed_1337/3ae41366-ab61-9082-3ce1-2b6c7fb4660b.wav"
+  },
+  {
+   "name": "acestep15/97fcd59f-8e23-f8b7-ce8f-90a37a7c193c.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/sv/seed_789/97fcd59f-8e23-f8b7-ce8f-90a37a7c193c.wav"
+  },
+  {
+   "name": "acestep15/05956dcc-9666-a0d8-7688-130b87c85da5.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/sv/seed_456/05956dcc-9666-a0d8-7688-130b87c85da5.wav"
+  },
+  {
+   "name": "acestep15/41c5945e-e937-5bf7-d44a-3612ff364012.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/en/seed_123/41c5945e-e937-5bf7-d44a-3612ff364012.wav"
+  },
+  {
+   "name": "acestep15/d4c1367f-aa52-580a-2265-11678303acce.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/es/seed_42/d4c1367f-aa52-580a-2265-11678303acce.wav"
+  },
+  {
+   "name": "acestep15/a3e1754b-292e-f863-7d13-38f48b4a108b.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/sv/seed_42/a3e1754b-292e-f863-7d13-38f48b4a108b.wav"
+  },
+  {
+   "name": "acestep15/9abaaafe-011e-2fe0-79ec-969a6930b8a2.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/en/seed_123/9abaaafe-011e-2fe0-79ec-969a6930b8a2.wav"
+  },
+  {
+   "name": "acestep15/3425f52a-dc7a-19c0-30d4-0c3fdf833ea9.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/de/seed_123/3425f52a-dc7a-19c0-30d4-0c3fdf833ea9.wav"
+  },
+  {
+   "name": "acestep15/f24d71f5-9564-3a6c-09a4-a788684b9e6c.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/sv/seed_456/f24d71f5-9564-3a6c-09a4-a788684b9e6c.wav"
+  },
+  {
+   "name": "acestep15/f4f8f24d-0f87-95a4-1a87-8de8b5754a0c.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/fr/seed_789/f4f8f24d-0f87-95a4-1a87-8de8b5754a0c.wav"
+  },
+  {
+   "name": "acestep15/bafb4b01-245a-1cdd-9be2-90ea10829681.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/es/seed_456/bafb4b01-245a-1cdd-9be2-90ea10829681.wav"
+  },
+  {
+   "name": "acestep15/3d1d9184-1784-098b-ceea-108d9bb6d523.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/de/seed_789/3d1d9184-1784-098b-ceea-108d9bb6d523.wav"
+  },
+  {
+   "name": "acestep15/1e62e334-f886-bc2b-cfc4-351c29006596.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/en/seed_789/1e62e334-f886-bc2b-cfc4-351c29006596.wav"
+  },
+  {
+   "name": "acestep15/506429b1-a11f-ba1e-66b1-3be760984aa3.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/es/seed_456/506429b1-a11f-ba1e-66b1-3be760984aa3.wav"
+  },
+  {
+   "name": "acestep15/7a6df781-d2f7-a5a0-929d-c1b2bcf23d82.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/en/seed_123/7a6df781-d2f7-a5a0-929d-c1b2bcf23d82.wav"
+  },
+  {
+   "name": "acestep15/b9569134-defc-6119-bb7f-9345674f9382.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/sv/seed_789/b9569134-defc-6119-bb7f-9345674f9382.wav"
+  },
+  {
+   "name": "acestep15/7a7bc337-21c8-640c-b49e-a86408b02f4f.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/sv/seed_42/7a7bc337-21c8-640c-b49e-a86408b02f4f.wav"
+  },
+  {
+   "name": "acestep15/48630934-bbd9-b710-5ece-a1f7eb6c4de4.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/en/seed_456/48630934-bbd9-b710-5ece-a1f7eb6c4de4.wav"
+  },
+  {
+   "name": "acestep15/915cd8ff-0993-ff32-ab5f-28bd482af000.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/fr/seed_1337/915cd8ff-0993-ff32-ab5f-28bd482af000.wav"
+  },
+  {
+   "name": "acestep15/0e02cc37-4179-98d2-5a1a-0c9bcfcafc31.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/sv/seed_42/0e02cc37-4179-98d2-5a1a-0c9bcfcafc31.wav"
+  },
+  {
+   "name": "acestep15/4ec66e4e-b493-0f06-b66e-969a411f56bf.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/de/seed_456/4ec66e4e-b493-0f06-b66e-969a411f56bf.wav"
+  },
+  {
+   "name": "acestep15/4561d8d7-0636-4f79-635a-2682162746d8.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/es/seed_1337/4561d8d7-0636-4f79-635a-2682162746d8.wav"
+  },
+  {
+   "name": "acestep15/d0fdf8dc-6f60-70ba-6b07-fe8db879a52c.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/de/seed_789/d0fdf8dc-6f60-70ba-6b07-fe8db879a52c.wav"
+  },
+  {
+   "name": "acestep15/1099daa7-87f7-1a42-c7e2-119646fa41db.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/fr/seed_123/1099daa7-87f7-1a42-c7e2-119646fa41db.wav"
+  },
+  {
+   "name": "acestep15/fb865ee2-8ead-81fe-565a-ed0234a38a8f.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/sv/seed_456/fb865ee2-8ead-81fe-565a-ed0234a38a8f.wav"
+  },
+  {
+   "name": "acestep15/7eae7db9-a7dc-d9c4-26e3-2bb15284c2c5.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/de/seed_42/7eae7db9-a7dc-d9c4-26e3-2bb15284c2c5.wav"
+  },
+  {
+   "name": "acestep15/162b7b7e-bc92-3ae1-0392-4757d2742b60.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/es/seed_789/162b7b7e-bc92-3ae1-0392-4757d2742b60.wav"
+  },
+  {
+   "name": "acestep15/e3bddd69-448b-48ff-e75b-0e642253ea7a.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/en/seed_456/e3bddd69-448b-48ff-e75b-0e642253ea7a.wav"
+  },
+  {
+   "name": "acestep15/75ca8adb-dab8-4df9-b51a-15f224346200.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/en/seed_456/75ca8adb-dab8-4df9-b51a-15f224346200.wav"
+  },
+  {
+   "name": "acestep15/1fc78a4c-8452-be95-e0b9-b0577b660f0e.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/de/seed_123/1fc78a4c-8452-be95-e0b9-b0577b660f0e.wav"
+  },
+  {
+   "name": "acestep15/9d9c5484-4452-7242-882d-7e5b37d98c88.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/fr/seed_1337/9d9c5484-4452-7242-882d-7e5b37d98c88.wav"
+  },
+  {
+   "name": "acestep15/ba41b13c-77d2-f2d6-da7c-154f0a82c772.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/fr/seed_42/ba41b13c-77d2-f2d6-da7c-154f0a82c772.wav"
+  },
+  {
+   "name": "acestep15/c5471ca4-269d-e773-21b6-21947ba92a52.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/en/seed_1337/c5471ca4-269d-e773-21b6-21947ba92a52.wav"
+  },
+  {
+   "name": "acestep15/fa5e7247-f00d-1bad-2edd-93e518d2f8c8.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/fr/seed_456/fa5e7247-f00d-1bad-2edd-93e518d2f8c8.wav"
+  },
+  {
+   "name": "acestep15/528fe3c2-6ba8-5afb-c816-03ce60c9d9cb.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/fr/seed_123/528fe3c2-6ba8-5afb-c816-03ce60c9d9cb.wav"
+  },
+  {
+   "name": "acestep15/24a4e224-78f6-4fc6-786f-748d20270df2.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/de/seed_42/24a4e224-78f6-4fc6-786f-748d20270df2.wav"
+  },
+  {
+   "name": "acestep15/981e92e6-d7f6-f889-517f-7344073cc074.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/es/seed_789/981e92e6-d7f6-f889-517f-7344073cc074.wav"
+  },
+  {
+   "name": "acestep15/c96726ba-3461-4c48-6ae5-85035f2e13d5.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/es/seed_1337/c96726ba-3461-4c48-6ae5-85035f2e13d5.wav"
+  },
+  {
+   "name": "acestep15/56fcf326-ef2f-8ff6-161f-138f52c6199d.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/sv/seed_1337/56fcf326-ef2f-8ff6-161f-138f52c6199d.wav"
+  },
+  {
+   "name": "acestep15/785b7567-ba9b-e923-aaa8-56d151737476.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/fr/seed_456/785b7567-ba9b-e923-aaa8-56d151737476.wav"
+  },
+  {
+   "name": "acestep15/134edaac-8064-e3ac-ed7c-07e59ecb8797.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/de/seed_456/134edaac-8064-e3ac-ed7c-07e59ecb8797.wav"
+  },
+  {
+   "name": "acestep15/6f0ae1d8-de85-3b0a-f292-2d1566c41746.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/fr/seed_789/6f0ae1d8-de85-3b0a-f292-2d1566c41746.wav"
+  },
+  {
+   "name": "acestep15/2a919927-325d-fa06-46fb-c64c8865fbc3.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/es/seed_123/2a919927-325d-fa06-46fb-c64c8865fbc3.wav"
+  },
+  {
+   "name": "acestep15/56469c60-869c-7ff8-7b91-c0d4762bef5f.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/de/seed_42/56469c60-869c-7ff8-7b91-c0d4762bef5f.wav"
+  },
+  {
+   "name": "acestep15/85f191cc-0f7f-ce44-2ef0-ad78edbc45a8.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/es/seed_42/85f191cc-0f7f-ce44-2ef0-ad78edbc45a8.wav"
+  },
+  {
+   "name": "acestep15/c73f798a-cf11-4a45-7f15-5e77079baf0d.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/de/seed_789/c73f798a-cf11-4a45-7f15-5e77079baf0d.wav"
+  },
+  {
+   "name": "acestep15/835e96ff-8bbb-f6d6-a61a-7c4ef52f41a2.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/en/seed_789/835e96ff-8bbb-f6d6-a61a-7c4ef52f41a2.wav"
+  },
+  {
+   "name": "acestep15/cf49e39f-a88a-02d9-7023-2c98f88a0115.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/de/seed_1337/cf49e39f-a88a-02d9-7023-2c98f88a0115.wav"
+  },
+  {
+   "name": "acestep15/deb93e20-42f3-5cd0-5014-2f0af0d0959a.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/es/seed_1337/deb93e20-42f3-5cd0-5014-2f0af0d0959a.wav"
+  },
+  {
+   "name": "acestep15/bd0cb9c8-ed35-c346-bf4b-141f9be5fcbd.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/fr/seed_1337/bd0cb9c8-ed35-c346-bf4b-141f9be5fcbd.wav"
+  },
+  {
+   "name": "acestep15/175f9626-d252-40e9-665a-4ad90f25d2c5.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/es/seed_42/175f9626-d252-40e9-665a-4ad90f25d2c5.wav"
+  },
+  {
+   "name": "acestep15/cec8d9c8-a6ba-235a-3d8e-aa06a351fe6f.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/sv/seed_123/cec8d9c8-a6ba-235a-3d8e-aa06a351fe6f.wav"
+  },
+  {
+   "name": "acestep15/5477d86a-36ce-dccd-0c2f-cca49922a895.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/sv/seed_123/5477d86a-36ce-dccd-0c2f-cca49922a895.wav"
+  },
+  {
+   "name": "acestep15/415bb04f-3874-d244-714b-745d91fc7fa0.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/fr/seed_456/415bb04f-3874-d244-714b-745d91fc7fa0.wav"
+  },
+  {
+   "name": "acestep15/06c5fa76-82d9-66dc-aa94-87efd9a00db8.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/de/seed_456/06c5fa76-82d9-66dc-aa94-87efd9a00db8.wav"
+  },
+  {
+   "name": "acestep15/5b124533-a0c0-ee03-9f0a-f2624d17f422.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/sv/seed_42/5b124533-a0c0-ee03-9f0a-f2624d17f422.wav"
+  },
+  {
+   "name": "acestep15/19a29bd1-79bc-698e-6a00-250275ad80a9.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/de/seed_42/19a29bd1-79bc-698e-6a00-250275ad80a9.wav"
+  },
+  {
+   "name": "acestep15/f5bd02b9-013f-e25e-109a-a0e395e39146.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/es/seed_789/f5bd02b9-013f-e25e-109a-a0e395e39146.wav"
+  },
+  {
+   "name": "acestep15/a1c0011b-db00-30e3-48bf-8b0d8720ea51.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/fr/seed_42/a1c0011b-db00-30e3-48bf-8b0d8720ea51.wav"
+  },
+  {
+   "name": "acestep15/50589df8-7ee9-2c3c-f22e-011292bb40b1.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/fr/seed_123/50589df8-7ee9-2c3c-f22e-011292bb40b1.wav"
+  },
+  {
+   "name": "acestep15/cf268d95-83d5-5986-dfa0-633a2f05720f.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/fr/seed_1337/cf268d95-83d5-5986-dfa0-633a2f05720f.wav"
+  },
+  {
+   "name": "acestep15/d1193eb0-e77b-4244-a3ac-c5f869b07311.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/es/seed_42/d1193eb0-e77b-4244-a3ac-c5f869b07311.wav"
+  },
+  {
+   "name": "acestep15/dc9b8316-c33a-2c88-a557-47e7bfe11c1a.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/es/seed_123/dc9b8316-c33a-2c88-a557-47e7bfe11c1a.wav"
+  },
+  {
+   "name": "acestep15/0abfb189-baea-e9db-c9d7-7da7d59b86c3.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/es/seed_789/0abfb189-baea-e9db-c9d7-7da7d59b86c3.wav"
+  },
+  {
+   "name": "acestep15/8771d8de-b3aa-e149-ef11-51b75406a816.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/es/seed_123/8771d8de-b3aa-e149-ef11-51b75406a816.wav"
+  },
+  {
+   "name": "acestep15/cceeb70d-db28-8dbf-4f1f-9bcd256da36d.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/sv/seed_456/cceeb70d-db28-8dbf-4f1f-9bcd256da36d.wav"
+  },
+  {
+   "name": "acestep15/61651d86-15b3-5793-07b8-6292ae1d5e5c.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/es/seed_456/61651d86-15b3-5793-07b8-6292ae1d5e5c.wav"
+  },
+  {
+   "name": "acestep15/d44a7860-0215-c50a-d1fc-325c033ad0ae.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/sv/seed_123/d44a7860-0215-c50a-d1fc-325c033ad0ae.wav"
+  },
+  {
+   "name": "acestep15/9743695d-eba6-db7a-9074-bbc6a1bf6f14.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/fr/seed_789/9743695d-eba6-db7a-9074-bbc6a1bf6f14.wav"
+  },
+  {
+   "name": "acestep15/4301b726-9752-6d30-3bb5-6dda84527b18.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/de/seed_456/4301b726-9752-6d30-3bb5-6dda84527b18.wav"
+  },
+  {
+   "name": "acestep15/0a22d7ac-37bd-6f0c-512a-0b2614117aa2.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/fr/seed_123/0a22d7ac-37bd-6f0c-512a-0b2614117aa2.wav"
+  },
+  {
+   "name": "acestep15/7b8258af-2e82-d711-c9fc-85e956b70662.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/de/seed_789/7b8258af-2e82-d711-c9fc-85e956b70662.wav"
+  },
+  {
+   "name": "acestep15/9df102cb-d65d-4966-4407-adad7f1af107.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/es/seed_789/9df102cb-d65d-4966-4407-adad7f1af107.wav"
+  },
+  {
+   "name": "acestep15/4194999d-a9a4-8427-662a-816e4ec6c578.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/en/seed_123/4194999d-a9a4-8427-662a-816e4ec6c578.wav"
+  },
+  {
+   "name": "acestep15/c8ec5287-5ff8-3d50-2d6f-d60e3c31c345.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/de/seed_789/c8ec5287-5ff8-3d50-2d6f-d60e3c31c345.wav"
+  },
+  {
+   "name": "acestep15/baafb4e3-68c9-9179-56c0-609c6780119c.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/fr/seed_1337/baafb4e3-68c9-9179-56c0-609c6780119c.wav"
+  },
+  {
+   "name": "acestep15/a52c2f72-26c3-a31a-793a-2dc52537bf1b.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/fr/seed_42/a52c2f72-26c3-a31a-793a-2dc52537bf1b.wav"
+  },
+  {
+   "name": "acestep15/ac8d817b-87bc-dd01-b1b1-044808d413e9.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/sv/seed_789/ac8d817b-87bc-dd01-b1b1-044808d413e9.wav"
+  },
+  {
+   "name": "acestep15/db012fdd-2643-9060-426a-33d3ed424214.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/fr/seed_1337/db012fdd-2643-9060-426a-33d3ed424214.wav"
+  },
+  {
+   "name": "acestep15/065108d7-135d-d8a1-34af-21dfa2118eeb.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/es/seed_789/065108d7-135d-d8a1-34af-21dfa2118eeb.wav"
+  },
+  {
+   "name": "acestep15/64c7f53e-5fdb-291c-92c5-208da35d16f0.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/fr/seed_456/64c7f53e-5fdb-291c-92c5-208da35d16f0.wav"
+  },
+  {
+   "name": "acestep15/db96448d-116e-c90c-3107-dad76d3575a3.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/sv/seed_123/db96448d-116e-c90c-3107-dad76d3575a3.wav"
+  },
+  {
+   "name": "acestep15/e9d85409-b50f-e843-63e8-7cd70c48a985.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/fr/seed_42/e9d85409-b50f-e843-63e8-7cd70c48a985.wav"
+  },
+  {
+   "name": "acestep15/66869083-f42e-023d-9fb0-25d78c42cc2b.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/sv/seed_123/66869083-f42e-023d-9fb0-25d78c42cc2b.wav"
+  },
+  {
+   "name": "acestep15/cd5008c6-f21c-4e64-5993-084ce400685a.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/es/seed_123/cd5008c6-f21c-4e64-5993-084ce400685a.wav"
+  },
+  {
+   "name": "acestep15/135a6982-f69b-7557-c722-13bdd7c8c94d.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/es/seed_1337/135a6982-f69b-7557-c722-13bdd7c8c94d.wav"
+  },
+  {
+   "name": "acestep15/4e54683f-0cd4-f67c-9448-0de2ea0d466a.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/fr/seed_123/4e54683f-0cd4-f67c-9448-0de2ea0d466a.wav"
+  },
+  {
+   "name": "acestep15/8730c5e8-5610-f4ae-e2e1-39d0ee487a9d.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/sv/seed_1337/8730c5e8-5610-f4ae-e2e1-39d0ee487a9d.wav"
+  },
+  {
+   "name": "acestep15/d3ec7c2d-0236-5bf4-f630-a71dec054ed4.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/en/seed_789/d3ec7c2d-0236-5bf4-f630-a71dec054ed4.wav"
+  },
+  {
+   "name": "acestep15/5f8c7abd-92f7-4aa0-34c9-eaf65b1ecab1.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/es/seed_1337/5f8c7abd-92f7-4aa0-34c9-eaf65b1ecab1.wav"
+  },
+  {
+   "name": "acestep15/af706bba-b62a-1a7e-cda7-d2982240ac5d.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/sv/seed_456/af706bba-b62a-1a7e-cda7-d2982240ac5d.wav"
+  },
+  {
+   "name": "acestep15/acd8ba7d-19fd-72dd-08b2-5bc5f9f5c854.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/fr/seed_123/acd8ba7d-19fd-72dd-08b2-5bc5f9f5c854.wav"
+  },
+  {
+   "name": "acestep15/716c1154-d8c6-ea19-ad3d-e6592e680a75.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/sv/seed_456/716c1154-d8c6-ea19-ad3d-e6592e680a75.wav"
+  },
+  {
+   "name": "acestep15/c878d6f3-4697-f194-6f55-b1d432363b8f.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/en/seed_42/c878d6f3-4697-f194-6f55-b1d432363b8f.wav"
+  },
+  {
+   "name": "acestep15/9cd68308-b70f-0569-1802-a2793f2c64d5.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/en/seed_456/9cd68308-b70f-0569-1802-a2793f2c64d5.wav"
+  },
+  {
+   "name": "acestep15/1490fdc6-66a2-1f46-8c7d-9863e0b7c912.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/fr/seed_42/1490fdc6-66a2-1f46-8c7d-9863e0b7c912.wav"
+  },
+  {
+   "name": "acestep15/61753f67-fa3d-68be-82ef-10632642ec3b.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/es/seed_789/61753f67-fa3d-68be-82ef-10632642ec3b.wav"
+  },
+  {
+   "name": "acestep15/9bef728e-0bc2-7320-514a-9aaddc8e932a.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/en/seed_1337/9bef728e-0bc2-7320-514a-9aaddc8e932a.wav"
+  },
+  {
+   "name": "acestep15/4d5962af-b955-0c8d-2e4c-d6bd596822f3.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/en/seed_1337/4d5962af-b955-0c8d-2e4c-d6bd596822f3.wav"
+  },
+  {
+   "name": "acestep15/63affab3-b786-2e21-5e78-93d1f1a5735e.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/de/seed_123/63affab3-b786-2e21-5e78-93d1f1a5735e.wav"
+  },
+  {
+   "name": "acestep15/6353a07c-8896-a19c-b163-5652cb905d0e.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/de/seed_1337/6353a07c-8896-a19c-b163-5652cb905d0e.wav"
+  },
+  {
+   "name": "acestep15/d30a394b-9e00-e597-038c-a0fd80d4d4a9.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/en/seed_42/d30a394b-9e00-e597-038c-a0fd80d4d4a9.wav"
+  },
+  {
+   "name": "acestep15/ffd77a5d-7e27-7394-3315-104d7f4edb56.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/en/seed_42/ffd77a5d-7e27-7394-3315-104d7f4edb56.wav"
+  },
+  {
+   "name": "acestep15/2dbd91a0-7bfb-f6d6-9c7b-11d470117458.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/de/seed_1337/2dbd91a0-7bfb-f6d6-9c7b-11d470117458.wav"
+  },
+  {
+   "name": "acestep15/52c52711-1aef-cf87-1edc-d0bc88d5d490.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/en/seed_42/52c52711-1aef-cf87-1edc-d0bc88d5d490.wav"
+  },
+  {
+   "name": "acestep15/04b302d5-58cd-2b13-2e8f-e94154d900d6.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/es/seed_789/04b302d5-58cd-2b13-2e8f-e94154d900d6.wav"
+  },
+  {
+   "name": "acestep15/fb0f2548-74d0-b213-de56-f915cf9590f9.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/sv/seed_1337/fb0f2548-74d0-b213-de56-f915cf9590f9.wav"
+  },
+  {
+   "name": "acestep15/6321d9fb-ccb2-5ff7-46bb-d88e6610922c.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/fr/seed_789/6321d9fb-ccb2-5ff7-46bb-d88e6610922c.wav"
+  },
+  {
+   "name": "acestep15/ee0ed2dc-7129-57b3-9b2b-2d71a659d044.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/en/seed_456/ee0ed2dc-7129-57b3-9b2b-2d71a659d044.wav"
+  },
+  {
+   "name": "acestep15/6bfcddac-4bac-5a24-25a8-17e5fff6e18f.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/de/seed_42/6bfcddac-4bac-5a24-25a8-17e5fff6e18f.wav"
+  },
+  {
+   "name": "acestep15/4b5f57c4-d23d-9dc4-7d9c-e5a854d894de.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/en/seed_42/4b5f57c4-d23d-9dc4-7d9c-e5a854d894de.wav"
+  },
+  {
+   "name": "acestep15/585efcc6-9ca5-6a40-f9ac-b16f675281ae.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/en/seed_1337/585efcc6-9ca5-6a40-f9ac-b16f675281ae.wav"
+  },
+  {
+   "name": "acestep15/456362dc-81ce-635c-6146-fa1ec5cc1e59.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/cinematic_orchestral/fr/seed_42/456362dc-81ce-635c-6146-fa1ec5cc1e59.wav"
+  },
+  {
+   "name": "acestep15/4210417f-7aba-03c0-6186-26161e2f30e9.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/sv/seed_1337/4210417f-7aba-03c0-6186-26161e2f30e9.wav"
+  },
+  {
+   "name": "acestep15/fade629b-d899-ca46-76d2-65198cf738b5.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/fr/seed_1337/fade629b-d899-ca46-76d2-65198cf738b5.wav"
+  },
+  {
+   "name": "acestep15/b25e8a5a-77d5-5071-b113-82952b09e351.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/es/seed_1337/b25e8a5a-77d5-5071-b113-82952b09e351.wav"
+  },
+  {
+   "name": "acestep15/4fd61d25-d6df-a7d1-97a0-1b39a9680636.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/en/seed_123/4fd61d25-d6df-a7d1-97a0-1b39a9680636.wav"
+  },
+  {
+   "name": "acestep15/5a888627-71d0-a9ec-4c2b-40d5ef147cfa.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/lofi_hiphop/es/seed_1337/5a888627-71d0-a9ec-4c2b-40d5ef147cfa.wav"
+  },
+  {
+   "name": "acestep15/90e0e783-e76e-32d2-7eb8-605a2a937247.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/es/seed_42/90e0e783-e76e-32d2-7eb8-605a2a937247.wav"
+  },
+  {
+   "name": "acestep15/f55ff204-1936-237a-596d-22371c2cf42d.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/fr/seed_42/f55ff204-1936-237a-596d-22371c2cf42d.wav"
+  },
+  {
+   "name": "acestep15/a53ab3f3-6812-f33c-d5a0-d7e696285511.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/de/seed_123/a53ab3f3-6812-f33c-d5a0-d7e696285511.wav"
+  },
+  {
+   "name": "acestep15/07ff9495-c136-91bc-58e1-c86f0d085216.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/es/seed_42/07ff9495-c136-91bc-58e1-c86f0d085216.wav"
+  },
+  {
+   "name": "acestep15/52e2daac-0df1-b36a-53c5-ebf627abdbe2.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/fr/seed_1337/52e2daac-0df1-b36a-53c5-ebf627abdbe2.wav"
+  },
+  {
+   "name": "acestep15/9b916698-2286-227f-6a7c-2a89624ecf86.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/sv/seed_123/9b916698-2286-227f-6a7c-2a89624ecf86.wav"
+  },
+  {
+   "name": "acestep15/c94d3bc4-9cd8-f4f5-cf2a-987f3c1d55f8.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/en/seed_1337/c94d3bc4-9cd8-f4f5-cf2a-987f3c1d55f8.wav"
+  },
+  {
+   "name": "acestep15/1a14211c-6843-0615-fc3f-896d2087a9d6.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/sv/seed_1337/1a14211c-6843-0615-fc3f-896d2087a9d6.wav"
+  },
+  {
+   "name": "acestep15/044c8bc3-6e78-6147-f799-07de4f175644.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/fr/seed_42/044c8bc3-6e78-6147-f799-07de4f175644.wav"
+  },
+  {
+   "name": "acestep15/816b8990-5d85-0f73-7dc9-687bbdf311a3.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/sv/seed_1337/816b8990-5d85-0f73-7dc9-687bbdf311a3.wav"
+  },
+  {
+   "name": "acestep15/ae35f591-e0cb-05ac-8787-5e124eee6938.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/de/seed_789/ae35f591-e0cb-05ac-8787-5e124eee6938.wav"
+  },
+  {
+   "name": "acestep15/1b4556b7-ee77-77d1-548a-73ed00236c51.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/es/seed_456/1b4556b7-ee77-77d1-548a-73ed00236c51.wav"
+  },
+  {
+   "name": "acestep15/4a50a375-9a6a-20f3-c2a4-0cb16d1e7188.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/melancholic_indie_folk/en/seed_1337/4a50a375-9a6a-20f3-c2a4-0cb16d1e7188.wav"
+  },
+  {
+   "name": "acestep15/b9e2c59a-9f28-54eb-efdc-85ff3942f0ba.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/fr/seed_123/b9e2c59a-9f28-54eb-efdc-85ff3942f0ba.wav"
+  },
+  {
+   "name": "acestep15/4bd1d8f8-66da-ef41-9fa4-081ffb89b0f1.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/en/seed_1337/4bd1d8f8-66da-ef41-9fa4-081ffb89b0f1.wav"
+  },
+  {
+   "name": "acestep15/f37d01a6-f9b3-6a63-b62f-9f20a7128e78.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/en/seed_789/f37d01a6-f9b3-6a63-b62f-9f20a7128e78.wav"
+  },
+  {
+   "name": "acestep15/d13a4cc9-91d0-4f16-36df-01393466dd01.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/warm_jazz_cafe/fr/seed_42/d13a4cc9-91d0-4f16-36df-01393466dd01.wav"
+  },
+  {
+   "name": "acestep15/5d74864f-ce7c-c435-0014-d8c31b389662.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/de/seed_456/5d74864f-ce7c-c435-0014-d8c31b389662.wav"
+  },
+  {
+   "name": "acestep15/3a9d626b-38fa-989f-a544-407889134d8f.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dreamy_ambient/en/seed_123/3a9d626b-38fa-989f-a544-407889134d8f.wav"
+  },
+  {
+   "name": "acestep15/f0cdc737-a4c9-04cd-8da5-1e8896a409ee.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/energetic_hyperpop/en/seed_789/f0cdc737-a4c9-04cd-8da5-1e8896a409ee.wav"
+  },
+  {
+   "name": "acestep15/366017a8-5e55-0ccd-301b-13be0d59f221.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/psychedelic_rock/sv/seed_1337/366017a8-5e55-0ccd-301b-13be0d59f221.wav"
+  },
+  {
+   "name": "acestep15/f8cb99cd-c24e-7d81-790a-303ef075e2c8.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/acoustic_waltz/sv/seed_789/f8cb99cd-c24e-7d81-790a-303ef075e2c8.wav"
+  },
+  {
+   "name": "acestep15/63514644-ebed-057f-1dc8-3b2926a4c33c.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/dark_techno/sv/seed_123/63514644-ebed-057f-1dc8-3b2926a4c33c.wav"
+  },
+  {
+   "name": "acestep15/348d75e5-6bc7-b571-f015-f3de88e45a4c.wav",
+   "url": "https://huggingface.co/datasets/jacobrrak/ace-step-multilingual/resolve/main/disco_funk/en/seed_1337/348d75e5-6bc7-b571-f015-f3de88e45a4c.wav"
+  }
+ ],
+ "yue2_web": [
+  {
+   "name": "yue2_web/acoustic-folk.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/acoustic-folk.mp3"
+  },
+  {
+   "name": "yue2_web/ambient.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/ambient.mp3"
+  },
+  {
+   "name": "yue2_web/cinematic-orchestral.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/cinematic-orchestral.mp3"
+  },
+  {
+   "name": "yue2_web/edm.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/edm.mp3"
+  },
+  {
+   "name": "yue2_web/hip-hop-beat.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/hip-hop-beat.mp3"
+  },
+  {
+   "name": "yue2_web/jazz.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/jazz.mp3"
+  },
+  {
+   "name": "yue2_web/kids-song.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/kids-song.mp3"
+  },
+  {
+   "name": "yue2_web/lofi.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/lofi.mp3"
+  },
+  {
+   "name": "yue2_web/pop-with-vocals.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/pop-with-vocals.mp3"
+  },
+  {
+   "name": "yue2_web/rock.mp3",
+   "url": "https://huggingface.co/datasets/auteo/yue2-music-samples/resolve/main/music/rock.mp3"
+  }
+ ],
+ "musdb": [
+  {
+   "name": "musdb/AM Contra - Heart Peripheral",
+   "zip": [
+    17417739923,
+    33401093,
+    45
+   ]
+  },
+  {
+   "name": "musdb/Al James - Schoolboy Facination",
+   "zip": [
+    15937647413,
+    32589100,
+    48
+   ]
+  },
+  {
+   "name": "musdb/Angels In Amplifiers - I'm Alright",
+   "zip": [
+    21844828057,
+    29274504,
+    51
+   ]
+  },
+  {
+   "name": "musdb/Arise - Run Run Run",
+   "zip": [
+    17716022716,
+    35943266,
+    36
+   ]
+  },
+  {
+   "name": "musdb/BKS - Bulldozer",
+   "zip": [
+    19360198761,
+    54053240,
+    32
+   ]
+  },
+  {
+   "name": "musdb/BKS - Too Much",
+   "zip": [
+    18652023812,
+    35446848,
+    31
+   ]
+  },
+  {
+   "name": "musdb/Ben Carrigan - We'll Talk About It All Tonight",
+   "zip": [
+    17097038779,
+    36042496,
+    63
+   ]
+  },
+  {
+   "name": "musdb/Bobby Nobody - Stitch Up",
+   "zip": [
+    21532124901,
+    34703304,
+    41
+   ]
+  },
+  {
+   "name": "musdb/Buitraker - Revo X",
+   "zip": [
+    14928683514,
+    44538065,
+    35
+   ]
+  },
+  {
+   "name": "musdb/Carlos Gonzalez - A Place For Us",
+   "zip": [
+    20131080699,
+    38462744,
+    49
+   ]
+  },
+  {
+   "name": "musdb/Cristina Vane - So Easy",
+   "zip": [
+    22316899046,
+    40651468,
+    40
+   ]
+  },
+  {
+   "name": "musdb/Detsky Sad - Walkie Talkie",
+   "zip": [
+    18759057778,
+    30918798,
+    43
+   ]
+  },
+  {
+   "name": "musdb/Enda Reilly - Cur An Long Ag Seol",
+   "zip": [
+    21389164191,
+    30105683,
+    50
+   ]
+  },
+  {
+   "name": "musdb/Forkupines - Semantics",
+   "zip": [
+    16725102519,
+    43643577,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Georgia Wonder - Siren",
+   "zip": [
+    21236210285,
+    70378290,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Girls Under Glass - We Feel Alright",
+   "zip": [
+    18943887249,
+    52121308,
+    52
+   ]
+  },
+  {
+   "name": "musdb/Hollow Ground - Ill Fate",
+   "zip": [
+    16392968639,
+    23504862,
+    41
+   ]
+  },
+  {
+   "name": "musdb/James Elder & Mark M Thompson - The English Actor",
+   "zip": [
+    22624173454,
+    32381842,
+    66
+   ]
+  },
+  {
+   "name": "musdb/Juliet's Rescue - Heartbeats",
+   "zip": [
+    21703026634,
+    42212707,
+    45
+   ]
+  },
+  {
+   "name": "musdb/Little Chicago's Finest - My Own",
+   "zip": [
+    15531919055,
+    44739855,
+    49
+   ]
+  },
+  {
+   "name": "musdb/Louis Cressy Band - Good Time",
+   "zip": [
+    18098740929,
+    46075240,
+    46
+   ]
+  },
+  {
+   "name": "musdb/Lyndsey Ollard - Catching Up",
+   "zip": [
+    20987057582,
+    33884086,
+    45
+   ]
+  },
+  {
+   "name": "musdb/M.E.R.C. Music - Knockout",
+   "zip": [
+    15095632460,
+    42532013,
+    42
+   ]
+  },
+  {
+   "name": "musdb/Moosmusic - Big Dummy Shake",
+   "zip": [
+    16871560852,
+    32207017,
+    44
+   ]
+  },
+  {
+   "name": "musdb/Motor Tapes - Shore",
+   "zip": [
+    17566418991,
+    36823100,
+    36
+   ]
+  },
+  {
+   "name": "musdb/Mu - Too Bright",
+   "zip": [
+    19673503825,
+    43247747,
+    32
+   ]
+  },
+  {
+   "name": "musdb/Nerve 9 - Pray For The Rain",
+   "zip": [
+    19876393893,
+    54630881,
+    44
+   ]
+  },
+  {
+   "name": "musdb/PR - Happy Daze",
+   "zip": [
+    19997327377,
+    25825339,
+    32
+   ]
+  },
+  {
+   "name": "musdb/PR - Oh No",
+   "zip": [
+    15388070620,
+    11641458,
+    27
+   ]
+  },
+  {
+   "name": "musdb/Punkdisco - Oral Hygiene",
+   "zip": [
+    18222459002,
+    32380357,
+    41
+   ]
+  },
+  {
+   "name": "musdb/Raft Monk - Tiring",
+   "zip": [
+    18504568242,
+    33753325,
+    35
+   ]
+  },
+  {
+   "name": "musdb/Sambasevam Shanmugam - Kaathaadi",
+   "zip": [
+    20286224174,
+    49860946,
+    49
+   ]
+  },
+  {
+   "name": "musdb/Secretariat - Borderline",
+   "zip": [
+    17274720336,
+    44622956,
+    41
+   ]
+  },
+  {
+   "name": "musdb/Secretariat - Over The Top",
+   "zip": [
+    22483494265,
+    39919845,
+    43
+   ]
+  },
+  {
+   "name": "musdb/Side Effects Project - Sing With Me",
+   "zip": [
+    20851313985,
+    38820864,
+    52
+   ]
+  },
+  {
+   "name": "musdb/Signe Jakobsen - What Have You Done To Me",
+   "zip": [
+    15661429128,
+    27452119,
+    58
+   ]
+  },
+  {
+   "name": "musdb/Skelpolu - Resurrection",
+   "zip": [
+    17899543563,
+    63791210,
+    40
+   ]
+  },
+  {
+   "name": "musdb/Speak Softly - Broken Man",
+   "zip": [
+    21984798136,
+    39798567,
+    42
+   ]
+  },
+  {
+   "name": "musdb/Speak Softly - Like Horses",
+   "zip": [
+    16107516975,
+    49320108,
+    43
+   ]
+  },
+  {
+   "name": "musdb/The Doppler Shift - Atrophy",
+   "zip": [
+    20505568497,
+    53234700,
+    44
+   ]
+  },
+  {
+   "name": "musdb/The Easton Ellises (Baumi) - SDRNR",
+   "zip": [
+    19520565451,
+    37971820,
+    51
+   ]
+  },
+  {
+   "name": "musdb/The Easton Ellises - Falcon 69",
+   "zip": [
+    20694775585,
+    39989858,
+    47
+   ]
+  },
+  {
+   "name": "musdb/The Long Wait - Dark Horses",
+   "zip": [
+    19145115431,
+    46582322,
+    44
+   ]
+  },
+  {
+   "name": "musdb/The Mountaineering Club - Mallory",
+   "zip": [
+    15787224717,
+    38195599,
+    50
+   ]
+  },
+  {
+   "name": "musdb/The Sunshine Garcia Band - For I Am The Moon",
+   "zip": [
+    15304537176,
+    49101348,
+    61
+   ]
+  },
+  {
+   "name": "musdb/Timboz - Pony",
+   "zip": [
+    16556557344,
+    40688289,
+    30
+   ]
+  },
+  {
+   "name": "musdb/Tom McKenzie - Directions",
+   "zip": [
+    16981803761,
+    27580484,
+    42
+   ]
+  },
+  {
+   "name": "musdb/Triviul feat. The Fiend - Widow",
+   "zip": [
+    22144819475,
+    35894366,
+    48
+   ]
+  },
+  {
+   "name": "musdb/We Fell From The Sky - Not You",
+   "zip": [
+    18359575661,
+    33092688,
+    47
+   ]
+  },
+  {
+   "name": "musdb/Zeno - Signs",
+   "zip": [
+    16283725612,
+    37853285,
+    29
+   ]
+  },
+  {
+   "name": "musdb/A Classic Education - NightOwl",
+   "zip": [
+    3953151812,
+    28279972,
+    48
+   ]
+  },
+  {
+   "name": "musdb/ANiMAL - Clinic A",
+   "zip": [
+    8516818032,
+    39260822,
+    35
+   ]
+  },
+  {
+   "name": "musdb/ANiMAL - Easy Tiger",
+   "zip": [
+    10959228454,
+    33634607,
+    37
+   ]
+  },
+  {
+   "name": "musdb/ANiMAL - Rockshow",
+   "zip": [
+    7518178408,
+    26463203,
+    35
+   ]
+  },
+  {
+   "name": "musdb/Actions - Devil's Words",
+   "zip": [
+    9596719193,
+    32609324,
+    41
+   ]
+  },
+  {
+   "name": "musdb/Actions - One Minute Smile",
+   "zip": [
+    4068577359,
+    26992061,
+    44
+   ]
+  },
+  {
+   "name": "musdb/Actions - South Of The Water",
+   "zip": [
+    7103377244,
+    28954058,
+    46
+   ]
+  },
+  {
+   "name": "musdb/Aimee Norwich - Child",
+   "zip": [
+    5724720302,
+    28857571,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Alexander Ross - Goodbye Bolero",
+   "zip": [
+    13372698490,
+    66200220,
+    49
+   ]
+  },
+  {
+   "name": "musdb/Alexander Ross - Velvet Curtain",
+   "zip": [
+    13130673588,
+    78184231,
+    49
+   ]
+  },
+  {
+   "name": "musdb/Angela Thomas Wade - Milk Cow Blues",
+   "zip": [
+    3703353032,
+    33818506,
+    53
+   ]
+  },
+  {
+   "name": "musdb/Atlantis Bound - It Was My Fault For Waiting",
+   "zip": [
+    829979565,
+    38645669,
+    62
+   ]
+  },
+  {
+   "name": "musdb/Auctioneer - Our Future Faces",
+   "zip": [
+    5869580134,
+    34188831,
+    47
+   ]
+  },
+  {
+   "name": "musdb/AvaLuna - Waterduct",
+   "zip": [
+    5600148598,
+    39831376,
+    37
+   ]
+  },
+  {
+   "name": "musdb/BigTroubles - Phantom",
+   "zip": [
+    5449825288,
+    24875404,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Bill Chudziak - Children Of No-one",
+   "zip": [
+    10440802240,
+    35725881,
+    52
+   ]
+  },
+  {
+   "name": "musdb/Black Bloc - If You Want Success",
+   "zip": [
+    6438501443,
+    64321270,
+    50
+   ]
+  },
+  {
+   "name": "musdb/Celestial Shore - Die For Us",
+   "zip": [
+    7690502138,
+    46576283,
+    46
+   ]
+  },
+  {
+   "name": "musdb/Chris Durban - Celebrate",
+   "zip": [
+    8872442915,
+    48164128,
+    42
+   ]
+  },
+  {
+   "name": "musdb/Clara Berry And Wooldog - Air Traffic",
+   "zip": [
+    7408227268,
+    26675917,
+    55
+   ]
+  },
+  {
+   "name": "musdb/Clara Berry And Wooldog - Stella",
+   "zip": [
+    4854848288,
+    31004474,
+    50
+   ]
+  },
+  {
+   "name": "musdb/Clara Berry And Wooldog - Waltz For My Victims",
+   "zip": [
+    6986340121,
+    27200236,
+    64
+   ]
+  },
+  {
+   "name": "musdb/Cnoc An Tursa - Bannockburn",
+   "zip": [
+    4570278689,
+    48557828,
+    45
+   ]
+  },
+  {
+   "name": "musdb/Creepoid - OldTree",
+   "zip": [
+    2317456798,
+    49621192,
+    36
+   ]
+  },
+  {
+   "name": "musdb/Dark Ride - Burning Bridges",
+   "zip": [
+    14459147653,
+    37555485,
+    45
+   ]
+  },
+  {
+   "name": "musdb/Dreamers Of The Ghetto - Heavy Love",
+   "zip": [
+    3120757508,
+    47180134,
+    53
+   ]
+  },
+  {
+   "name": "musdb/Drumtracks - Ghost Bitch",
+   "zip": [
+    9285040677,
+    55974733,
+    42
+   ]
+  },
+  {
+   "name": "musdb/Faces On Film - Waiting For Ga",
+   "zip": [
+    13759769553,
+    42762302,
+    48
+   ]
+  },
+  {
+   "name": "musdb/Fergessen - Back From The Start",
+   "zip": [
+    12764042721,
+    25647670,
+    49
+   ]
+  },
+  {
+   "name": "musdb/Fergessen - Nos Palpitants",
+   "zip": [
+    6577240743,
+    30914733,
+    44
+   ]
+  },
+  {
+   "name": "musdb/Fergessen - The Wind",
+   "zip": [
+    1796149298,
+    30137479,
+    38
+   ]
+  },
+  {
+   "name": "musdb/Flags - 54",
+   "zip": [
+    10799334238,
+    45108038,
+    28
+   ]
+  },
+  {
+   "name": "musdb/Giselle - Moss",
+   "zip": [
+    14185786651,
+    31855696,
+    32
+   ]
+  },
+  {
+   "name": "musdb/Grants - PunchDrunk",
+   "zip": [
+    3270493562,
+    32797435,
+    37
+   ]
+  },
+  {
+   "name": "musdb/Helado Negro - Mitad Del Mundo",
+   "zip": [
+    9735042111,
+    28975327,
+    48
+   ]
+  },
+  {
+   "name": "musdb/Hezekiah Jones - Borrowed Heart",
+   "zip": [
+    2112255514,
+    39743405,
+    49
+   ]
+  },
+  {
+   "name": "musdb/Hollow Ground - Left Blind",
+   "zip": [
+    14083886048,
+    25852254,
+    44
+   ]
+  },
+  {
+   "name": "musdb/Hop Along - Sister Cities",
+   "zip": [
+    6193175195,
+    46757941,
+    43
+   ]
+  },
+  {
+   "name": "musdb/Invisible Familiars - Disturbing Wildlife",
+   "zip": [
+    5001659009,
+    35123791,
+    59
+   ]
+  },
+  {
+   "name": "musdb/James May - All Souls Moon",
+   "zip": [
+    1673425609,
+    34040542,
+    44
+   ]
+  },
+  {
+   "name": "musdb/James May - Dont Let Go",
+   "zip": [
+    8058452329,
+    38721756,
+    41
+   ]
+  },
+  {
+   "name": "musdb/James May - If You Say",
+   "zip": [
+    8198905506,
+    32845793,
+    40
+   ]
+  },
+  {
+   "name": "musdb/James May - On The Line",
+   "zip": [
+    3437654239,
+    41736615,
+    41
+   ]
+  },
+  {
+   "name": "musdb/Jay Menon - Through My Eyes",
+   "zip": [
+    14744852608,
+    37991604,
+    45
+   ]
+  },
+  {
+   "name": "musdb/Johnny Lokke - Promises & Lies",
+   "zip": [
+    9078311691,
+    47041365,
+    48
+   ]
+  },
+  {
+   "name": "musdb/Johnny Lokke - Whisper To A Scream",
+   "zip": [
+    7887918131,
+    42281831,
+    52
+   ]
+  },
+  {
+   "name": "musdb/Jokers, Jacks & Kings - Sea Of Leaves",
+   "zip": [
+    299015397,
+    31322524,
+    55
+   ]
+  },
+  {
+   "name": "musdb/Leaf - Come Around",
+   "zip": [
+    459559210,
+    40900885,
+    36
+   ]
+  },
+  {
+   "name": "musdb/Leaf - Summerghost",
+   "zip": [
+    5325346281,
+    35994844,
+    36
+   ]
+  },
+  {
+   "name": "musdb/Leaf - Wicked",
+   "zip": [
+    3837181985,
+    29972125,
+    31
+   ]
+  },
+  {
+   "name": "musdb/Lushlife - Toynbee Suite",
+   "zip": [
+    12167061081,
+    98393804,
+    42
+   ]
+  },
+  {
+   "name": "musdb/Matthew Entwistle - Dont You Ever",
+   "zip": [
+    10659759514,
+    17252593,
+    51
+   ]
+  },
+  {
+   "name": "musdb/Meaxic - Take A Step",
+   "zip": [
+    1527411982,
+    46712256,
+    38
+   ]
+  },
+  {
+   "name": "musdb/Meaxic - You Listen",
+   "zip": [
+    11174038991,
+    66013807,
+    37
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - 80s Rock",
+   "zip": [
+    6261734455,
+    6171422,
+    40
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Beatles",
+   "zip": [
+    13975135641,
+    6103510,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Britpop",
+   "zip": [
+    4641074496,
+    6222005,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Country1",
+   "zip": [
+    13998128786,
+    5713521,
+    40
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Country2",
+   "zip": [
+    9638611520,
+    2901096,
+    40
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Disco",
+   "zip": [
+    6671226308,
+    20359702,
+    37
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Gospel",
+   "zip": [
+    1358618973,
+    12678988,
+    38
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Grunge",
+   "zip": [
+    11441898136,
+    6830357,
+    38
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Hendrix",
+   "zip": [
+    10338469645,
+    3128434,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Punk",
+   "zip": [
+    694167685,
+    4880285,
+    36
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Reggae",
+   "zip": [
+    13447923593,
+    2915672,
+    38
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Rock",
+   "zip": [
+    5044167442,
+    2212698,
+    36
+   ]
+  },
+  {
+   "name": "musdb/Music Delta - Rockabilly",
+   "zip": [
+    13464558696,
+    4334592,
+    42
+   ]
+  },
+  {
+   "name": "musdb/Night Panther - Fire",
+   "zip": [
+    2658123019,
+    34801006,
+    38
+   ]
+  },
+  {
+   "name": "musdb/North To Alaska - All The Same",
+   "zip": [
+    12373507666,
+    37922682,
+    48
+   ]
+  },
+  {
+   "name": "musdb/Patrick Talbot - A Reason To Leave",
+   "zip": [
+    5160405620,
+    40903767,
+    52
+   ]
+  },
+  {
+   "name": "musdb/Patrick Talbot - Set Me Free",
+   "zip": [
+    2494780352,
+    45434615,
+    46
+   ]
+  },
+  {
+   "name": "musdb/Phre The Eon - Everybody's Falling Apart",
+   "zip": [
+    4381682778,
+    36748327,
+    58
+   ]
+  },
+  {
+   "name": "musdb/Port St Willow - Stay Even",
+   "zip": [
+    1015051801,
+    50527349,
+    44
+   ]
+  },
+  {
+   "name": "musdb/Remember December - C U Next Time",
+   "zip": [
+    4231708902,
+    37644761,
+    51
+   ]
+  },
+  {
+   "name": "musdb/Secret Mountains - High Horse",
+   "zip": [
+    1262412852,
+    58643424,
+    47
+   ]
+  },
+  {
+   "name": "musdb/Skelpolu - Human Mistakes",
+   "zip": [
+    9935292090,
+    52292791,
+    43
+   ]
+  },
+  {
+   "name": "musdb/Skelpolu - Together Alone",
+   "zip": [
+    146509888,
+    52669618,
+    43
+   ]
+  },
+  {
+   "name": "musdb/Snowmine - Curfews",
+   "zip": [
+    7283062189,
+    45774331,
+    36
+   ]
+  },
+  {
+   "name": "musdb/Spike Mullings - Mike's Sulking",
+   "zip": [
+    12901136896,
+    41145992,
+    49
+   ]
+  },
+  {
+   "name": "musdb/St Vitus - Word Gets Around",
+   "zip": [
+    14605073769,
+    37905781,
+    45
+   ]
+  },
+  {
+   "name": "musdb/Steven Clark - Bounty",
+   "zip": [
+    10152765745,
+    47060174,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Strand Of Oaks - Spacestation",
+   "zip": [
+    8679292853,
+    38658834,
+    47
+   ]
+  },
+  {
+   "name": "musdb/Sweet Lights - You Let Me Down",
+   "zip": [
+    12626554431,
+    63806379,
+    48
+   ]
+  },
+  {
+   "name": "musdb/Swinging Steaks - Lost My Way",
+   "zip": [
+    6856170485,
+    49110799,
+    47
+   ]
+  },
+  {
+   "name": "musdb/The Districts - Vermont",
+   "zip": [
+    1936825110,
+    37145360,
+    41
+   ]
+  },
+  {
+   "name": "musdb/The Long Wait - Back Home To Blue",
+   "zip": [
+    13914375321,
+    40876160,
+    51
+   ]
+  },
+  {
+   "name": "musdb/The Scarlet Brand - Les Fleurs Du Mal",
+   "zip": [
+    11372830417,
+    47593188,
+    55
+   ]
+  },
+  {
+   "name": "musdb/The So So Glos - Emergency",
+   "zip": [
+    14315426542,
+    27565579,
+    44
+   ]
+  },
+  {
+   "name": "musdb/The Wrong'Uns - Rothko",
+   "zip": [
+    10582245981,
+    31955767,
+    40
+   ]
+  },
+  {
+   "name": "musdb/Tim Taler - Stalker",
+   "zip": [
+    10292976507,
+    34583096,
+    37
+   ]
+  },
+  {
+   "name": "musdb/Titanium - Haunted Age",
+   "zip": [
+    9458088277,
+    38414151,
+    40
+   ]
+  },
+  {
+   "name": "musdb/Traffic Experiment - Once More (With Feeling)",
+   "zip": [
+    2916668677,
+    66997237,
+    63
+   ]
+  },
+  {
+   "name": "musdb/Traffic Experiment - Sirens",
+   "zip": [
+    11821166043,
+    68259383,
+    45
+   ]
+  },
+  {
+   "name": "musdb/Triviul - Angelsaint",
+   "zip": [
+    11575054100,
+    37091861,
+    38
+   ]
+  },
+  {
+   "name": "musdb/Triviul - Dorothy",
+   "zip": [
+    4727986985,
+    28581027,
+    35
+   ]
+  },
+  {
+   "name": "musdb/Voelund - Comfort Lives In Belief",
+   "zip": [
+    6001059734,
+    31792586,
+    51
+   ]
+  },
+  {
+   "name": "musdb/Wall Of Death - Femme",
+   "zip": [
+    13590734301,
+    37884581,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Young Griffo - Blood To Bone",
+   "zip": [
+    8353973853,
+    39416865,
+    46
+   ]
+  },
+  {
+   "name": "musdb/Young Griffo - Facade",
+   "zip": [
+    3570003542,
+    27379829,
+    39
+   ]
+  },
+  {
+   "name": "musdb/Young Griffo - Pennies",
+   "zip": [
+    635260192,
+    41886497,
+    40
+   ]
+  }
+ ]
+}

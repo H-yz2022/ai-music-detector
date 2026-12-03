@@ -51,12 +51,18 @@ MP3_RATES = [sr / n for sr in (44100, 48000) for n in (1152, 576)]
 def modulation(blob):
     """(2, len(GRID)) modulation spectra of one song, and its sample rate; None if unusable."""
     import soundfile as sf
-    from scipy.signal import butter, decimate, sosfiltfilt
     with sf.SoundFile(io.BytesIO(blob)) as snd:
         sr = snd.samplerate
         x = snd.read(int(sr * SECONDS), dtype="float32", always_2d=True).mean(1)
     if sr < 32000 or len(x) < sr * 20:
         return None, sr
+    return modulation_x(x, sr), sr
+
+
+def modulation_x(x, sr):
+    """(2, len(GRID)) modulation spectra of mono samples x (the first SECONDS are used)."""
+    from scipy.signal import butter, decimate, sosfiltfilt
+    x = np.asarray(x[: int(sr * SECONDS)])
     out = np.zeros((len(BANDS), len(GRID)), np.float32)
     for k, (lo, hi) in enumerate(BANDS):
         hi = min(hi, 0.45 * sr)
@@ -72,7 +78,7 @@ def modulation(blob):
         spec = np.abs(np.fft.rfft(e, n=int(er * 60)))  # zero-padded to 1/60 Hz bins, read at 1/30 Hz
         f = np.fft.rfftfreq(int(er * 60), 1 / er)
         out[k] = np.interp(GRID, f, spec)
-    return out, sr
+    return out
 
 
 def work(job):
