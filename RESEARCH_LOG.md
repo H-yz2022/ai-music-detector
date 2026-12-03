@@ -1336,6 +1336,34 @@ frame or granule rate, and at that rate at least half of its songs score above 9
 - Suno, which has a strong comb, shows no flicker either. So this does not prove the decoders leave no time trace; it
   shows none is visible at this resolution in 30 s of MP3 audio. A sharper test would need lossless audio.
 
+## A fresh test on never-used sources (fresh_test.py)
+
+The rules and the song picks were committed before any song was scored (commit 1e7fbe2): the shipped model,
+`predict`'s exact pipeline (30 s windows, median, classifier or spacing bank), the 5% cut-off of that rule, and
+Wilson 95% intervals. All four sources are new to the project. About 7.9 GB streamed; only scores and features kept
+(`features_tm\fresh_test\`, 110 MB). ccMixter was planned as a second real source but its server refuses script
+downloads (HTTP 403), so it was dropped before scoring.
+
+| Source | Songs | Flagged | 95% interval | Classifier alone | predict's levels: likely real / unsure / likely AI |
+|---|---|---|---|---|---|
+| YuE2 (a generator family never trained on, lossless) | 120 | **95.0%** | 89.5–97.7% | 84.2% | 2 / 33 / 65% |
+| ACE-Step 1.5 Turbo (newer version of a trained family, 30 s clips) | 150 | **100%** | 97.5–100% | 92.7% | 0 / 1 / 99% |
+| YuE2 through a web service (MP3) | 10 | 90% | 60–98% | 100% | 0 / 30 / 70% |
+| MUSDB18-HQ (real studio mixes, lossless) | 150 | **3.3%** | 1.4–7.6% | 2.7% | 84 / 15 / 1% |
+
+What earlier tests predicted: 66.6% for a family never trained on, 5.2% of real songs flagged. Both came out
+better here.
+
+- **Why YuE2 is caught so well:** both new generators make 48 kHz audio with combs at multiples of 25 Hz (exact
+  spacings 150, 250, 100 Hz). The bank catches them through spacings already in it (HeartMuLa 75 Hz, AudioLDM 100 Hz,
+  SongGen 50 Hz). So "a new family" here still shares a comb family with trained ones. A new generator with no comb
+  (like Lyria) would not be caught this way. 82% of YuE2's flags come from the bank, not the classifier.
+- **Real songs:** 3.3% flagged at the 5% cut-off, in line with earlier tests. But predict's "unsure" level (above
+  90% of real training songs) shows for 15% of these studio mixes, not 10%. So "unsure" is a weak signal on its own.
+- Limits: only one real source (150 songs, wide interval); ACE-Step clips are 30 s (one window); 10 web MP3s is
+  too few to say anything alone.
+- This set is now used: a later model checked on it must say so.
+
 ## Status and next steps (Nov 25, 2026)
 
 - Bump removal (`remove_bumps()`, `comb_score(..., bump_hz=15)`) and the precise comb (`precise_comb()`) are in
@@ -1385,6 +1413,8 @@ frame or granule rate, and at that rate at least half of its songs score above 9
      spacing look the same, so it ends where `--joint` already is (about 60% at 6% false alarms). Not used.
   13. Done: a frame-rate trace in time for Lyria / Mubert / Mureka (`frame_probe.py`): none by the rule. Their
      whole-number peaks look like steady round tempos, not a decoder trace.
+  14. Done: fresh test on never-used sources (`fresh_test.py`, rules committed first): YuE2 95%, ACE-Step 1.5 100%,
+     real studio mixes 3.3% flagged. New generators with a 25 Hz-family comb are caught; no-comb ones remain the gap.
   6. fresh44 and the live concerts have now also been used to judge the new features, so a model chosen from
      these results needs a new, unused test set.
 
@@ -1571,6 +1601,7 @@ the model can learn "MP3 vs WAV" instead of "AI vs real".
 | `model_zoo.py` | Classifier settings, feature transforms (sqrt, log, pooling, standardizing, PCA) and other linear models (SVM, ridge, LDA, raw + sqrt average), each with and without the bank: cv, fresh, `--logo` → `reports/model_zoo.json` |
 | `speed_test.py` | Undo a small speed change (comb near a known spacing → stretch the fakeprints back), one shared or two separate cut-offs, vs the default: cv, fresh44, new real songs, robustness songs → `reports/speed_test.json` |
 | `frame_probe.py` | Streams 30 s of Lyria, Mubert, Mureka, Suno and real songs; modulation spectrum (loudness flicker 5–400 Hz) per song → `features_tm\frame_probe\`, `reports/frame_probe.json` |
+| `fresh_test.py` | Fresh test, rules fixed first: YuE2, ACE-Step 1.5, YuE2 web MP3, MUSDB18-HQ, scored once with `predict`'s pipeline → `features_tmresh_test\`, `reports/fresh_test.json` (picks: `reports/fresh_test_plan.json`) |
 | `robust_test.py` | Robustness: 220 songs changed 11 ways (speed, pitch, tempo, MP3/Ogg re-encode, EQ, noise), scored by every model → `reports\robust_test.json` (`--rescore` re-scores saved fakeprints) |
 | `more_real.py` | 1,500 more varied real songs (FMA large, Internet Archive netlabels and Live Music Archive), fakeprints only → `features_hq\more_real\` |
 | `more44_test.py` | 2,762 more AI songs (Udio, Mureka, HeartMuLa, Sonauto, Lyria Pro 3) read from tar, parquet and single files; before/after tests (`--family`: per-family classifier) |
@@ -1608,3 +1639,7 @@ and [HAIM](https://huggingface.co/datasets/mippia/HAIM) (Lyria Pro 3, CC BY-NC 4
 `more_real.py` uses FMA large and the Internet Archive's [netlabels](https://archive.org/details/netlabels)
 (Creative Commons) and [Live Music Archive](https://archive.org/details/etree) (trade-friendly live recordings)
 collections: 30 s of each song is read, and only fakeprints are kept.
+`fresh_test.py` uses [YuE2 minted corpus](https://huggingface.co/datasets/Mothersuperior/yue2-minted-corpus)
+(YuE2-3B, CC BY-NC 4.0), [ACE-Step multilingual](https://huggingface.co/datasets/jacobrrak/ace-step-multilingual)
+(ACE-Step 1.5 Turbo; no license given), [auteo/yue2-music-samples](https://huggingface.co/datasets/auteo/yue2-music-samples)
+(CC BY 4.0) and [MUSDB18-HQ](https://zenodo.org/records/3338373) (research use): only scores and features are kept.
