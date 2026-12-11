@@ -3,7 +3,7 @@
 Is a song made by AI? This tool answers from the audio alone, by looking for a hidden trace that AI music
 generators leave in the sound's frequency spectrum.
 
-**Try it:** [web demo]([#web-demo](https://ai-music-detector-demo.streamlit.app/)) (upload a song, see the answer and the song's "fingerprint").
+**Try it:** [web demo](https://ai-music-detector-demo.streamlit.app/) (upload a song, see the answer and the song's "fingerprint").
 
 It re-implements the method of **"A Fourier Explanation of AI-music Artifacts"** (Afchar, Meseguer-Brocal, Akesbi,
 Hennequin, ISMIR 2025, [arXiv:2506.19108](https://arxiv.org/abs/2506.19108)) and tests it much further: on about 20
