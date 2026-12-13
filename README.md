@@ -30,10 +30,10 @@ All numbers below were measured on songs the model never trained on.
 
 | Test | Result |
 |---|---|
-| 17 generators it was trained on (cross-validated) | **90%** of AI songs caught (classifier), with 5% of real songs flagged |
+| 17 generators it was trained on (cross-validated) | **85%** of AI songs caught by the full tool, 90% by the classifier alone, with about 5% of real songs flagged |
 | New songs: Suno V5.5 / MiniMax / Lyria 3 (MiniMax and Lyria 3 never trained on) | **100% / 96% / 4%** caught |
 | 1,454 real songs never used (fresh44, Jamendo, mixtapes, community uploads) | **5.1%** flagged |
-| A generator family left out of training, one at a time | **67%** caught on average: Stable Audio 94%, ElevenLabs 90%, Sonauto 55%, but Mureka 21%, Udio 6%, Lyria 4% |
+| A generator family left out of training, one at a time | **67%** caught by the full tool, 65% by the classifier alone. Full tool by family: Stable Audio 94%, ElevenLabs 90%, Sonauto 55%, but Mureka 21%, Udio 6%, Lyria 4% |
 | A 1% speed change | Breaks it (about 5% caught); `--joint` (classifier or precise comb) still catches about 60% |
 
 **What I learned:**
