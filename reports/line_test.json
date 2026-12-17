@@ -1,0 +1,1097 @@
+{
+ "sha256": "4c08731600a1c74a",
+ "groups": [
+  "acestep (86.134 Hz)",
+  "audioldm / mureka (100.003 Hz)",
+  "brev / suno (199.998 Hz)",
+  "diffrhythm (21.533 Hz)",
+  "elevenlabs / musicgen / songgen (50.000 Hz)",
+  "heartmula (25.000 Hz)",
+  "lyria (no comb)",
+  "mubert (no comb)",
+  "producer (1378.149 Hz)",
+  "sonauto (43.067 Hz)",
+  "stableaudio (172.265 Hz)",
+  "udio (23.438 Hz)"
+ ],
+ "N_L": 13.657402719178613,
+ "cv": {
+  "acestep": {
+   "line": 0.9932203389830508,
+   "right": 0.9932203389830508,
+   "wrong": 0.0,
+   "group or speed line": 0.9932203389830508,
+   "right among group or speed lines": 1.0,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "audioldm": {
+   "line": 0.0017035775127768314,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0017035775127768314,
+   "speed error (points, median, right group)": null
+  },
+  "brev": {
+   "line": 0.5973154362416108,
+   "right": 0.5738255033557047,
+   "wrong": 0.003355704697986577,
+   "group or speed line": 0.5771812080536913,
+   "right among group or speed lines": 0.9941860465116279,
+   "no known decoder": 0.020134228187919462,
+   "speed error (points, median, right group)": null
+  },
+  "diffrhythm": {
+   "line": 0.0707070707070707,
+   "right": 0.06060606060606061,
+   "wrong": 0.006734006734006734,
+   "group or speed line": 0.06734006734006734,
+   "right among group or speed lines": 0.9,
+   "no known decoder": 0.003367003367003367,
+   "speed error (points, median, right group)": null
+  },
+  "elevenlabs": {
+   "line": 0.12333333333333334,
+   "right": 0.04,
+   "wrong": 0.07666666666666666,
+   "group or speed line": 0.11666666666666667,
+   "right among group or speed lines": 0.34285714285714286,
+   "no known decoder": 0.006666666666666667,
+   "speed error (points, median, right group)": null
+  },
+  "heartmula": {
+   "line": 0.528,
+   "right": 0.528,
+   "wrong": 0.0,
+   "group or speed line": 0.528,
+   "right among group or speed lines": 1.0,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "lyria": {
+   "line": 0.01,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.01,
+   "speed error (points, median, right group)": null
+  },
+  "mubert": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "mureka": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "musicgen": {
+   "line": 0.23339011925042588,
+   "right": 0.23168654173764908,
+   "wrong": 0.0,
+   "group or speed line": 0.23168654173764908,
+   "right among group or speed lines": 1.0,
+   "no known decoder": 0.0017035775127768314,
+   "speed error (points, median, right group)": null
+  },
+  "producer": {
+   "line": 0.02666666666666667,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.02666666666666667,
+   "speed error (points, median, right group)": null
+  },
+  "sonauto": {
+   "line": 0.03,
+   "right": 0.002,
+   "wrong": 0.028,
+   "group or speed line": 0.03,
+   "right among group or speed lines": 0.06666666666666667,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "songgen": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "stableaudio": {
+   "line": 0.27835051546391754,
+   "right": 0.19072164948453607,
+   "wrong": 0.06701030927835051,
+   "group or speed line": 0.25773195876288657,
+   "right among group or speed lines": 0.74,
+   "no known decoder": 0.020618556701030927,
+   "speed error (points, median, right group)": null
+  },
+  "suno": {
+   "line": 0.67,
+   "right": 0.64,
+   "wrong": 0.006666666666666667,
+   "group or speed line": 0.6466666666666666,
+   "right among group or speed lines": 0.9896907216494846,
+   "no known decoder": 0.023333333333333334,
+   "speed error (points, median, right group)": null
+  },
+  "udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "ALL AI": {
+   "line": 0.17038062283737024,
+   "right": 0.15806228373702422,
+   "wrong": 0.007889273356401385,
+   "group or speed line": 0.1659515570934256,
+   "right among group or speed lines": 0.9524603836530442,
+   "no known decoder": 0.004429065743944637,
+   "speed error (points, median, right group)": null
+  }
+ },
+ "logo": {
+  "acestep": {
+   "line": 0.9932203389830508,
+   "right": 0.9932203389830508,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.9932203389830508,
+   "speed error (points, median, right group)": null
+  },
+  "audioldm": {
+   "line": 0.0017035775127768314,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0017035775127768314,
+   "speed error (points, median, right group)": null
+  },
+  "brev": {
+   "line": 0.5973154362416108,
+   "right": 0.5738255033557047,
+   "wrong": 0.003355704697986577,
+   "group or speed line": 0.5771812080536913,
+   "right among group or speed lines": 0.9941860465116279,
+   "no known decoder": 0.020134228187919462,
+   "speed error (points, median, right group)": null
+  },
+  "diffrhythm": {
+   "line": 0.0707070707070707,
+   "right": 0.06060606060606061,
+   "wrong": 0.010101010101010102,
+   "group or speed line": 0.010101010101010102,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.06060606060606061,
+   "speed error (points, median, right group)": null
+  },
+  "elevenlabs": {
+   "line": 0.12333333333333334,
+   "right": 0.04,
+   "wrong": 0.07666666666666666,
+   "group or speed line": 0.11666666666666667,
+   "right among group or speed lines": 0.34285714285714286,
+   "no known decoder": 0.006666666666666667,
+   "speed error (points, median, right group)": null
+  },
+  "heartmula": {
+   "line": 0.528,
+   "right": 0.528,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.528,
+   "speed error (points, median, right group)": null
+  },
+  "lyria": {
+   "line": 0.01,
+   "right": 0.01,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.01,
+   "speed error (points, median, right group)": null
+  },
+  "mubert": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "mureka": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "musicgen": {
+   "line": 0.23339011925042588,
+   "right": 0.23168654173764908,
+   "wrong": 0.0,
+   "group or speed line": 0.23168654173764908,
+   "right among group or speed lines": 1.0,
+   "no known decoder": 0.0017035775127768314,
+   "speed error (points, median, right group)": null
+  },
+  "producer": {
+   "line": 0.02666666666666667,
+   "right": 0.02666666666666667,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.02666666666666667,
+   "speed error (points, median, right group)": null
+  },
+  "sonauto": {
+   "line": 0.03,
+   "right": 0.002,
+   "wrong": 0.028,
+   "group or speed line": 0.028,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.002,
+   "speed error (points, median, right group)": null
+  },
+  "songgen": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  },
+  "stableaudio": {
+   "line": 0.27835051546391754,
+   "right": 0.211340206185567,
+   "wrong": 0.06701030927835051,
+   "group or speed line": 0.06701030927835051,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.211340206185567,
+   "speed error (points, median, right group)": null
+  },
+  "suno": {
+   "line": 0.67,
+   "right": 0.64,
+   "wrong": 0.006666666666666667,
+   "group or speed line": 0.6466666666666666,
+   "right among group or speed lines": 0.9896907216494846,
+   "no known decoder": 0.023333333333333334,
+   "speed error (points, median, right group)": null
+  },
+  "udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null
+  }
+ },
+ "new": {
+  "fresh44 lyria3": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "fresh44 minimax3": {
+   "line": 0.8839285714285714,
+   "right": 0.7589285714285714,
+   "wrong": 0.125,
+   "group or speed line": 0.125,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.7589285714285714,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz)": 14,
+    "no known decoder": 85
+   }
+  },
+  "fresh44 suno_v5.5": {
+   "line": 0.6733333333333333,
+   "right": 0.5733333333333334,
+   "wrong": 0.08,
+   "group or speed line": 0.6533333333333333,
+   "right among group or speed lines": 0.8775510204081632,
+   "no known decoder": 0.02,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "audioldm / mureka (100.003 Hz)": 1,
+    "brev / suno (199.998 Hz)": 86,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 11,
+    "no known decoder": 3
+   }
+  },
+  "fresh2 mureka_o1": {
+   "line": 0.013422818791946308,
+   "right": 0.0,
+   "wrong": 0.013422818791946308,
+   "group or speed line": 0.013422818791946308,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "diffrhythm (21.533 Hz)": 1,
+    "producer (1378.149 Hz)": 1
+   }
+  },
+  "fresh2 mureka_o1 speed": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "fresh2 sonauto": {
+   "line": 0.07333333333333333,
+   "right": 0.0,
+   "wrong": 0.07333333333333333,
+   "group or speed line": 0.07333333333333333,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz)": 5,
+    "diffrhythm (21.533 Hz)": 6
+   }
+  },
+  "fresh2 sonauto speed": {
+   "line": 0.006666666666666667,
+   "right": 0.0,
+   "wrong": 0.006666666666666667,
+   "group or speed line": 0.006666666666666667,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz) +3%": 1
+   }
+  },
+  "fresh2 suno_v55": {
+   "line": 0.8279569892473119,
+   "right": 0.7096774193548387,
+   "wrong": 0.11827956989247312,
+   "group or speed line": 0.8279569892473119,
+   "right among group or speed lines": 0.8571428571428571,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "audioldm / mureka (100.003 Hz)": 2,
+    "brev / suno (199.998 Hz)": 66,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 8,
+    "heartmula (25.000 Hz)": 1
+   }
+  },
+  "fresh2 suno_v55 speed": {
+   "line": 0.7956989247311828,
+   "right": 0.7096774193548387,
+   "wrong": 0.07526881720430108,
+   "group or speed line": 0.7849462365591398,
+   "right among group or speed lines": 0.9041095890410958,
+   "no known decoder": 0.010752688172043012,
+   "speed error (points, median, right group)": 0.0014553543272954883,
+   "lines given": {
+    "audioldm / mureka (100.003 Hz) -3%": 1,
+    "brev / suno (199.998 Hz) -3%": 24,
+    "brev / suno (199.998 Hz) -1%": 14,
+    "brev / suno (199.998 Hz) +1%": 14,
+    "brev / suno (199.998 Hz) +3%": 14,
+    "elevenlabs / musicgen / songgen (50.000 Hz) -1%": 2,
+    "elevenlabs / musicgen / songgen (50.000 Hz) +1%": 2,
+    "elevenlabs / musicgen / songgen (50.000 Hz) +3%": 1,
+    "heartmula (25.000 Hz) +1%": 1,
+    "no known decoder": 1
+   }
+  },
+  "fresh2 yue2": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "fresh2 yue2 speed": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust clean | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust clean | suno_v5.5": {
+   "line": 0.6,
+   "right": 0.525,
+   "wrong": 0.075,
+   "group or speed line": 0.6,
+   "right among group or speed lines": 0.875,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "brev / suno (199.998 Hz)": 21,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 3
+   }
+  },
+  "robust clean | minimax3": {
+   "line": 0.85,
+   "right": 0.675,
+   "wrong": 0.175,
+   "group or speed line": 0.175,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.675,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz)": 7,
+    "no known decoder": 27
+   }
+  },
+  "robust speed -3% | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust speed -3% | suno_v5.5": {
+   "line": 0.725,
+   "right": 0.675,
+   "wrong": 0.05,
+   "group or speed line": 0.725,
+   "right among group or speed lines": 0.9310344827586207,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": 0.001496197944872435,
+   "lines given": {
+    "brev / suno (199.998 Hz) -3%": 27,
+    "elevenlabs / musicgen / songgen (50.000 Hz) -3%": 2
+   }
+  },
+  "robust speed -3% | minimax3": {
+   "line": 0.85,
+   "right": 0.775,
+   "wrong": 0.075,
+   "group or speed line": 0.075,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.775,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz) -3%": 2,
+    "sonauto (43.067 Hz) +3%": 1,
+    "no known decoder": 31
+   }
+  },
+  "robust speed -1% | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust speed -1% | suno_v5.5": {
+   "line": 0.375,
+   "right": 0.325,
+   "wrong": 0.05,
+   "group or speed line": 0.375,
+   "right among group or speed lines": 0.8666666666666667,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": 0.000902538747427073,
+   "lines given": {
+    "brev / suno (199.998 Hz) -1%": 13,
+    "elevenlabs / musicgen / songgen (50.000 Hz) -1%": 2
+   }
+  },
+  "robust speed -1% | minimax3": {
+   "line": 0.85,
+   "right": 0.825,
+   "wrong": 0.025,
+   "group or speed line": 0.025,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.825,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz) -1%": 1,
+    "no known decoder": 33
+   }
+  },
+  "robust speed +1% | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust speed +1% | suno_v5.5": {
+   "line": 0.725,
+   "right": 0.625,
+   "wrong": 0.1,
+   "group or speed line": 0.725,
+   "right among group or speed lines": 0.8620689655172413,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": 0.0008050342092280616,
+   "lines given": {
+    "brev / suno (199.998 Hz) +1%": 25,
+    "elevenlabs / musicgen / songgen (50.000 Hz) +1%": 4
+   }
+  },
+  "robust speed +1% | minimax3": {
+   "line": 0.775,
+   "right": 0.675,
+   "wrong": 0.1,
+   "group or speed line": 0.1,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.675,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz) +1%": 2,
+    "elevenlabs / musicgen / songgen (50.000 Hz) -1%": 1,
+    "producer (1378.149 Hz) +1%": 1,
+    "no known decoder": 27
+   }
+  },
+  "robust speed +3% | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust speed +3% | suno_v5.5": {
+   "line": 0.45,
+   "right": 0.4,
+   "wrong": 0.05,
+   "group or speed line": 0.45,
+   "right among group or speed lines": 0.8888888888888888,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": 0.001716322079559074,
+   "lines given": {
+    "brev / suno (199.998 Hz) +3%": 16,
+    "elevenlabs / musicgen / songgen (50.000 Hz) +3%": 2
+   }
+  },
+  "robust speed +3% | minimax3": {
+   "line": 0.8,
+   "right": 0.725,
+   "wrong": 0.075,
+   "group or speed line": 0.075,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.725,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz) +3%": 2,
+    "elevenlabs / musicgen / songgen (50.000 Hz) +1%": 1,
+    "no known decoder": 29
+   }
+  },
+  "robust pitch -1 st | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust pitch -1 st | suno_v5.5": {
+   "line": 0.075,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.075,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 3
+   }
+  },
+  "robust pitch -1 st | minimax3": {
+   "line": 0.2,
+   "right": 0.175,
+   "wrong": 0.025,
+   "group or speed line": 0.025,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.175,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "sonauto (43.067 Hz) +1%": 1,
+    "no known decoder": 7
+   }
+  },
+  "robust pitch +1 st | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust pitch +1 st | suno_v5.5": {
+   "line": 0.05,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.05,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 2
+   }
+  },
+  "robust pitch +1 st | minimax3": {
+   "line": 0.15,
+   "right": 0.15,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.15,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 6
+   }
+  },
+  "robust tempo +5% | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust tempo +5% | suno_v5.5": {
+   "line": 0.05,
+   "right": 0.05,
+   "wrong": 0.0,
+   "group or speed line": 0.05,
+   "right among group or speed lines": 1.0,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "brev / suno (199.998 Hz)": 2
+   }
+  },
+  "robust tempo +5% | minimax3": {
+   "line": 0.175,
+   "right": 0.15,
+   "wrong": 0.025,
+   "group or speed line": 0.025,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.15,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "diffrhythm (21.533 Hz)": 1,
+    "no known decoder": 6
+   }
+  },
+  "robust MP3 128k | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust MP3 128k | suno_v5.5": {
+   "line": 0.475,
+   "right": 0.375,
+   "wrong": 0.1,
+   "group or speed line": 0.475,
+   "right among group or speed lines": 0.7894736842105263,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "audioldm / mureka (100.003 Hz)": 1,
+    "brev / suno (199.998 Hz)": 15,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 3
+   }
+  },
+  "robust MP3 128k | minimax3": {
+   "line": 0.825,
+   "right": 0.775,
+   "wrong": 0.05,
+   "group or speed line": 0.05,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.775,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz)": 2,
+    "no known decoder": 31
+   }
+  },
+  "robust Ogg 150k | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust Ogg 150k | suno_v5.5": {
+   "line": 0.525,
+   "right": 0.45,
+   "wrong": 0.075,
+   "group or speed line": 0.525,
+   "right among group or speed lines": 0.8571428571428571,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "brev / suno (199.998 Hz)": 18,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 3
+   }
+  },
+  "robust Ogg 150k | minimax3": {
+   "line": 0.925,
+   "right": 0.85,
+   "wrong": 0.075,
+   "group or speed line": 0.075,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.85,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz)": 2,
+    "elevenlabs / musicgen / songgen (50.000 Hz) -2%": 1,
+    "no known decoder": 34
+   }
+  },
+  "robust EQ | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust EQ | suno_v5.5": {
+   "line": 0.6,
+   "right": 0.525,
+   "wrong": 0.075,
+   "group or speed line": 0.6,
+   "right among group or speed lines": 0.875,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "brev / suno (199.998 Hz)": 21,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 3
+   }
+  },
+  "robust EQ | minimax3": {
+   "line": 0.875,
+   "right": 0.75,
+   "wrong": 0.125,
+   "group or speed line": 0.125,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.75,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "acestep (86.134 Hz)": 4,
+    "audioldm / mureka (100.003 Hz) -2%": 1,
+    "no known decoder": 30
+   }
+  },
+  "robust noise 30 dB | udio": {
+   "line": 0.0,
+   "right": 0.0,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {}
+  },
+  "robust noise 30 dB | suno_v5.5": {
+   "line": 0.275,
+   "right": 0.225,
+   "wrong": 0.05,
+   "group or speed line": 0.275,
+   "right among group or speed lines": 0.8181818181818182,
+   "no known decoder": 0.0,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "brev / suno (199.998 Hz)": 9,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 2
+   }
+  },
+  "robust noise 30 dB | minimax3": {
+   "line": 0.35,
+   "right": 0.35,
+   "wrong": 0.0,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.35,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 14
+   }
+  },
+  "fresh2 jamendo2": {
+   "line": 0.004464285714285714,
+   "right": 0.0,
+   "wrong": 0.004464285714285714,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.004464285714285714,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 2
+   }
+  },
+  "fresh2 jamendo2 speed": {
+   "line": 0.004464285714285714,
+   "right": 0.0,
+   "wrong": 0.004464285714285714,
+   "group or speed line": 0.002232142857142857,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.002232142857142857,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "diffrhythm (21.533 Hz) +1%": 1,
+    "no known decoder": 1
+   }
+  },
+  "fresh44 real songs": {
+   "line": 0.013262599469496022,
+   "right": 0.0,
+   "wrong": 0.013262599469496022,
+   "group or speed line": 0.002652519893899204,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.010610079575596816,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "stableaudio (172.265 Hz)": 1,
+    "no known decoder": 4
+   }
+  },
+  "new real community": {
+   "line": 0.020618556701030927,
+   "right": 0.0,
+   "wrong": 0.020618556701030927,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.020618556701030927,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 8
+   }
+  },
+  "new real jamendo": {
+   "line": 0.0075,
+   "right": 0.0,
+   "wrong": 0.0075,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.0075,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 3
+   }
+  },
+  "new real mixtapes": {
+   "line": 0.01384083044982699,
+   "right": 0.0,
+   "wrong": 0.01384083044982699,
+   "group or speed line": 0.0034602076124567475,
+   "right among group or speed lines": 0.0,
+   "no known decoder": 0.010380622837370242,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "heartmula (25.000 Hz) +0%": 1,
+    "no known decoder": 3
+   }
+  },
+  "robust speed -3% | real": {
+   "line": 0.01,
+   "right": 0.0,
+   "wrong": 0.01,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.01,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 1
+   }
+  },
+  "robust speed -1% | real": {
+   "line": 0.01,
+   "right": 0.0,
+   "wrong": 0.01,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.01,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 1
+   }
+  },
+  "robust speed +1% | real": {
+   "line": 0.02,
+   "right": 0.0,
+   "wrong": 0.02,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.02,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 2
+   }
+  },
+  "robust speed +3% | real": {
+   "line": 0.01,
+   "right": 0.0,
+   "wrong": 0.01,
+   "group or speed line": 0.0,
+   "right among group or speed lines": null,
+   "no known decoder": 0.01,
+   "speed error (points, median, right group)": null,
+   "lines given": {
+    "no known decoder": 1
+   }
+  }
+ },
+ "pooled": {
+  "speed-changed AI (trained families)": {
+   "n": 712,
+   "line": 0.23314606741573032,
+   "right": 0.20646067415730338,
+   "wrong": 0.025280898876404494,
+   "right among group or speed lines": 0.8909090909090909
+  },
+  "cv": {
+   "n": 7225,
+   "line": 0.17038062283737024,
+   "right": 0.15806228373702422,
+   "wrong": 0.007889273356401385,
+   "right among group or speed lines": 0.9524603836530442
+  },
+  "new known (unchanged)": {
+   "n": 633,
+   "line": 0.30173775671406006,
+   "right": 0.2401263823064771,
+   "wrong": 0.05687203791469194,
+   "right among group or speed lines": 0.8085106382978723
+  },
+  "leave one family out": {
+   "n": 7225,
+   "line": 0.17038062283737024,
+   "right": 0.15986159169550174,
+   "wrong": 0.008166089965397924,
+   "right among group or speed lines": 0.8964912280701754
+  },
+  "MiniMax + YuE2": {
+   "n": 212,
+   "line": 0.4669811320754717,
+   "right": 0.4009433962264151,
+   "wrong": 0.0660377358490566,
+   "right among group or speed lines": 0.0
+  },
+  "never-used real songs": {
+   "n": 2750,
+   "line": 0.010545454545454545,
+   "right": 0.0,
+   "wrong": 0.010545454545454545,
+   "right among group or speed lines": 0.0
+  }
+ },
+ "sets": {
+  "speed": [
+   "fresh2 mureka_o1 speed",
+   "fresh2 sonauto speed",
+   "fresh2 suno_v55 speed",
+   "robust speed -3% | udio",
+   "robust speed -3% | suno_v5.5",
+   "robust speed -1% | udio",
+   "robust speed -1% | suno_v5.5",
+   "robust speed +1% | udio",
+   "robust speed +1% | suno_v5.5",
+   "robust speed +3% | udio",
+   "robust speed +3% | suno_v5.5"
+  ],
+  "real": [
+   "fresh2 jamendo2",
+   "fresh2 jamendo2 speed",
+   "fresh44 real songs",
+   "new real community",
+   "new real jamendo",
+   "new real mixtapes",
+   "robust speed -3% | real",
+   "robust speed -1% | real",
+   "robust speed +1% | real",
+   "robust speed +3% | real"
+  ]
+ },
+ "checks": {
+  "(1) speed: >= 30% right, >= 90% of group lines right": false,
+  "(2) wrong <= 2% (cv, new known), <= 10% (left out, MiniMax + YuE2)": false,
+  "(3) real songs: <= 2% get a line": true
+ },
+ "verdict": "no line"
+}

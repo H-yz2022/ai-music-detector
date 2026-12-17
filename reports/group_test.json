@@ -1,0 +1,1516 @@
+{
+ "sha256": "e7b7e350c1a5dac4",
+ "groups": [
+  "acestep / stableaudio (172.27 Hz)",
+  "audioldm (100.00 Hz)",
+  "brev / elevenlabs / suno (200.00 Hz)",
+  "diffrhythm (43.07 Hz)",
+  "heartmula (75.00 Hz)",
+  "lyria (no comb)",
+  "mubert (no comb)",
+  "mureka (600.01 Hz)",
+  "musicgen (250.00 Hz)",
+  "producer (1378.15 Hz)",
+  "sonauto (86.13 Hz)",
+  "songgen (50.00 Hz)",
+  "udio (23.44 Hz)"
+ ],
+ "N_A": 0.16288821347789262,
+ "N_B": Infinity,
+ "B ties": {
+  "cv AI songs with share 1.0": 0.09647058823529411,
+  "cv songs with 2+ tied spacings": 0.056085180141141514
+ },
+ "cv": {
+  "A": {
+   "acestep": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "audioldm": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "brev": {
+    "named": 1.0,
+    "right among named": 0.9832214765100671,
+    "named wrong": 0.016778523489932886
+   },
+   "diffrhythm": {
+    "named": 1.0,
+    "right among named": 0.9966329966329966,
+    "named wrong": 0.003367003367003367
+   },
+   "elevenlabs": {
+    "named": 1.0,
+    "right among named": 0.97,
+    "named wrong": 0.03
+   },
+   "heartmula": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "lyria": {
+    "named": 1.0,
+    "right among named": 0.5,
+    "named wrong": 0.5
+   },
+   "mubert": {
+    "named": 1.0,
+    "right among named": 0.5369127516778524,
+    "named wrong": 0.46308724832214765
+   },
+   "mureka": {
+    "named": 1.0,
+    "right among named": 0.918429003021148,
+    "named wrong": 0.08157099697885196
+   },
+   "musicgen": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "producer": {
+    "named": 1.0,
+    "right among named": 0.99,
+    "named wrong": 0.01
+   },
+   "sonauto": {
+    "named": 1.0,
+    "right among named": 0.954,
+    "named wrong": 0.046
+   },
+   "songgen": {
+    "named": 1.0,
+    "right among named": 0.998211091234347,
+    "named wrong": 0.0017889087656529517
+   },
+   "stableaudio": {
+    "named": 1.0,
+    "right among named": 0.9381443298969072,
+    "named wrong": 0.061855670103092786
+   },
+   "suno": {
+    "named": 1.0,
+    "right among named": 0.9933333333333333,
+    "named wrong": 0.006666666666666667
+   },
+   "udio": {
+    "named": 1.0,
+    "right among named": 0.9923076923076923,
+    "named wrong": 0.007692307692307693
+   },
+   "ALL AI": {
+    "named": 1.0,
+    "right among named": 0.9667820069204153,
+    "named wrong": 0.03321799307958478
+   }
+  },
+  "B": {
+   "acestep": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "audioldm": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "brev": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "diffrhythm": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "elevenlabs": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "heartmula": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "lyria": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "mubert": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "mureka": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "musicgen": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "producer": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "sonauto": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "songgen": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "stableaudio": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "suno": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "udio": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "ALL AI": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   }
+  },
+  "C": {
+   "acestep": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "audioldm": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "brev": {
+    "named": 1.0,
+    "right among named": 0.9832214765100671,
+    "named wrong": 0.016778523489932886
+   },
+   "diffrhythm": {
+    "named": 1.0,
+    "right among named": 0.9966329966329966,
+    "named wrong": 0.003367003367003367
+   },
+   "elevenlabs": {
+    "named": 1.0,
+    "right among named": 0.97,
+    "named wrong": 0.03
+   },
+   "heartmula": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "lyria": {
+    "named": 1.0,
+    "right among named": 0.5,
+    "named wrong": 0.5
+   },
+   "mubert": {
+    "named": 1.0,
+    "right among named": 0.5369127516778524,
+    "named wrong": 0.46308724832214765
+   },
+   "mureka": {
+    "named": 1.0,
+    "right among named": 0.918429003021148,
+    "named wrong": 0.08157099697885196
+   },
+   "musicgen": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "producer": {
+    "named": 1.0,
+    "right among named": 0.99,
+    "named wrong": 0.01
+   },
+   "sonauto": {
+    "named": 1.0,
+    "right among named": 0.954,
+    "named wrong": 0.046
+   },
+   "songgen": {
+    "named": 1.0,
+    "right among named": 0.998211091234347,
+    "named wrong": 0.0017889087656529517
+   },
+   "stableaudio": {
+    "named": 1.0,
+    "right among named": 0.9381443298969072,
+    "named wrong": 0.061855670103092786
+   },
+   "suno": {
+    "named": 1.0,
+    "right among named": 0.9933333333333333,
+    "named wrong": 0.006666666666666667
+   },
+   "udio": {
+    "named": 1.0,
+    "right among named": 0.9923076923076923,
+    "named wrong": 0.007692307692307693
+   },
+   "ALL AI": {
+    "named": 1.0,
+    "right among named": 0.9667820069204153,
+    "named wrong": 0.03321799307958478
+   }
+  }
+ },
+ "logo": {
+  "acestep": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.11186440677966102,
+    "named wrong": 0.888135593220339
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.11186440677966102,
+    "named wrong": 0.888135593220339
+   },
+   "comb at": []
+  },
+  "audioldm": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "brev": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.9765100671140939,
+    "named wrong": 0.02348993288590604
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.9765100671140939,
+    "named wrong": 0.02348993288590604
+   },
+   "comb at": []
+  },
+  "diffrhythm": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "elevenlabs": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.6566666666666666,
+    "named wrong": 0.3433333333333333
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.6566666666666666,
+    "named wrong": 0.3433333333333333
+   },
+   "comb at": []
+  },
+  "heartmula": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "lyria": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "mubert": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "mureka": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "musicgen": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "producer": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "sonauto": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "songgen": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  },
+  "stableaudio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.015463917525773196,
+    "named wrong": 0.9845360824742269
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.015463917525773196,
+    "named wrong": 0.9845360824742269
+   },
+   "comb at": []
+  },
+  "suno": {
+   "A": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "comb at": []
+  },
+  "udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "comb at": []
+  }
+ },
+ "new": {
+  "fresh44 lyria3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.35294117647058826,
+    "named wrong": 0.6470588235294118
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.35294117647058826,
+    "named wrong": 0.6470588235294118
+   },
+   "family": "lyria",
+   "B named": {}
+  },
+  "fresh44 minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "fresh44 suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.9466666666666667,
+    "named wrong": 0.05333333333333334
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.9466666666666667,
+    "named wrong": 0.05333333333333334
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "fresh2 mureka_o1": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.087248322147651,
+    "named wrong": 0.912751677852349
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.087248322147651,
+    "named wrong": 0.912751677852349
+   },
+   "family": "mureka",
+   "B named": {}
+  },
+  "fresh2 mureka_o1 speed": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.6912751677852349,
+    "named wrong": 0.3087248322147651
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.6912751677852349,
+    "named wrong": 0.3087248322147651
+   },
+   "family": "mureka",
+   "B named": {}
+  },
+  "fresh2 sonauto": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.9866666666666667,
+    "named wrong": 0.013333333333333334
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.9866666666666667,
+    "named wrong": 0.013333333333333334
+   },
+   "family": "sonauto",
+   "B named": {}
+  },
+  "fresh2 sonauto speed": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.22,
+    "named wrong": 0.78
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.22,
+    "named wrong": 0.78
+   },
+   "family": "sonauto",
+   "B named": {}
+  },
+  "fresh2 suno_v55": {
+   "A": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "fresh2 suno_v55 speed": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.13978494623655913,
+    "named wrong": 0.8602150537634409
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.13978494623655913,
+    "named wrong": 0.8602150537634409
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "fresh2 yue2": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "fresh2 yue2 speed": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust clean | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust clean | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.925,
+    "named wrong": 0.075
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.925,
+    "named wrong": 0.075
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust clean | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust speed -3% | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust speed -3% | suno_v5.5": {
+   "A": {
+    "named": 0.975,
+    "right among named": 0.10256410256410256,
+    "named wrong": 0.875
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 0.975,
+    "right among named": 0.10256410256410256,
+    "named wrong": 0.875
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust speed -3% | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust speed -1% | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.1,
+    "named wrong": 0.9
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.1,
+    "named wrong": 0.9
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust speed -1% | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust speed -1% | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust speed +1% | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.1,
+    "named wrong": 0.9
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.1,
+    "named wrong": 0.9
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust speed +1% | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.1,
+    "named wrong": 0.9
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.1,
+    "named wrong": 0.9
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust speed +1% | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust speed +3% | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.075,
+    "named wrong": 0.925
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.075,
+    "named wrong": 0.925
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust speed +3% | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.075,
+    "named wrong": 0.925
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.075,
+    "named wrong": 0.925
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust speed +3% | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust pitch -1 st | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust pitch -1 st | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust pitch -1 st | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust pitch +1 st | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust pitch +1 st | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.025,
+    "named wrong": 0.975
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust pitch +1 st | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust tempo +5% | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust tempo +5% | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.9,
+    "named wrong": 0.1
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.9,
+    "named wrong": 0.1
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust tempo +5% | minimax3": {
+   "A": {
+    "named": 0.925,
+    "right among named": 0.0,
+    "named wrong": 0.925
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 0.925,
+    "right among named": 0.0,
+    "named wrong": 0.925
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust MP3 128k | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.975,
+    "named wrong": 0.025
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.975,
+    "named wrong": 0.025
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust MP3 128k | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.95,
+    "named wrong": 0.05
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.95,
+    "named wrong": 0.05
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust MP3 128k | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust Ogg 150k | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 1.0,
+    "named wrong": 0.0
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust Ogg 150k | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.925,
+    "named wrong": 0.075
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.925,
+    "named wrong": 0.075
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust Ogg 150k | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust EQ | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.975,
+    "named wrong": 0.025
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.975,
+    "named wrong": 0.025
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust EQ | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.95,
+    "named wrong": 0.05
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.95,
+    "named wrong": 0.05
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust EQ | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  },
+  "robust noise 30 dB | udio": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.925,
+    "named wrong": 0.075
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.925,
+    "named wrong": 0.075
+   },
+   "family": "udio",
+   "B named": {}
+  },
+  "robust noise 30 dB | suno_v5.5": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.75,
+    "named wrong": 0.25
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.75,
+    "named wrong": 0.25
+   },
+   "family": "suno",
+   "B named": {}
+  },
+  "robust noise 30 dB | minimax3": {
+   "A": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "B": {
+    "named": 0.0,
+    "right among named": 0.0,
+    "named wrong": 0.0
+   },
+   "C": {
+    "named": 1.0,
+    "right among named": 0.0,
+    "named wrong": 1.0
+   },
+   "family": null,
+   "B named": {}
+  }
+ },
+ "summary": {
+  "A": {
+   "cv named": 1.0,
+   "cv right among named": 0.9667820069204153,
+   "new known: named": 1.0,
+   "new known: right among named": 0.717219589257504,
+   "never seen (logo): named wrong": 0.8859515570934257,
+   "never seen (MiniMax + YuE2): named wrong": 1.0
+  },
+  "B": {
+   "cv named": 0.0,
+   "cv right among named": 0.0,
+   "new known: named": 0.0,
+   "new known: right among named": 0.0,
+   "never seen (logo): named wrong": 0.0,
+   "never seen (MiniMax + YuE2): named wrong": 0.0
+  },
+  "C": {
+   "cv named": 1.0,
+   "cv right among named": 0.9667820069204153,
+   "new known: named": 1.0,
+   "new known: right among named": 0.717219589257504,
+   "never seen (logo): named wrong": 0.8859515570934257,
+   "never seen (MiniMax + YuE2): named wrong": 1.0
+  }
+ },
+ "checks": {
+  "A": {
+   "(1)": true,
+   "(2)": false,
+   "(3)": false
+  },
+  "B": {
+   "(1)": false,
+   "(2)": false,
+   "(3)": true
+  },
+  "C": {
+   "(1)": true,
+   "(2)": false,
+   "(3)": false
+  }
+ },
+ "verdict": "none: most like stays"
+}

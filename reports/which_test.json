@@ -1,0 +1,1167 @@
+{
+ "sha256": "e4876448b08fd367",
+ "songs": {
+  "training": 16154,
+  "real": 8929
+ },
+ "cv": {
+  "as shipped": {
+   "N": 0.47702289623270255,
+   "per family": {
+    "acestep": {
+     "songs": 295,
+     "right (top name)": 1.0,
+     "named": 1.0,
+     "right among named": 1.0,
+     "caught by classifier": 1.0,
+     "right among caught": 1.0,
+     "wrong names": []
+    },
+    "audioldm": {
+     "songs": 587,
+     "right (top name)": 1.0,
+     "named": 1.0,
+     "right among named": 1.0,
+     "caught by classifier": 1.0,
+     "right among caught": 1.0,
+     "wrong names": []
+    },
+    "brev": {
+     "songs": 298,
+     "right (top name)": 0.5436241610738255,
+     "named": 0.9395973154362416,
+     "right among named": 0.5428571428571428,
+     "caught by classifier": 0.9664429530201343,
+     "right among caught": 0.5486111111111112,
+     "wrong names": [
+      "suno 43%",
+      "mureka 1%",
+      "elevenlabs 1%"
+     ]
+    },
+    "diffrhythm": {
+     "songs": 594,
+     "right (top name)": 0.9966329966329966,
+     "named": 1.0,
+     "right among named": 0.9966329966329966,
+     "caught by classifier": 1.0,
+     "right among caught": 0.9966329966329966,
+     "wrong names": [
+      "sonauto 0%"
+     ]
+    },
+    "elevenlabs": {
+     "songs": 300,
+     "right (top name)": 0.9666666666666667,
+     "named": 0.99,
+     "right among named": 0.9663299663299664,
+     "caught by classifier": 0.9033333333333333,
+     "right among caught": 0.974169741697417,
+     "wrong names": [
+      "mureka 3%",
+      "brev 0%"
+     ]
+    },
+    "heartmula": {
+     "songs": 500,
+     "right (top name)": 1.0,
+     "named": 1.0,
+     "right among named": 1.0,
+     "caught by classifier": 1.0,
+     "right among caught": 1.0,
+     "wrong names": []
+    },
+    "lyria": {
+     "songs": 100,
+     "right (top name)": 0.53,
+     "named": 0.63,
+     "right among named": 0.5714285714285714,
+     "caught by classifier": 0.42,
+     "right among caught": 0.5476190476190477,
+     "wrong names": [
+      "mureka 35%",
+      "sonauto 5%",
+      "udio 2%"
+     ]
+    },
+    "mubert": {
+     "songs": 149,
+     "right (top name)": 0.5436241610738255,
+     "named": 0.6174496644295302,
+     "right among named": 0.6521739130434783,
+     "caught by classifier": 0.174496644295302,
+     "right among caught": 0.8076923076923077,
+     "wrong names": [
+      "mureka 22%",
+      "udio 9%",
+      "sonauto 7%"
+     ]
+    },
+    "mureka": {
+     "songs": 662,
+     "right (top name)": 0.9214501510574018,
+     "named": 0.8564954682779456,
+     "right among named": 0.9753086419753086,
+     "caught by classifier": 0.5,
+     "right among caught": 0.9848942598187311,
+     "wrong names": [
+      "sonauto 4%",
+      "udio 2%",
+      "mubert 1%"
+     ]
+    },
+    "musicgen": {
+     "songs": 587,
+     "right (top name)": 1.0,
+     "named": 1.0,
+     "right among named": 1.0,
+     "caught by classifier": 1.0,
+     "right among caught": 1.0,
+     "wrong names": []
+    },
+    "producer": {
+     "songs": 300,
+     "right (top name)": 0.99,
+     "named": 0.9866666666666667,
+     "right among named": 0.9932432432432432,
+     "caught by classifier": 0.98,
+     "right among caught": 0.9931972789115646,
+     "wrong names": [
+      "mubert 0%",
+      "sonauto 0%",
+      "mureka 0%"
+     ]
+    },
+    "sonauto": {
+     "songs": 500,
+     "right (top name)": 0.954,
+     "named": 0.974,
+     "right among named": 0.9630390143737166,
+     "caught by classifier": 0.83,
+     "right among caught": 0.9783132530120482,
+     "wrong names": [
+      "mureka 4%",
+      "udio 1%",
+      "stableaudio 0%"
+     ]
+    },
+    "songgen": {
+     "songs": 559,
+     "right (top name)": 1.0,
+     "named": 0.9964221824686941,
+     "right among named": 1.0,
+     "caught by classifier": 1.0,
+     "right among caught": 1.0,
+     "wrong names": []
+    },
+    "stableaudio": {
+     "songs": 194,
+     "right (top name)": 0.9432989690721649,
+     "named": 0.9484536082474226,
+     "right among named": 0.9836956521739131,
+     "caught by classifier": 0.9432989690721649,
+     "right among caught": 0.9508196721311475,
+     "wrong names": [
+      "mureka 2%",
+      "producer 2%",
+      "sonauto 1%"
+     ]
+    },
+    "suno": {
+     "songs": 300,
+     "right (top name)": 0.62,
+     "named": 0.9466666666666667,
+     "right among named": 0.6302816901408451,
+     "caught by classifier": 0.9966666666666667,
+     "right among caught": 0.6187290969899666,
+     "wrong names": [
+      "brev 37%",
+      "mureka 1%"
+     ]
+    },
+    "udio": {
+     "songs": 1300,
+     "right (top name)": 0.9923076923076923,
+     "named": 0.9938461538461538,
+     "right among named": 0.9945820433436533,
+     "caught by classifier": 0.963076923076923,
+     "right among caught": 0.9968051118210862,
+     "wrong names": [
+      "mureka 0%",
+      "mubert 0%",
+      "producer 0%"
+     ]
+    }
+   },
+   "ALL AI": {
+    "right (top name)": 0.9341176470588235,
+    "right (mean over families)": 0.8751002998677859,
+    "named": 0.9635986159169551,
+    "right among named": 0.9500143636885953,
+    "right among caught": 0.9530890694465737,
+    "named among caught": 0.9906484746282386
+   }
+  },
+  "families equal": {
+   "N": 0.4310501001028155,
+   "per family": {
+    "acestep": {
+     "songs": 295,
+     "right (top name)": 1.0,
+     "named": 1.0,
+     "right among named": 1.0,
+     "caught by classifier": 1.0,
+     "right among caught": 1.0,
+     "wrong names": []
+    },
+    "audioldm": {
+     "songs": 587,
+     "right (top name)": 1.0,
+     "named": 1.0,
+     "right among named": 1.0,
+     "caught by classifier": 1.0,
+     "right among caught": 1.0,
+     "wrong names": []
+    },
+    "brev": {
+     "songs": 298,
+     "right (top name)": 0.5536912751677853,
+     "named": 0.959731543624161,
+     "right among named": 0.5594405594405595,
+     "caught by classifier": 0.9664429530201343,
+     "right among caught": 0.5590277777777778,
+     "wrong names": [
+      "suno 42%",
+      "mureka 1%",
+      "elevenlabs 1%"
+     ]
+    },
+    "diffrhythm": {
+     "songs": 594,
+     "right (top name)": 0.9949494949494949,
+     "named": 1.0,
+     "right among named": 0.9949494949494949,
+     "caught by classifier": 1.0,
+     "right among caught": 0.9949494949494949,
+     "wrong names": [
+      "sonauto 1%"
+     ]
+    },
+    "elevenlabs": {
+     "songs": 300,
+     "right (top name)": 0.97,
+     "named": 0.9866666666666667,
+     "right among named": 0.972972972972973,
+     "caught by classifier": 0.9133333333333333,
+     "right among caught": 0.9781021897810219,
+     "wrong names": [
+      "mureka 3%",
+      "brev 0%"
+     ]
+    },
+    "heartmula": {
+     "songs": 500,
+     "right (top name)": 1.0,
+     "named": 1.0,
+     "right among named": 1.0,
+     "caught by classifier": 1.0,
+     "right among caught": 1.0,
+     "wrong names": []
+    },
+    "lyria": {
+     "songs": 100,
+     "right (top name)": 0.69,
+     "named": 0.78,
+     "right among named": 0.7435897435897436,
+     "caught by classifier": 0.51,
+     "right among caught": 0.7058823529411765,
+     "wrong names": [
+      "mureka 23%",
+      "sonauto 2%",
+      "udio 2%"
+     ]
+    },
+    "mubert": {
+     "songs": 149,
+     "right (top name)": 0.5704697986577181,
+     "named": 0.7114093959731543,
+     "right among named": 0.660377358490566,
+     "caught by classifier": 0.20134228187919462,
+     "right among caught": 0.7666666666666667,
+     "wrong names": [
+      "mureka 24%",
+      "udio 8%",
+      "sonauto 5%"
+     ]
+    },
+    "mureka": {
+     "songs": 662,
+     "right (top name)": 0.9259818731117825,
+     "named": 0.877643504531722,
+     "right among named": 0.9690189328743546,
+     "caught by classifier": 0.5030211480362538,
+     "right among caught": 0.978978978978979,
+     "wrong names": [
+      "sonauto 5%",
+      "udio 2%",
+      "mubert 1%"
+     ]
+    },
+    "musicgen": {
+     "songs": 587,
+     "right (top name)": 0.9982964224872232,
+     "named": 1.0,
+     "right among named": 0.9982964224872232,
+     "caught by classifier": 1.0,
+     "right among caught": 0.9982964224872232,
+     "wrong names": [
+      "songgen 0%"
+     ]
+    },
+    "producer": {
+     "songs": 300,
+     "right (top name)": 0.9866666666666667,
+     "named": 0.9933333333333333,
+     "right among named": 0.9899328859060402,
+     "caught by classifier": 0.9766666666666667,
+     "right among caught": 0.9965870307167235,
+     "wrong names": [
+      "mubert 0%",
+      "sonauto 0%",
+      "stableaudio 0%"
+     ]
+    },
+    "sonauto": {
+     "songs": 500,
+     "right (top name)": 0.96,
+     "named": 0.974,
+     "right among named": 0.9671457905544147,
+     "caught by classifier": 0.848,
+     "right among caught": 0.9787735849056604,
+     "wrong names": [
+      "mureka 3%",
+      "mubert 0%",
+      "stableaudio 0%"
+     ]
+    },
+    "songgen": {
+     "songs": 559,
+     "right (top name)": 1.0,
+     "named": 0.9964221824686941,
+     "right among named": 1.0,
+     "caught by classifier": 1.0,
+     "right among caught": 1.0,
+     "wrong names": []
+    },
+    "stableaudio": {
+     "songs": 194,
+     "right (top name)": 0.9742268041237113,
+     "named": 0.9690721649484536,
+     "right among named": 0.9893617021276596,
+     "caught by classifier": 0.9536082474226805,
+     "right among caught": 0.9837837837837838,
+     "wrong names": [
+      "producer 1%",
+      "mureka 1%",
+      "lyria 1%"
+     ]
+    },
+    "suno": {
+     "songs": 300,
+     "right (top name)": 0.63,
+     "named": 0.9866666666666667,
+     "right among named": 0.6351351351351351,
+     "caught by classifier": 0.9966666666666667,
+     "right among caught": 0.6287625418060201,
+     "wrong names": [
+      "brev 36%",
+      "mureka 1%"
+     ]
+    },
+    "udio": {
+     "songs": 1300,
+     "right (top name)": 0.9884615384615385,
+     "named": 0.9938461538461538,
+     "right among named": 0.9922600619195047,
+     "caught by classifier": 0.9538461538461539,
+     "right among caught": 0.9967741935483871,
+     "wrong names": [
+      "mureka 1%",
+      "mubert 0%",
+      "stableaudio 0%"
+     ]
+    }
+   },
+   "ALL AI": {
+    "right (top name)": 0.9384083044982698,
+    "right (mean over families)": 0.8901714921016199,
+    "named": 0.9727335640138408,
+    "right among named": 0.9500569151963574,
+    "right among caught": 0.9550389967884998,
+    "named among caught": 0.9941887138706225
+   }
+  }
+ },
+ "logo": {
+  "acestep": {
+   "songs": 295,
+   "named": 1.0,
+   "named as": [
+    "sonauto 89%",
+    "stableaudio 11%"
+   ],
+   "top name": [
+    "sonauto 89%",
+    "stableaudio 11%"
+   ]
+  },
+  "audioldm": {
+   "songs": 587,
+   "named": 0.9965928449744463,
+   "named as": [
+    "songgen 98%",
+    "elevenlabs 1%",
+    "brev 1%"
+   ],
+   "top name": [
+    "songgen 99%",
+    "brev 1%",
+    "elevenlabs 1%"
+   ]
+  },
+  "brev": {
+   "songs": 298,
+   "named": 0.959731543624161,
+   "named as": [
+    "suno 94%",
+    "mureka 1%",
+    "elevenlabs 1%"
+   ],
+   "top name": [
+    "suno 97%",
+    "mureka 1%",
+    "elevenlabs 1%"
+   ]
+  },
+  "diffrhythm": {
+   "songs": 594,
+   "named": 0.8602693602693603,
+   "named as": [
+    "sonauto 58%",
+    "producer 15%",
+    "stableaudio 13%"
+   ],
+   "top name": [
+    "sonauto 63%",
+    "producer 19%",
+    "stableaudio 18%"
+   ]
+  },
+  "elevenlabs": {
+   "songs": 300,
+   "named": 0.7166666666666667,
+   "named as": [
+    "suno 25%",
+    "brev 21%",
+    "mureka 15%"
+   ],
+   "top name": [
+    "suno 33%",
+    "brev 28%",
+    "mureka 21%"
+   ]
+  },
+  "heartmula": {
+   "songs": 500,
+   "named": 0.974,
+   "named as": [
+    "mureka 89%",
+    "elevenlabs 8%",
+    "brev 0%"
+   ],
+   "top name": [
+    "mureka 90%",
+    "elevenlabs 9%",
+    "brev 1%"
+   ]
+  },
+  "lyria": {
+   "songs": 100,
+   "named": 0.71,
+   "named as": [
+    "mureka 57%",
+    "elevenlabs 3%",
+    "udio 3%"
+   ],
+   "top name": [
+    "mureka 65%",
+    "sonauto 13%",
+    "brev 7%"
+   ]
+  },
+  "mubert": {
+   "songs": 149,
+   "named": 0.46308724832214765,
+   "named as": [
+    "mureka 24%",
+    "udio 13%",
+    "sonauto 4%"
+   ],
+   "top name": [
+    "mureka 36%",
+    "udio 20%",
+    "sonauto 15%"
+   ]
+  },
+  "mureka": {
+   "songs": 662,
+   "named": 0.3640483383685801,
+   "named as": [
+    "sonauto 17%",
+    "udio 14%",
+    "elevenlabs 2%"
+   ],
+   "top name": [
+    "sonauto 39%",
+    "udio 32%",
+    "lyria 9%"
+   ]
+  },
+  "musicgen": {
+   "songs": 587,
+   "named": 1.0,
+   "named as": [
+    "elevenlabs 83%",
+    "mureka 16%",
+    "suno 0%"
+   ],
+   "top name": [
+    "elevenlabs 83%",
+    "mureka 16%",
+    "suno 0%"
+   ]
+  },
+  "producer": {
+   "songs": 300,
+   "named": 0.7566666666666667,
+   "named as": [
+    "stableaudio 29%",
+    "sonauto 22%",
+    "mureka 18%"
+   ],
+   "top name": [
+    "stableaudio 38%",
+    "sonauto 28%",
+    "mureka 24%"
+   ]
+  },
+  "sonauto": {
+   "songs": 500,
+   "named": 0.62,
+   "named as": [
+    "mureka 53%",
+    "udio 3%",
+    "producer 3%"
+   ],
+   "top name": [
+    "mureka 69%",
+    "udio 8%",
+    "producer 7%"
+   ]
+  },
+  "songgen": {
+   "songs": 559,
+   "named": 0.9964221824686941,
+   "named as": [
+    "audioldm 83%",
+    "elevenlabs 16%",
+    "musicgen 1%"
+   ],
+   "top name": [
+    "audioldm 84%",
+    "elevenlabs 16%",
+    "musicgen 1%"
+   ]
+  },
+  "stableaudio": {
+   "songs": 194,
+   "named": 0.634020618556701,
+   "named as": [
+    "producer 39%",
+    "sonauto 16%",
+    "mureka 5%"
+   ],
+   "top name": [
+    "producer 49%",
+    "sonauto 24%",
+    "mureka 12%"
+   ]
+  },
+  "suno": {
+   "songs": 300,
+   "named": 1.0,
+   "named as": [
+    "brev 100%"
+   ],
+   "top name": [
+    "brev 100%"
+   ]
+  },
+  "udio": {
+   "songs": 1300,
+   "named": 0.8192307692307692,
+   "named as": [
+    "mureka 71%",
+    "sonauto 8%",
+    "mubert 2%"
+   ],
+   "top name": [
+    "mureka 80%",
+    "sonauto 13%",
+    "mubert 5%"
+   ]
+  }
+ },
+ "new": {
+  "fresh44 lyria3": {
+   "songs": 51,
+   "named": 0.39215686274509803,
+   "family": "lyria",
+   "top name": [
+    "mureka 39%",
+    "lyria 35%",
+    "mubert 10%"
+   ],
+   "right (top name)": 0.35294117647058826,
+   "right among named": 0.25
+  },
+  "fresh44 minimax3": {
+   "songs": 112,
+   "named": 0.8303571428571429,
+   "family": null,
+   "top name": [
+    "sonauto 64%",
+    "stableaudio 32%",
+    "mureka 3%"
+   ]
+  },
+  "fresh44 suno_v5.5": {
+   "songs": 150,
+   "named": 0.88,
+   "family": "suno",
+   "top name": [
+    "suno 45%",
+    "brev 38%",
+    "elevenlabs 11%"
+   ],
+   "right (top name)": 0.44666666666666666,
+   "right among named": 0.45454545454545453
+  },
+  "fresh2 mureka_o1": {
+   "songs": 149,
+   "named": 0.697986577181208,
+   "family": "mureka",
+   "top name": [
+    "sonauto 74%",
+    "stableaudio 11%",
+    "mureka 9%"
+   ],
+   "right (top name)": 0.087248322147651,
+   "right among named": 0.10576923076923077
+  },
+  "fresh2 mureka_o1 speed": {
+   "songs": 149,
+   "named": 0.785234899328859,
+   "family": "mureka",
+   "top name": [
+    "mureka 69%",
+    "sonauto 23%",
+    "udio 6%"
+   ],
+   "right (top name)": 0.6912751677852349,
+   "right among named": 0.7521367521367521
+  },
+  "fresh2 sonauto": {
+   "songs": 150,
+   "named": 0.98,
+   "family": "sonauto",
+   "top name": [
+    "sonauto 99%",
+    "mureka 1%"
+   ],
+   "right (top name)": 0.9866666666666667,
+   "right among named": 0.9863945578231292
+  },
+  "fresh2 sonauto speed": {
+   "songs": 150,
+   "named": 0.7533333333333333,
+   "family": "sonauto",
+   "top name": [
+    "mureka 68%",
+    "sonauto 22%",
+    "udio 7%"
+   ],
+   "right (top name)": 0.22,
+   "right among named": 0.17699115044247787
+  },
+  "fresh2 suno_v55": {
+   "songs": 93,
+   "named": 0.9032258064516129,
+   "family": "suno",
+   "top name": [
+    "suno 53%",
+    "brev 43%",
+    "elevenlabs 4%"
+   ],
+   "right (top name)": 0.5268817204301075,
+   "right among named": 0.5595238095238095
+  },
+  "fresh2 suno_v55 speed": {
+   "songs": 93,
+   "named": 0.41935483870967744,
+   "family": "suno",
+   "top name": [
+    "mureka 52%",
+    "udio 16%",
+    "sonauto 15%"
+   ],
+   "right (top name)": 0.010752688172043012,
+   "right among named": 0.0
+  },
+  "fresh2 yue2": {
+   "songs": 100,
+   "named": 0.89,
+   "family": null,
+   "top name": [
+    "mureka 78%",
+    "lyria 12%",
+    "elevenlabs 6%"
+   ]
+  },
+  "fresh2 yue2 speed": {
+   "songs": 100,
+   "named": 0.88,
+   "family": null,
+   "top name": [
+    "mureka 77%",
+    "sonauto 16%",
+    "udio 4%"
+   ]
+  },
+  "robust clean | udio": {
+   "songs": 40,
+   "named": 1.0,
+   "family": "udio",
+   "top name": [
+    "udio 100%"
+   ],
+   "right (top name)": 1.0,
+   "right among named": 1.0
+  },
+  "robust clean | suno_v5.5": {
+   "songs": 40,
+   "named": 0.8,
+   "family": "suno",
+   "top name": [
+    "suno 45%",
+    "brev 35%",
+    "elevenlabs 12%"
+   ],
+   "right (top name)": 0.45,
+   "right among named": 0.46875
+  },
+  "robust clean | minimax3": {
+   "songs": 40,
+   "named": 0.85,
+   "family": null,
+   "top name": [
+    "sonauto 65%",
+    "stableaudio 32%",
+    "songgen 2%"
+   ]
+  },
+  "robust speed -3% | udio": {
+   "songs": 40,
+   "named": 0.65,
+   "family": "udio",
+   "top name": [
+    "mureka 70%",
+    "sonauto 12%",
+    "mubert 10%"
+   ],
+   "right (top name)": 0.025,
+   "right among named": 0.0
+  },
+  "robust speed -3% | suno_v5.5": {
+   "songs": 40,
+   "named": 0.475,
+   "family": "suno",
+   "top name": [
+    "mureka 55%",
+    "udio 25%",
+    "mubert 10%"
+   ],
+   "right (top name)": 0.0,
+   "right among named": 0.0
+  },
+  "robust speed -3% | minimax3": {
+   "songs": 40,
+   "named": 0.25,
+   "family": null,
+   "top name": [
+    "mureka 38%",
+    "mubert 35%",
+    "udio 10%"
+   ]
+  },
+  "robust speed -1% | udio": {
+   "songs": 40,
+   "named": 0.625,
+   "family": "udio",
+   "top name": [
+    "mureka 65%",
+    "sonauto 18%",
+    "udio 10%"
+   ],
+   "right (top name)": 0.1,
+   "right among named": 0.0
+  },
+  "robust speed -1% | suno_v5.5": {
+   "songs": 40,
+   "named": 0.575,
+   "family": "suno",
+   "top name": [
+    "mureka 65%",
+    "sonauto 12%",
+    "mubert 12%"
+   ],
+   "right (top name)": 0.0,
+   "right among named": 0.0
+  },
+  "robust speed -1% | minimax3": {
+   "songs": 40,
+   "named": 0.4,
+   "family": null,
+   "top name": [
+    "mureka 40%",
+    "sonauto 25%",
+    "udio 20%"
+   ]
+  },
+  "robust speed +1% | udio": {
+   "songs": 40,
+   "named": 0.675,
+   "family": "udio",
+   "top name": [
+    "mureka 52%",
+    "sonauto 28%",
+    "udio 10%"
+   ],
+   "right (top name)": 0.1,
+   "right among named": 0.1111111111111111
+  },
+  "robust speed +1% | suno_v5.5": {
+   "songs": 40,
+   "named": 0.575,
+   "family": "suno",
+   "top name": [
+    "mureka 60%",
+    "sonauto 22%",
+    "mubert 5%"
+   ],
+   "right (top name)": 0.0,
+   "right among named": 0.0
+  },
+  "robust speed +1% | minimax3": {
+   "songs": 40,
+   "named": 0.425,
+   "family": null,
+   "top name": [
+    "mureka 58%",
+    "sonauto 18%",
+    "mubert 10%"
+   ]
+  },
+  "robust speed +3% | udio": {
+   "songs": 40,
+   "named": 0.65,
+   "family": "udio",
+   "top name": [
+    "mureka 62%",
+    "sonauto 18%",
+    "udio 10%"
+   ],
+   "right (top name)": 0.1,
+   "right among named": 0.0
+  },
+  "robust speed +3% | suno_v5.5": {
+   "songs": 40,
+   "named": 0.6,
+   "family": "suno",
+   "top name": [
+    "mureka 70%",
+    "udio 22%",
+    "elevenlabs 5%"
+   ],
+   "right (top name)": 0.0,
+   "right among named": 0.0
+  },
+  "robust speed +3% | minimax3": {
+   "songs": 40,
+   "named": 0.8,
+   "family": null,
+   "top name": [
+    "mureka 85%",
+    "udio 8%",
+    "mubert 5%"
+   ]
+  },
+  "robust pitch -1 st | udio": {
+   "songs": 40,
+   "named": 0.725,
+   "family": "udio",
+   "top name": [
+    "mureka 70%",
+    "sonauto 15%",
+    "songgen 5%"
+   ],
+   "right (top name)": 0.025,
+   "right among named": 0.0
+  },
+  "robust pitch -1 st | suno_v5.5": {
+   "songs": 40,
+   "named": 0.6,
+   "family": "suno",
+   "top name": [
+    "mureka 55%",
+    "sonauto 22%",
+    "udio 12%"
+   ],
+   "right (top name)": 0.0,
+   "right among named": 0.0
+  },
+  "robust pitch -1 st | minimax3": {
+   "songs": 40,
+   "named": 0.575,
+   "family": null,
+   "top name": [
+    "mureka 55%",
+    "mubert 20%",
+    "udio 20%"
+   ]
+  },
+  "robust pitch +1 st | udio": {
+   "songs": 40,
+   "named": 0.7,
+   "family": "udio",
+   "top name": [
+    "sonauto 55%",
+    "mureka 32%",
+    "songgen 5%"
+   ],
+   "right (top name)": 0.025,
+   "right among named": 0.0
+  },
+  "robust pitch +1 st | suno_v5.5": {
+   "songs": 40,
+   "named": 0.525,
+   "family": "suno",
+   "top name": [
+    "mureka 52%",
+    "sonauto 32%",
+    "mubert 5%"
+   ],
+   "right (top name)": 0.0,
+   "right among named": 0.0
+  },
+  "robust pitch +1 st | minimax3": {
+   "songs": 40,
+   "named": 0.7,
+   "family": null,
+   "top name": [
+    "mureka 78%",
+    "udio 12%",
+    "sonauto 10%"
+   ]
+  },
+  "robust tempo +5% | udio": {
+   "songs": 40,
+   "named": 0.975,
+   "family": "udio",
+   "top name": [
+    "udio 100%"
+   ],
+   "right (top name)": 1.0,
+   "right among named": 1.0
+  },
+  "robust tempo +5% | suno_v5.5": {
+   "songs": 40,
+   "named": 0.825,
+   "family": "suno",
+   "top name": [
+    "brev 48%",
+    "suno 32%",
+    "mureka 10%"
+   ],
+   "right (top name)": 0.325,
+   "right among named": 0.3333333333333333
+  },
+  "robust tempo +5% | minimax3": {
+   "songs": 40,
+   "named": 0.375,
+   "family": null,
+   "top name": [
+    "stableaudio 32%",
+    "producer 20%",
+    "sonauto 15%"
+   ]
+  },
+  "robust MP3 128k | udio": {
+   "songs": 40,
+   "named": 1.0,
+   "family": "udio",
+   "top name": [
+    "udio 98%",
+    "mureka 2%"
+   ],
+   "right (top name)": 0.975,
+   "right among named": 0.975
+  },
+  "robust MP3 128k | suno_v5.5": {
+   "songs": 40,
+   "named": 0.9,
+   "family": "suno",
+   "top name": [
+    "brev 48%",
+    "suno 35%",
+    "elevenlabs 10%"
+   ],
+   "right (top name)": 0.35,
+   "right among named": 0.3611111111111111
+  },
+  "robust MP3 128k | minimax3": {
+   "songs": 40,
+   "named": 0.725,
+   "family": null,
+   "top name": [
+    "stableaudio 48%",
+    "sonauto 45%",
+    "mureka 5%"
+   ]
+  },
+  "robust Ogg 150k | udio": {
+   "songs": 40,
+   "named": 1.0,
+   "family": "udio",
+   "top name": [
+    "udio 100%"
+   ],
+   "right (top name)": 1.0,
+   "right among named": 1.0
+  },
+  "robust Ogg 150k | suno_v5.5": {
+   "songs": 40,
+   "named": 0.875,
+   "family": "suno",
+   "top name": [
+    "suno 48%",
+    "brev 35%",
+    "elevenlabs 10%"
+   ],
+   "right (top name)": 0.475,
+   "right among named": 0.4857142857142857
+  },
+  "robust Ogg 150k | minimax3": {
+   "songs": 40,
+   "named": 0.8,
+   "family": null,
+   "top name": [
+    "sonauto 72%",
+    "stableaudio 28%"
+   ]
+  },
+  "robust EQ | udio": {
+   "songs": 40,
+   "named": 0.975,
+   "family": "udio",
+   "top name": [
+    "udio 98%",
+    "songgen 2%"
+   ],
+   "right (top name)": 0.975,
+   "right among named": 1.0
+  },
+  "robust EQ | suno_v5.5": {
+   "songs": 40,
+   "named": 0.9,
+   "family": "suno",
+   "top name": [
+    "suno 45%",
+    "brev 32%",
+    "elevenlabs 15%"
+   ],
+   "right (top name)": 0.45,
+   "right among named": 0.4444444444444444
+  },
+  "robust EQ | minimax3": {
+   "songs": 40,
+   "named": 0.825,
+   "family": null,
+   "top name": [
+    "sonauto 60%",
+    "stableaudio 38%",
+    "mureka 2%"
+   ]
+  },
+  "robust noise 30 dB | udio": {
+   "songs": 40,
+   "named": 0.925,
+   "family": "udio",
+   "top name": [
+    "udio 92%",
+    "sonauto 5%",
+    "mureka 2%"
+   ],
+   "right (top name)": 0.925,
+   "right among named": 0.9459459459459459
+  },
+  "robust noise 30 dB | suno_v5.5": {
+   "songs": 40,
+   "named": 0.8,
+   "family": "suno",
+   "top name": [
+    "suno 35%",
+    "brev 28%",
+    "mureka 28%"
+   ],
+   "right (top name)": 0.35,
+   "right among named": 0.34375
+  },
+  "robust noise 30 dB | minimax3": {
+   "songs": 40,
+   "named": 0.725,
+   "family": null,
+   "top name": [
+    "sonauto 52%",
+    "stableaudio 30%",
+    "mureka 12%"
+   ]
+  }
+ },
+ "summary": {
+  "N": 0.47702289623270255,
+  "cv named": 0.9635986159169551,
+  "cv right among named": 0.9500143636885953,
+  "new known: right among named": 0.5844402277039848,
+  "new known: named": 0.8325434439178515,
+  "new known: right (top name)": 0.5292259083728278,
+  "never seen (logo): named": 0.8206228373702422,
+  "never seen (MiniMax + YuE2): named": 0.8584905660377359
+ },
+ "checks": {
+  "(1) cv named >= 50%": true,
+  "(2) new known: >= 90% of named right, >= 50% named": false,
+  "(3) never seen: <= 20% named (logo and MiniMax + YuE2)": false
+ },
+ "verdict": "most like <family> stays"
+}

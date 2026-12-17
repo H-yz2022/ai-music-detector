@@ -35,6 +35,7 @@ All numbers below were measured on songs the model never trained on.
 | 1,454 real songs never used (fresh44, Jamendo, mixtapes, community uploads) | **5.1%** flagged |
 | A generator family left out of training, one at a time | **67%** caught by the full tool, 65% by the classifier alone. Full tool by family: Stable Audio 94%, ElevenLabs 90%, Sonauto 55%, but Mureka 21%, Udio 6%, Lyria 4% |
 | A 1% speed change | Breaks it (about 5% caught); `--joint` (classifier or precise comb) still catches about 60% |
+| Deliberate, cheap attacks (`attack_test.py`) | A 0.3% speed change, a 0.1% speed wobble, one more MP3 encode at 64 kbps, or thin notches at the comb leave only 6–38% of AI songs caught; `--joint` doesn't stop them either |
 
 **What I learned:**
 - The trace comes from the generator's architecture, not its training data: even untrained decoders with random
@@ -97,6 +98,9 @@ audio (see "Data" in the research log).
 
 - A result is a hint, not proof: about 3–5% of real songs score like AI.
 - Brand-new generators, speed changes and very low-quality files can fool it.
+- **A missing AI trace is not evidence that a song is made by people.** Cheap changes that are hard to hear hide the
+  trace on purpose (a 0.3% speed change: 6% of AI songs caught; a 64 kbps MP3: 32%). Don't use it to certify music
+  as human-made.
 - Built and tested for research, not for judging real artists.
 
 ## Credit and license

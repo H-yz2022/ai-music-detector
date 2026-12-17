@@ -1449,6 +1449,470 @@ too high. Found because embed_test.py's real songs were flagged 17% by the shipp
   run again on the same songs after the fix (YuE2 95% -> 82.5%, real studio songs 3.3% -> 0.7%, "unsure" 15% -> 3%).
 - The example songs still give the same verdicts (human: likely real; Suno, MiniMax: likely AI).
 
+## Detection without the fakeprint (Dec 14, 2026)
+
+`nofp_test.py`: stereo width, frequency balance ("shape") and movement over time ("motion"), in 100 Hz bands up to
+15 kHz, used **instead of** the fakeprint. Four models each (LR per family, LightGBM, neural net, and one that only
+learns real songs). Mono files left out (three generators only make mono, an easy trap): 14,162 songs, 13 AI families.
+Cut-offs flag 5% of real training songs. Rules were fixed in the script before running.
+
+| Model | Unseen families | New real flagged | of these jam-alt | Lyria left out | Mubert | Mureka | ACE-Step | Suno V5.5 | Lyria 3 |
+|---|---|---|---|---|---|---|---|---|---|
+| Fakeprint (no bank) | 54.3% | 5.1% | 5.1% | 17.0% | 3.4% | 23.7% | 100.0% | 99.3% | 19.6% |
+| Stereo, LightGBM | 43.3% | 9.8% | 29.1% | 61.0% | 26.8% | 30.2% | 67.8% | 66.7% | 62.7% |
+| Shape, LightGBM | 30.3% | 5.9% | 8.9% | 8.0% | 10.7% | 55.1% | 0.3% | 46.7% | 29.4% |
+| Motion, LightGBM | 36.4% | 5.7% | 36.7% | 38.0% | 12.1% | 59.7% | 17.6% | 56.7% | 56.9% |
+| All three, LightGBM | 51.9% | 10.7% | 41.8% | 74.0% | 34.2% | 79.0% | 40.0% | 82.0% | 80.4% |
+| All three, neural net | 46.7% | 9.5% | 27.8% | 65.0% | 30.2% | 79.9% | 26.1% | 83.3% | 64.7% |
+| All three, real songs only | 7.1% | 7.6% | 7.6% | 1.0% | 10.1% | 15.1% | 0.3% | 6.0% | 7.8% |
+| Fakeprint + all, LightGBM | 61.5% | 8.0% | 29.1% | 68.0% | 20.8% | 63.0% | 100.0% | 98.7% | 72.5% |
+| Fakeprint + all, neural net | 58.6% | 6.1% | 15.2% | 55.0% | 15.4% | 65.4% | 100.0% | 98.0% | 52.9% |
+| Fakeprint + motion, LightGBM | 56.0% | 5.5% | 25.3% | 38.0% | 9.4% | 39.3% | 100.0% | 98.0% | 49.0% |
+
+- **On their own: no.** None of the 16 catches as many unseen families as the fakeprint, and the best one flags twice
+  as many new real songs. The real-songs-only model catches almost nothing.
+- **They see different things.** The best one catches most Lyria and Mureka songs with the family left out, where the
+  fakeprint is weak, but misses most ACE-Step, which the fakeprint always catches.
+- **As a helper: no, but close.** Fakeprint + all three (neural net) passes the gain rule and misses the real-song
+  rule by a hair (limit 6%). A limit set before the test is not moved after it. 16 helpers were tried, so the best
+  one also looks a little better than it is.
+- **The problem is false alarms on new real sources:** worst on jam-alt (79 released songs with vocals), but the best
+  model alone also flags 13% of Jamendo albums and 10% of community uploads. A likely reason, not tested: the models
+  partly learn "modern, polished mix", because the real training songs are mostly amateur or older recordings.
+- Next idea: more modern, professional real songs in training, then one fixed helper on new test songs.
+
+### All models together (Dec 14, 2026)
+
+`all_models_test.py` combines the fakeprint and the 16 models above from their saved scores (no new training).
+
+| How they are combined | Unseen families | New real flagged | Lyria left out | Mureka left out |
+|---|---|---|---|---|
+| Fakeprint alone | 54.3% | 5.1% | 17.0% | 23.7% |
+| Any of the 17 says AI (each at its 5% cut-off) | 87.6% | **50.5%** | 87.0% | 95.9% |
+| Highest rank, one shared cut-off | 42.3% | 8.0% | 53.0% | 45.5% |
+| Average rank | 52.9% | 9.2% | 55.0% | 69.6% |
+| Fakeprint or the average of 12 others | 54.9% | 5.1% | 19.0% | 27.2% |
+
+None passes the helper rule. With 17 models the false alarms add up, and with one shared cut-off the weak models push
+the limit up for the good ones. One good helper is better than sixteen: with the cut-off moved until about as many new
+real songs are flagged as by the fakeprint, fakeprint + all three (neural net) catches 57.2% (Lyria 48.0%, Mureka
+62.8%) at 4.7%, but fewer MiniMax songs (65.2% against 77.7%). That cut-off was set on the test songs and the pair was
+picked after seeing results, so it is a lead for a fresh test, not a result.
+
+## MuQ, a pretrained music model (Dec 14, 2026)
+
+`muq_test.py`: the first layers of MuQ (frozen, not retrained) with logistic regression per family on top, the idea of
+[IncrementDET](https://arxiv.org/abs/2611.32023). 2,348 training songs (11 AI families), 10 s per song. Rules were
+fixed in the script first. Layer 1 of 0-6 was the best (chosen inside training), so it reads the sound itself, not the
+style: CLAP's final summary failed the same test.
+
+One family left out of training:
+
+| Family | MuQ, 5% cut-off | MuQ, 2% cut-off | Shipped detector, 5% |
+|---|---|---|---|
+| acestep | 93.0% | 77.0% | 100.0% |
+| brev | 100.0% | 99.0% | 97.0% |
+| diffrhythm | 87.0% | 75.0% | 99.0% |
+| elevenlabs | 58.0% | 41.0% | 90.3% |
+| lyria | 72.0% | 52.0% | 4.0% |
+| mubert | 63.8% | 43.6% | 4.0% |
+| mureka | 48.7% | 15.3% | 20.5% |
+| producer | 95.0% | 90.0% | 71.3% |
+| stableaudio | 80.0% | 75.0% | 94.3% |
+| suno | 99.0% | 96.0% | 99.7% |
+| udio | 29.0% | 19.0% | 5.5% |
+| **mean** | **75.0%** | | **62.3%** |
+
+Songs never trained on (B = shipped detector):
+
+| Source | B | MuQ 5% | MuQ 2% | B or MuQ 2% | Songs |
+|---|---|---|---|---|---|
+| ia_jamendo | 7.3% | 6.7% | 2.7% | 10.0% | 150 |
+| ia_mixtapes | 6.7% | 3.3% | 2.7% | 9.3% | 150 |
+| ia_community | 5.3% | 14.0% | 6.0% | 10.7% | 150 |
+| jamalt | 2.5% | 12.7% | 8.9% | 11.4% | 79 |
+| lyria3 | 13.7% | 100.0% | 100.0% | 100.0% | 51 |
+| all held-out real | 5.9% | 8.7% | 4.5% | 10.2% | 529 |
+
+Sped up by 1%: MuQ still catches Suno 97.5%, ACE-Step 100.0%, ElevenLabs 87.5%; the shipped detector 0-3%.
+
+- **Best result so far on the weak spot**: Lyria, Mubert and Mureka are partly caught even when left out, and Lyria 3
+  (another Lyria version) fully. Small changes of speed do not break it.
+- **Still fails two rules: too many real songs flagged** (8.7% alone, limit 6%; 10.2% together with B, limit 6.5%). The
+  cut-off was set on FMA and netlabels songs and does not hold for new sources.
+- MuQ was trained on far fewer songs than the shipped detector (2,348 against 16,154), so the two columns of the first
+  table are not trained on the same songs.
+- Costs: a 1.3 GB model, about 5 s per song on this laptop, and a non-commercial license (CC BY-NC 4.0).
+
+### The helpers on new songs (Dec 14, 2026)
+
+`newsongs_test.py`: models, cut-offs and rules saved before any of these songs was read (frozen.joblib sha256
+de1375723b95a80f, script 6b4d7928b00521fe). B = shipped detector; "fp + net" = fakeprint + the neural net on stereo, shape and
+motion. 935 of 950 songs scored (15 skipped: under 20 s of audio).
+
+| Source | B | B + MuQ | fp + net | MuQ alone | Songs |
+|---|---|---|---|---|---|
+| Mureka (V6 and older, 2025) | 98.6% | 96.6% | 69.9% | 84.9% | 146 |
+| Riffusion (2025) | 97.3% | 97.3% | 95.3% | 91.3% | 150 |
+| Suno (v3 to v4) | 100.0% | 100.0% | 100.0% | 90.0% | 100 |
+| Udio (2024-2025) | 96.0% | 94.0% | 99.0% | 44.0% | 100 |
+| **mean AI caught** | 98.0% | 97.0% | 91.0% | 77.6% |  |
+| real: Jamendo, 2012 or later | 4.7% | 6.3% | 7.7% | 6.3% | 300 |
+| real: MUSDB18-HQ studio mixes | 2.9% | 0.7% | 4.3% | 1.4% | 139 |
+| **all real flagged** | 4.1% | 4.6% | 6.6% | 4.8% | 439 |
+
+95% range for real songs flagged: B 2.6-6.4%, B + MuQ 3.0-6.9%, fp + net 4.6-9.3%.
+
+**Result: neither helper passes; the detector stays as it is.**
+
+- **B + MuQ**: false alarms are fine (limit 6%), but it catches no more AI songs than B. It could not have passed: B
+  already catches 98%, so a gain of 5 points was impossible. This test does not show whether MuQ helps on Lyria,
+  Mubert or the newest Mureka, where B is weak.
+- **fp + net** fails all three checks and is dropped. Its gain on older songs did not hold up.
+- **Why B does so well here** (checked afterwards): the songs are from older app versions that leave clear combs. Mureka
+  V6 has the known 43 Hz spacing in most songs; the Mureka v9 songs, where B is weak, do not. 98% is not a fair
+  number for today's generators.
+- **Mistake in the plan**: Riffusion was called a family never trained on. Riffusion later became Producer, which is in
+  the training data, and the classifier calls 139 of the 150 songs Producer. So this was not a test of an unseen family.
+- B on new real songs: 4.1% flagged, as expected from its 5% cut-off.
+- Next: new songs from generators without a comb. The large Lyria set found (teamsleeping/Lyria-281K) needs an
+  access request.
+
+## Fewer frequencies: L1 selection (Dec 14, 2026)
+
+`l1_test.py`. The default classifier (L2) uses all 11,254 frequency bins. An L1 (lasso) penalty sets weights to zero, so
+it selects bins. Four strengths; after the selection the default model is fitted again on the kept bins only ("L1 +
+refit"). Control: the same number of random bins. The bins were selected again from the training songs of every fold
+and every left-out family, so no test song took part in a selection. Rules fixed before any score was computed.
+
+AI caught at 5% of real songs flagged, classifier alone / with the spacing bank:
+
+| Bins | Model | Cross-validation | Family left out | fresh44 | New real songs flagged |
+|---|---|---|---|---|---|
+| 11,254 | all bins (default) | 90.3% / 85.0% | 64.7% / 66.6% | 76.7% / 83.4% | 5.1% / 5.2% |
+| 3,685 | L1 + refit | 89.7% / 84.2% | 62.5% / 66.4% | 78.6% / 83.4% | 5.4% / 5.0% |
+| 3,685 | random | 85.2% / 82.2% | 58.3% / 65.2% | 70.9% / 83.4% | 6.1% / 5.4% |
+| 1,907 | L1 + refit | 89.6% / 84.4% | 63.0% / 65.8% | 81.8% / 83.4% | 6.0% / 5.3% |
+| 1,907 | random | 82.6% / 81.4% | 50.8% / 64.8% | 60.4% / 83.4% | 5.0% / 5.3% |
+| 796 | L1 + refit | 88.4% / 84.2% | 62.9% / 66.4% | 83.1% / 83.4% | 5.4% / 5.3% |
+| 796 | random | 78.0% / 80.7% | 45.2% / 63.6% | 66.8% / 83.1% | 4.8% / 5.4% |
+| 368 | L1 + refit | 86.7% / 83.7% | 65.3% / 66.0% | 85.3% / 83.4% | 4.1% / 5.1% |
+| 368 | random | 72.4% / 79.4% | 36.9% / 63.5% | 42.2% / 83.1% | 5.9% / 5.3% |
+
+**Result: no strength passes; all bins stay.** The rule allowed a loss of 1 point.
+
+- 3,685, 1,907 and 796 bins pass with the bank and on real songs, but the classifier alone loses 1.7 to 2.2 points on
+  left-out families (796 bins also 1.9 points in cross-validation).
+- 368 bins keep the left-out families, but lose 3.6 points in cross-validation, and 1.3 with the bank. The losses are in
+  the generators with a weak comb or none: Sonauto 83% to 60%, Mubert 17% to 6%, Lyria 43% to 36%, Mureka 50% to 42%.
+  The generators with a strong comb (Suno, ACE-Step, HeartMuLa, MusicGen ...) stay at 100% or close to it.
+- **What the test does show**: the picked bins are special. 368 of them (3%) keep 86.7% in cross-validation against 72.4%
+  for random bins, and 65.3% against 36.9% on left-out families. Most of the evidence sits in a few hundred narrow
+  frequencies; the rest helps on the hard generators.
+- The selection is stable: two folds agree on 79% of the bins at 368 bins (chance 3%) and 61% at 3,685 (chance 30%). Folds
+  share most of their training songs, so this is an optimistic number. 55 to 59% of the picked bins are in the 1-8 kHz
+  band, which holds 64% of all bins: both bands are used.
+- With the bank all versions look alike (even random bins), because the bank does much of the work. That is why the rule
+  also looked at the classifier alone.
+- Not a result, only seen in the table: the L1 model without the refit at 1,907 bins did as well as the default in
+  cross-validation (90.0% / 85.8%) and on fresh44 (85.3% / 83.7%), with 5.4% / 5.4% of new real songs flagged. It was not
+  part of the rule and not tested with a family left out, so it cannot replace the default on this evidence.
+- Limits: one random draw of bins per model; these song sets have been used many times before.
+- No download; 111 minutes on this laptop. The solver was written for this test (a standard one would need several GB more
+  memory) and stops when the optimality conditions hold to within 2%.
+
+## Training on speed-changed copies (Dec 15, 2026)
+
+`speedaug_test.py`. A 1% speed change hides almost every AI song from the detector (about 2% caught). Two fixes at
+scoring time failed before (`speed_test.py`, `shift_test.py`). This time the model learns it: every training song gets
+one extra copy at a random speed within +-3.5%, made from the stored fakeprints (a speed change by s moves every
+frequency f to s*f, so copy(f) = original(f / s)); no audio was needed. Checked first on the 220 robustness songs: the
+copy is far closer to the really speed-changed song than the unchanged one (median correlation 0.34-0.66 against
+0.00-0.10). Same rule as `speed_test.py`, fixed before running. B = today's detector, A = trained with the copies; both
+with the spacing bank, 5% of real songs flagged.
+
+| | B | A |
+|---|---|---|
+| AI caught, cross-validation | 84.7% | 82.1% |
+| AI caught, fresh44 | 83.4% | 83.4% |
+| new real songs flagged | 5.2% | 5.4% |
+| **really speed-changed AI songs** (-3, -1, +1, +3%) | **2.1%** | **2.7%** |
+| speed-changed copies of cv songs (simulated) | 2.0% | 19.0% |
+| pitch-shifted AI songs | 4.2% | 5.0% |
+
+**Result: not used** (fails "speed +20 points" and "cv at most 1 point lower").
+
+- The model learned to catch the simulated copies (19% against 2%) but not real speed changes (2.7%). So the copies
+  are not close enough to the real thing: interpolating a fakeprint smooths its thin peaks, and a real speed change
+  does not. The model learned what a copy looks like, not what a moved comb looks like.
+- Even on the copies, 19% is low: once a comb moves, it looks like the combs some real songs have (the same finding as
+  `speed_test.py`).
+- What might work next: speed-change the training audio itself before the fakeprint is made. That needs the training
+  audio again (about 21 GB streamed).
+- B re-fitted here: 84.7% in cross-validation (85.0% in `speed_test.py`; the re-fit differs slightly).
+
+## A second fresh test: MuQ helper retrained (Dec 15, 2026)
+
+`fresh2_test.py`: models, cut-offs and rules saved before any of these songs was read (frozen.joblib sha256
+5fb4b31a5a7c9ee4). B = today's detector. MuQ2 = the MuQ helper of `newsongs_test.py`, now trained on more songs (3,863,
+of which 1,967 real: the 935 songs of the last test were added). "B + MuQ2" = flagged if either is sure enough; its
+cut-off flags 5% of 968 real songs the fakeprint never trained on. All songs new to this project (30 s from 40% into
+each song; 3.3 GB streamed, no audio kept):
+
+| Source | B | B + MuQ2 | MuQ2 alone | Songs |
+|---|---|---|---|---|
+| Mureka "O1" (a newer Mureka model) | 99.3% | 100.0% | 99.3% | 149 |
+| Sonauto (v2, 2025) | 88.7% | 96.0% | 81.3% | 150 |
+| YuE2 (CloudCast set) | 80.0% | 99.0% | 100.0% | 100 |
+| Suno V5.5 (May 2026) | 100.0% | 100.0% | 90.3% | 93 |
+| **mean AI caught** | **92.0%** | **98.8%** | 92.7% | |
+| **real songs flagged** (MTG-Jamendo, new artists) | 4.7% | **4.5%** | 4.9% | 448 |
+
+95% range for real songs flagged: B 3.1-7.1%, B + MuQ2 2.9-6.8%.
+
+**Result: B + MuQ2 passes all three rules** (at most 6% of real songs flagged; at least 5 points more AI caught: +6.8;
+no source more than 5 points lower). The gains are on Sonauto (+7) and YuE2 (+19), at the same false-alarm rate.
+
+- **Not yet tested on the main weak spots**: Lyria, Mubert and Mureka v9 (no new songs without an access request).
+  Mureka "O1" turned out to have a comb (B already 99%).
+- `lyria_test.py` is ready for 300 songs of [teamsleeping/Lyria-281K](https://huggingface.co/datasets/teamsleeping/Lyria-281K)
+  (same frozen models; rule fixed first: B + MuQ2 must catch at least 30 points more Lyria songs than B). Not run:
+  the set needs an approved access request and a Hugging Face login.
+- The real songs are from one source. MuQ2's cut-off was set partly on other MTG-Jamendo songs (other artists), so
+  the false-alarm rate on other kinds of real music could be a little higher. B's cut-off did not use them.
+- Costs of adding MuQ to the detector: a 1.3 GB model plus PyTorch, about 5 s per song, and a non-commercial license
+  (CC BY-NC 4.0). The detector and the web demo are unchanged for now.
+- Speed changes (each song also read once more at -3, -1, +1 or +3% speed; B and A only): B caught 16.1% of the
+  speed-changed AI songs, the speed fix A of `speedaug_test.py` 18.5% (A was kept here for information after it failed
+  there). A also caught fewer unchanged AI songs (89.2%) and flagged more real songs (6.0%). Speed changes remain the
+  biggest weakness.
+- Changes after freezing, before any song was read: the song lists were picked again with higher read limits (Sonauto
+  and Jamendo came out short), and A was marked "information only". 7 Suno and 1 Mureka files were under 20 s and
+  skipped.
+
+## Training on speed-changed audio (Dec 16, 2026)
+
+`speedaudio_test.py`: the last untried speed fix of `speedaug_test.py`. Instead of stretching the stored fakeprints,
+every training song was read again (the same picks as `temporal_build.py`; 21 GB streamed in 126 min, no audio kept),
+its audio was speed-changed by a random factor within +-3.5% (pitch and tempo both move), and both fakeprints were
+made from that audio. Code check first: at speed 1 the new code gives exactly the stored fakeprints. 16,159 copies
+(8,934 real). All are copies of the training songs, except netlabels (20 of 450 the same: that script's Internet
+Archive picks change between runs, so the others are other songs from the same source).
+Rule as `speedaug_test.py`, fixed before any copy was read, with (1) made stricter: +20 points on the robustness songs
+and also on fresh2's speed-changed songs. B = today's model re-fitted, A = trained with the copies; both with the
+spacing bank, cut-off at 5% of the real training songs.
+
+| | B | A |
+|---|---|---|
+| AI caught, cv | 84.7% | 81.6% |
+| speed-changed copies of cv songs (real audio, never trained on) | 4.6% | **21.4%** |
+| fresh44 AI | 83.4% | 83.4% |
+| never-used real songs flagged | 5.2% | 5.1% |
+| **robustness songs, speed -3/-1/+1/+3% (mean)** | 2.1% | **3.1%** |
+| **fresh2 songs, speed -3/-1/+1/+3% (492 AI)** | 8.1% | **8.3%** |
+| fresh2 AI, unchanged | 89.4% | 86.2% |
+
+**Result: not used** (fails (1) "speed +20 points" and (4) "cv at most 1 point lower").
+
+- With real speed-changed audio, A does learn speed changes, but only for some families (copies never trained on):
+  AudioLDM 2% to 63%, MusicGen 9% to 69%, SongGen 3% to 47%, HeartMuLa 16% to 54%. Suno, Udio, Sonauto, Mureka,
+  Stable Audio, Lyria and Mubert stay at 1-8%: for them a moved comb still looks like a real song.
+- The test songs come from exactly those families (robustness: Suno V5.5, Udio, MiniMax; fresh2: Mureka O1, Sonauto,
+  YuE2, Suno), so on new songs almost nothing changes (+1.0 and +0.2 points).
+- Learning speed changes costs normal AI songs: cv 84.7% to 81.6% (Udio 88% to 78%, Producer 92% to 82%, Sonauto 66%
+  to 60%), fresh2 89.4% to 86.2%.
+- For information, the classifier alone (no bank): A catches more speed-changed songs (fresh2 35% against 27%) but far
+  fewer normal ones (fresh44 65% against 81%).
+- **What it shows:** four ways have now failed (undo the speed, best shift, stretched copies, real copies). A linear
+  model on exact frequency bins cannot be made speed-proof without losing normal songs. `predict --joint` (classifier
+  or precise comb: about 60% of speed-changed AI at about 6% false alarms) stays the option for sped-up songs. A model
+  that looks for a comb at any spacing (for example a small CNN with pooling over shifts) would be the next step;
+  these copies could train and test it (`features_tm\speedaudio\` was deleted on Dec 17, 2026 to free
+  457 MB; `speedaudio_test.py --build` makes it again, 21 GB streamed).
+
+## Which generator made the song? (Dec 16, 2026)
+
+`which_test.py`. The shipped model has one class per generator family plus "real", and for a song it calls AI,
+`predict` prints "most like <family>" (the AI class with the highest probability). How often that name is right was
+never measured. All on the stored fakeprints (no download); the rule was written into the script before any score was
+seen (sha256 e4876448b08fd367). q = the top family's share of P(AI). N = the lowest q at which 95% of the cv AI songs
+with q >= N are named right (N = 0.48). `predict` would say "made by <family>" when q >= N and "generator unknown" below
+only if (1) cv names at least 50% of AI songs, (2) on new songs of trained families at least 90% of the named ones are
+right and at least 50% are named, and (3) at most 20% of never-seen generators get a name.
+
+| | Named (q >= N) | Right |
+|---|---|---|
+| cv, 16 trained families (7,225 AI songs, 5 folds grouped by artist) | 96% | 95% of named (93% top name) |
+| new songs of trained families, mostly newer versions (633) | 83% | **58% of named** (53% top name) |
+| never-seen family (leave one family out, 16 fits) | **82%** | 0% (it has no class) |
+| never-seen generators: MiniMax + YuE2 (212) | **86%** | 0% |
+
+**Result: "most like" stays as it is** (passes (1), fails (2) and (3)). It is a hint, not a claim.
+
+- **Known generators, same version: the name is right 93% of the time.** ACE-Step, AudioLDM, HeartMuLa, MusicGen,
+  SongGen, DiffRhythm, Udio and Producer: 99-100%. The mistakes are Suno and Brev (43% of Brev called Suno, 37% of Suno
+  called Brev: they share the exact 200.00 Hz comb, see above), and Lyria and Mubert (mostly called Mureka: the
+  no-comb families look alike). Weighting every family equally helps mostly Lyria (53% to 69%).
+- **Newer versions:** Sonauto v2 99% right and new Udio songs 100%, but Suno V5.5 45-53% (most of the rest called Brev,
+  the Suno-like family; Suno + Brev together 83-96%), Lyria 3 35%, and Mureka O1 only 9% (74% called Sonauto: the new
+  Mureka has a comb, the old one did not).
+- **A new generator gets a confident wrong name.** q cannot tell "never seen" apart: left out, Suno is called Brev
+  (100%), AudioLDM SongGen (98%), SongGen AudioLDM (83%), MusicGen ElevenLabs (83%), HeartMuLa Mureka (89%); MiniMax
+  is called Sonauto (64%) and YuE2 Mureka (78%). The class names say which decoder a song is most like, not who made it.
+- **Changes to the song:** MP3, Ogg, EQ and noise keep the name (Udio 93-100% right); a 1-3% speed or 1-semitone pitch
+  change breaks it (0-10%), the same weakness as detection.
+- (Information, not part of the rule) counting Suno and Brev as one family, 68% of the new known songs get the right
+  top name.
+- What could work: name decoder groups (for example "200 Hz comb: Suno-like") instead of products, and an "unknown"
+  check that does not come from the same classifier (for example, distance to the nearest training family).
+
+## Decoder groups instead of generator names (Dec 16, 2026)
+
+`group_test.py`. Many of `which_test.py`'s mistakes were between generators that share a comb (Suno and Brev, both at
+exactly 200.00 Hz). So here the name is a decoder group: families whose comb spacing (precise comb of their mean 5-16 kHz
+fakeprint, the shipped bank's rule) is the same within 0.02 Hz. From the training songs: acestep / stableaudio
+172.27 Hz, brev / elevenlabs / suno 200.00 Hz, one group each for the 9 other families with a comb, and Lyria and Mubert
+(no comb): 13 groups. Rule as `which_test.py`, fixed first, except that (3) counts wrong names (a left-out generator is
+named right if its group mates name it). Three ways to name: A = the classifier's family probabilities summed per
+group; B = the bank spacing where the song's comb stands out most; C = B, else A.
+
+| | A: classifier, per group | B: comb (bank spacings) |
+|---|---|---|
+| cv: right (top group) | 96.7%, every song named | 36% (names nothing: never 95% right) |
+| new songs of trained families: right | 71.7% | - |
+| Suno V5.5 (fresh44 / fresh2 / robustness) | **95 / 100 / 93%** (was 45 / 53 / 45%) | - |
+| Mureka O1 / Lyria 3 | 9% / 35% (no change) | - |
+| never-seen generator gets a wrong name | 89% (leave one out), 100% (MiniMax, YuE2) | 0% (names nothing) |
+
+**Result: none passes** (A fails (2) and (3); B fails (1) and (2); C is the same as A). "most like" stays.
+
+- **Groups fix the Suno / Brev mix-up:** Suno V5.5 is now named right almost always, and in leave-one-out Suno and
+  Brev are named by each other (100% and 98%), ElevenLabs 66%.
+- **They don't fix the rest:** Mureka O1 is still called Sonauto (its new comb), Lyria 3 mostly Mureka, and a
+  generator with a decoder of its own still gets a confident wrong group.
+- **Naming by the bank's spacings does not work** (information, after the run: B's top group is right 36% of the time
+  in cv). The bank's spacings share many multiples: MusicGen (250 Hz) is named SongGen (50 Hz) 86% of the time, ACE-Step
+  (172.27 Hz group) DiffRhythm (43.07 Hz = 172.27 / 4) 74%, Suno (200 Hz) Mureka (600 Hz) 35%. A comb stands out at every
+  spacing that shares its peaks. So the bank is good for detection (is there a comb at any known spacing?), not for
+  naming.
+- Run 1 had a bug in B: a clear comb is above every real song at several spacings (share 1.0), and those ties went to the
+  first spacing in the list. Fixed (ties go to the strongest comb score) and rerun; run 1 is kept in
+  `reports/group_test_run1.json`. A and C were the same in both runs.
+- What could still work: name from the song's own exact base spacing (the smallest spacing that explains its peaks),
+  with "unknown decoder" when it matches no group.
+
+## The decoder from the song's own base spacing (Dec 17, 2026)
+
+`base_test.py`. Follow-up of `group_test.py`: name the decoder from each song's own comb instead of the bank. The
+precise comb's spacing s can be a multiple of the decoder's frame rate (on its family mean MusicGen gives 250 Hz,
+5 x 50 Hz), so each song's base is the smallest s / k (at least 20 Hz) whose in-between multiples (m * s / k with
+gcd(m, k) = 1, where a coarser comb has no peaks) also carry the comb (z >= 8, the bank's "clear comb" level). Groups =
+families whose bases agree within one bin at the top multiple: brev / suno 200.00 Hz; elevenlabs / musicgen / songgen
+50.00 Hz; audioldm / mureka 100.00 Hz; one each for acestep 86.13, sonauto 43.07, stableaudio 172.27, diffrhythm 21.53,
+heartmula 25.00, producer 1378.15 and udio 23.44 Hz; Lyria and Mubert have no comb. A song is named if its base matches a
+group and its comb is sharp enough (N_D = 13.3, the cut at which 95% of cv names are right); a comb that matches no group
+is "unknown decoder (comb at x Hz)". No classifier. Rule as `group_test.py`, fixed first.
+
+| | Named | Right among named | Wrong name | "Unknown decoder" |
+|---|---|---|---|---|
+| cv, trained generators (7,225 AI songs) | 21% | 95% | 1% | 1% |
+| new songs of trained families (633) | 32% | 80% | 6% | 0.5% |
+| family left out (7,225) | 10% (by group mates) | 89% | **1%** | 12% |
+| MiniMax / YuE2 (never seen) | 13% / 0% | - | **7%** (pooled) | 78% / 0% |
+| never-used real songs (377) | 0.3% | - | 0.3% | 1.1% |
+
+**Result: not used** (fails (1) "cv: at least 50% named" and (2) "new songs: 90% right, 50% named"; passes (3)).
+
+- **It is the first namer that says "I don't know":** a decoder it never saw gets "unknown decoder" with its exact
+  spacing instead of a wrong name. MiniMax: 689.06 Hz (44,100 / 64) for 78% of its songs; ACE-Step left out: 86.13 Hz
+  (99%); HeartMuLa left out: 25.00 Hz (83%). Wrong names are rare (1% when a family is left out).
+- **It also shows speed changes:** Suno V5.5 at -3 / -1 / +1 / +3% speed gets no name, but "unknown decoder" at 194 /
+  198 / 202 / 206 Hz for 53-78% of the songs, which is the 200 Hz comb moved by exactly the speed change.
+- **But it names too few songs:** only very clear combs (sharpness at least 13.3) get a name. In cv, AudioLDM,
+  Mureka, Producer, SongGen, Udio, Lyria and Mubert are never named, and Sonauto rarely (4%, and then mostly wrong:
+  many of its songs reduce to 21.53 Hz). Suno V5.5 is named 68-88% of the time and right 86% (the rest: the 50 Hz group).
+- Changed before any score was seen (training songs only): the first version of the in-between check compared against
+  spacings within +-0.3%, where even a perfect comb only reaches z of about 4-5, so its cut of 5 could not work. It now
+  uses the precise comb's grid (2,000 spacings), and the cut is the bank's level, 8.
+- What could work: not a name, but an extra line for songs with a clear comb, such as "comb at 689.06 Hz, no known
+  decoder" or "comb at 202.00 Hz: a 200 Hz decoder played 1% fast". That needs its own test.
+
+## An extra "comb at x Hz" line in predict (Dec 17, 2026)
+
+`line_test.py`. Follow-up of `base_test.py`: instead of a name, one extra line for every song with a clear comb
+(sharpness at least N_L = 13.7, the 99th percentile of the real training songs), whatever the verdict: "decoder like
+<group>" if its base spacing matches a group, "like <group>, played x% faster/slower" if it is 0.2-3.5% off a group's
+base, else "no known decoder". Groups and base spacings as `base_test.py`; no classifier. Rule fixed first: (1) at
+least 30% of speed-changed AI songs of trained families get a right line, and at least 90% of the group or speed lines
+on them are right; (2) at most 2% wrong lines on unchanged AI songs (cv, new songs of trained families) and at most 10%
+for never-seen generators; (3) at most 2% of never-used real songs get any line. All these sets were used before.
+
+| | Songs | Get a line | Right | Wrong |
+|---|---|---|---|---|
+| speed-changed AI, trained families (robustness Suno V5.5 + Udio; fresh2 copies) | 712 | 23% | 21% | 2.5% |
+| cv, unchanged | 7,225 | 17% | 16% | 0.8% |
+| new songs of trained families, unchanged | 633 | 30% | 24% | **5.7%** |
+| family left out | 7,225 | 17% | 16% | 0.8% |
+| MiniMax + YuE2 | 212 | 47% | 40% ("no known decoder") | 6.6% |
+| never-used real songs (incl. speed-changed) | 2,750 | **1.1%** | - | 1.1% |
+
+**Result: no line** (fails (1): 21% right, and 89.1% of the group lines right, just under 90%; fails (2): 5.7% wrong on
+new songs; passes (3)).
+
+- **When it speaks about speed, it is exact:** for speed-changed Suno V5.5 songs it says "Suno-like decoder, played
+  3% slower" (or -1, +1, +3%), and it is right for 33-71% of them, with a median speed error of 0.00 points. Speed is not a mystery
+  for combs: it is a measurement.
+- **But only Suno-like songs have a clear enough comb.** Udio, Mureka O1, Lyria 3 and YuE2 never get a line, and
+  Sonauto v2 rarely (7%, and then wrong: ACE-Step or DiffRhythm).
+- **The wrong lines are mostly Suno V5.5 songs called the 50 Hz group** (8-12% of them): some newer Suno songs also
+  have peaks between the 200 Hz ones, so their base drops to 50 Hz.
+- New decoders: MiniMax gets "no known decoder" 76% of the time (wrongly "ACE-Step-like" 12.5%). Real songs: 1.1% get
+  a line, almost all "no known decoder".
+- Speed-up (same results): the base spacing is computed only for songs with a clear comb (15 min instead of about 3 h).
+
+## Attack test: hiding the trace on purpose (Dec 17, 2026)
+
+`attack_test.py`. Can someone hide the AI trace cheaply, without hurting the sound much? The 220 songs of
+`robust_test.py` (same picks: 100 real, 40 Suno V5.5, 40 MiniMax, 40 Udio; 233 MB read, no audio kept), each attacked
+9 ways. Attacks, their settings and the rule were fixed before any song was read; all cut-offs are the saved ones.
+Self-check first, with no download: on a synthetic 200 Hz comb, the speed changes move the comb exactly (200.6 and
+202.0 Hz) and the notches remove it (sharpness 12.7 to 4.8).
+
+| Attack | Cost to the sound (median) | Default: AI caught | `--joint` | Real flagged (default) |
+|---|---|---|---|---|
+| none (clean) | - | 96.7% | 95.8% | 5% |
+| speed +0.3% | far below what most people notice | **5.8%** | 61.7% | 2% |
+| speed +1% | | **2.5%** | 60.8% | 0% |
+| notches at the song's own comb (+-3 Hz, -30 dB, 1-16 kHz) | SNR 25 dB, 5-16 kHz -0.2 dB | **38.3%** | **32.5%** | **13%** |
+| wow 0.1% (0.5 Hz speed wobble) | like a good turntable | **10.0%** | **3.3%** | 0% |
+| low-pass 12 kHz | SNR 30 dB | 96.7% | 90.8% | 4% |
+| low-pass 8 kHz | SNR 24 dB, 5-16 kHz -2.7 dB | 86.7% | 66.7% | 3% |
+| one more MP3 encode, 64 kbps | 5-16 kHz -1.6 dB | **31.7%** | **15.8%** | 3% |
+| hiss, 30 dB below the song (5-16 kHz) | SNR 30 dB | 81.7% | 63.3% | 3% |
+| reverb (RT60 0.6 s, wet -10 dB) | SNR 10 dB | 86.7% | 65.8% | 7% |
+
+Bold = "breaks" (below half of the clean share). The classifier alone behaves like the default.
+
+**Result: four cheap attacks break the default** (speed +0.3%, notches, wow 0.1%, MP3 64 kbps), and `--joint` holds
+on none of them (on speed it weakens to 62%: the precise comb still finds Suno and MiniMax 90% of the time, but not
+Udio). As fixed beforehand, the README now warns that a missing AI trace is not evidence that a song is human-made.
+
+- **The trace lives in thin peaks at exact frequencies,** so anything that moves, smears or removes thin peaks hides
+  it: a tiny steady speed change moves them (the classifier and the bank look at exact frequencies), a 0.1% wobble
+  smears them (then even the precise comb loses them), and thin notches remove them.
+- **A 64 kbps MP3 is not even an attack:** it is an everyday low-quality encode, and it hides most AI songs (Suno 65%,
+  MiniMax 23%, Udio 8% caught). At 128 kbps (`robust_test.py`) the detector held.
+- **Broad changes don't hide it:** low-pass at 12 kHz, hiss and reverb keep 82-97% caught (low-pass 8 kHz: 87%).
+- **Notches also make real songs look AI:** notching a real song at its own chance comb spacing flags 13% of real songs
+  (17% for the classifier alone) instead of 5%. Thin, evenly spaced dips look like a decoder trace too.
+- Udio has almost no comb, so the notches barely touch it (80% caught), but speed, wow and MP3 64 kbps still hide it.
+- What could help (not tested): training with these attacks (but `speedaug_test.py` and `speedaudio_test.py` showed
+  that an exact-frequency model cannot learn speed changes), features that do not rely on thin peaks, or a watermark
+  added by the generator itself. Any trace found after the fact can be removed after the fact.
+- Listening clips (12 s Ogg, two Suno V5.5 songs: clean, speed +0.3%, notches, wow 0.1%) are in
+  `reports\attack_examples\`, to be deleted after listening. The "cost to the sound" column is measured, not a
+  listening test.
+
 ## Status and next steps (Nov 25, 2026)
 
 - Bump removal (`remove_bumps()`, `comb_score(..., bump_hz=15)`) and the precise comb (`precise_comb()`) are in
@@ -1506,6 +1970,36 @@ too high. Found because embed_test.py's real songs were flagged 17% by the shipp
   16. Done: CLAP embeddings for no-comb generators (`embed_test.py`): research only (no carry-over to unseen
      generators; a hip-hop shortcut). Found and fixed a bug in predict's bank score (16% of real songs flagged
      instead of 5%). fresh_test.py re-run with the fix: YuE2 82.5%, ACE-Step 1.5 99.3%, real 0.7%.
+  17. Done: detection without the fakeprint (`nofp_test.py`): no model passes alone or as a helper; the closest helper
+     catches more Lyria and Mureka but flags too many polished real songs (jam-alt). All 17 models together (`all_models_test.py`): no pass either.
+  18. Done: MuQ first-layer features (`muq_test.py`): 75% of left-out families (shipped 62%), all 51 Lyria 3 songs, and
+     safe against +1% speed, but 8.7% of new real songs flagged: fails the real-song rules.
+  19. Done: both helpers on 935 new songs (`newsongs_test.py`): neither passes. The songs were too easy for the shipped
+     detector (98% caught), so MuQ still needs a test on new Lyria / Mubert / Mureka v9 songs.
+  20. Done: L1 selection of frequency bins (`l1_test.py`): all 11,254 bins stay. 368 picked bins do far better than 368
+     random ones (86.7% against 72.4% in cross-validation) but lose on Sonauto, Mubert, Lyria and Mureka.
+  21. Done: training on speed-changed copies of the fakeprints (`speedaug_test.py`): not used. It catches simulated
+     speed changes (19%) but not real ones (2.7%, today 2.1%).
+  22. Done: second fresh test (`fresh2_test.py`, 940 new songs): B + retrained MuQ passes (98.8% of AI caught against
+     92.0%, 4.5% of real songs flagged). Still to test on new Lyria / Mubert / Mureka v9 songs before it ships.
+  23. Skipped: Lyria test (`lyria_test.py`, 300 Lyria-281K songs, rule fixed first). The set needs an access request
+     and a login, so it was not run. MuQ stays out of the detector until it is tested on Lyria / Mubert / Mureka v9.
+  24. Done: training on speed-changed audio (`speedaudio_test.py`, 16,159 copies, 21 GB streamed): not used.
+     Speed-changed AI songs 2.1% to 3.1% (robustness) and 8.1% to 8.3% (fresh2); cv 84.7% to 81.6%.
+  25. Done: which generator made the song (`which_test.py`): right 93% for trained generators (same version), but 58%
+     of named new-version songs, and never-seen generators get a confident wrong name (82-86%). `predict`'s "most
+     like" stays a hint.
+  26. Done: decoder groups instead of generator names (`group_test.py`): Suno V5.5 now named right (93-100%), but Mureka
+     O1 and Lyria 3 still wrong and never-seen generators still named wrongly. Naming by the bank's spacings fails
+     (harmonics). Not used.
+  27. Done: the decoder from each song's own base spacing (`base_test.py`): wrong names become rare (1% for a left-out
+     family) and new decoders get "unknown decoder at x Hz", but only 21% of AI songs get a name. Not used.
+  28. Done: an extra "comb at x Hz" line (`line_test.py`): speed estimates are exact for Suno-like songs and real songs
+     rarely get a line (1.1%), but only 21% of speed-changed AI songs get a right line and 5.7% of new songs a wrong
+     one. Not used.
+  29. Done: attack test (`attack_test.py`): a 0.3% speed change, a 0.1% wobble, a 64 kbps MP3 or thin notches at the comb
+     leave only 3-38% of AI songs caught, and `--joint` doesn't stop them. README warning added: a missing trace is
+     not evidence of a human-made song.
   6. fresh44 and the live concerts have now also been used to judge the new features, so a model chosen from
      these results needs a new, unused test set.
 
@@ -1696,6 +2190,20 @@ the model can learn "MP3 vs WAV" instead of "AI vs real".
 | `lossless_probe.py` | Frame trace in lossless vs MP3 (YuE2, ACE-Step 1.5, MUSDB), from fresh_test's features → `reports/lossless_probe.json` |
 | `shift_test.py` | Log-frequency fakeprint, per-family LR scored at the best shift within ±3.5% / ±7%, with and without the bank → `reports/shift_test.json` |
 | `embed_test.py` | CLAP music-model embeddings (separate PyTorch environment) for Lyria / Mubert / Mureka vs real: cv, family left out, held-out real and Lyria 3, combined with the shipped detector → `reports/embed_test.json` |
+| `nofp_test.py` | Stereo, shape and motion features without the fakeprint, four models, alone and as a helper → `reports/nofp_test.json` |
+| `all_models_test.py` | The fakeprint and the 16 models of nofp_test.py combined four ways → `reports/all_models_test.json` |
+| `muq_test.py` | MuQ music-model features (separate PyTorch environment): family left out, held-out songs, +1% speed → `reports/muq_test.json` |
+| `newsongs_test.py` | The shipped detector with each helper on 950 new songs, models and cut-offs frozen first → `reports/newsongs_test.json` |
+| `l1_test.py` | L1 (lasso) selection of frequency bins at four strengths, against all bins and random bins → `reports/l1_test.json` |
+| `speedaug_test.py` | Per-family classifier trained with one speed-changed copy of each song's fakeprints, against today's detector → `reports/speedaug_test.json` |
+| `fresh2_test.py` | Second fresh test, models frozen first: today's detector, + retrained MuQ, and the speed fix on 940 new songs and speed-changed copies → `reports/fresh2_test.json` |
+| `lyria_test.py` | Not run (needs access and a login): fresh2's frozen models on 300 Lyria-281K songs, rule fixed first → `reports/lyria_test_plan.json` (song list only) |
+| `speedaudio_test.py` | Training songs read again, speed-changed audio (+-3.5%), fakeprints of the copies → `features_tm\speedaudio\`; B vs A trained with the copies → `reports/speedaudio_test.json` |
+| `which_test.py` | Which generator made the song: per-family LR's top family in cv, leave one family out, and new songs (fresh44, fresh2, robustness) → `reports/which_test.json` |
+| `group_test.py` | Decoder groups (families with the same comb spacing) instead of generator names: classifier per group, bank spacing, or both → `reports/group_test.json` (run 1, with the tie bug: `reports/group_test_run1.json`) |
+| `base_test.py` | Each song's base comb spacing (precise comb, then the smallest spacing whose in-between peaks are there) matched to decoder groups, or "unknown decoder" → `reports/base_test.json` |
+| `line_test.py` | An extra predict line for songs with a clear comb: decoder group, speed change, or no known decoder; checked on speed-changed, unchanged, never-seen and real songs → `reports/line_test.json` |
+| `attack_test.py` | Deliberate attacks (speed +0.3/+1%, notches at the comb, wow, low-pass, MP3 64k, hiss, reverb) on robust_test.py's 220 songs → `reports/attack_test.json`, fakeprints in `features_hq\unseen\attack.npz` |
 | `robust_test.py` | Robustness: 220 songs changed 11 ways (speed, pitch, tempo, MP3/Ogg re-encode, EQ, noise), scored by every model → `reports\robust_test.json` (`--rescore` re-scores saved fakeprints) |
 | `more_real.py` | 1,500 more varied real songs (FMA large, Internet Archive netlabels and Live Music Archive), fakeprints only → `features_hq\more_real\` |
 | `more44_test.py` | 2,762 more AI songs (Udio, Mureka, HeartMuLa, Sonauto, Lyria Pro 3) read from tar, parquet and single files; before/after tests (`--family`: per-family classifier) |
@@ -1737,3 +2245,10 @@ collections: 30 s of each song is read, and only fakeprints are kept.
 (YuE2-3B, CC BY-NC 4.0), [ACE-Step multilingual](https://huggingface.co/datasets/jacobrrak/ace-step-multilingual)
 (ACE-Step 1.5 Turbo; no license given), [auteo/yue2-music-samples](https://huggingface.co/datasets/auteo/yue2-music-samples)
 (CC BY 4.0) and [MUSDB18-HQ](https://zenodo.org/records/3338373) (research use): only scores and features are kept.
+
+`muq_test.py` and `newsongs_test.py` use [MuQ](https://huggingface.co/OpenMuQ/MuQ-large-msd-iter) (weights CC BY-NC 4.0),
+[ai-music-deduplicated](https://huggingface.co/datasets/ai-music/ai-music-deduplicated) (MIT) and
+[MTG-Jamendo](https://github.com/MTG/mtg-jamendo-dataset) (Creative Commons tracks; research use).
+`fresh2_test.py` also uses [CloudCast Nepal AI Music 300](https://huggingface.co/datasets/cloudcastnepal-ai-labs/cloudcast-nepal-ai-music-300)
+(YuE2, CC BY-NC 4.0) and [robertbschuette/suno-ai-music-dataset](https://huggingface.co/datasets/robertbschuette/suno-ai-music-dataset)
+(Suno V5.5, CC BY 4.0): only scores and features are kept.

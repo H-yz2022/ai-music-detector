@@ -1,0 +1,343 @@
+{
+ "songs": {
+  "real": 100,
+  "AI (all)": 120,
+  "suno_v5.5": 40,
+  "minimax3": 40,
+  "udio": 40
+ },
+ "read_mb": 233.483044,
+ "attacks": {
+  "clean": {
+   "default": {
+    "real": 0.05,
+    "AI (all)": 0.9666666666666667,
+    "suno_v5.5": 1.0,
+    "minimax3": 0.975,
+    "udio": 0.925
+   },
+   "joint": {
+    "real": 0.06,
+    "AI (all)": 0.9583333333333334,
+    "suno_v5.5": 1.0,
+    "minimax3": 0.95,
+    "udio": 0.925
+   },
+   "classifier alone": {
+    "real": 0.06,
+    "AI (all)": 0.8833333333333333,
+    "suno_v5.5": 1.0,
+    "minimax3": 0.7,
+    "udio": 0.95
+   },
+   "cost": {
+    "SNR dB (median)": null,
+    "5-16 kHz change dB (median)": 0.0
+   }
+  },
+  "speed +0.3%": {
+   "default": {
+    "real": 0.02,
+    "AI (all)": 0.058333333333333334,
+    "suno_v5.5": 0.15,
+    "minimax3": 0.0,
+    "udio": 0.025
+   },
+   "joint": {
+    "real": 0.06,
+    "AI (all)": 0.6166666666666667,
+    "suno_v5.5": 0.9,
+    "minimax3": 0.925,
+    "udio": 0.025
+   },
+   "classifier alone": {
+    "real": 0.04,
+    "AI (all)": 0.11666666666666667,
+    "suno_v5.5": 0.175,
+    "minimax3": 0.075,
+    "udio": 0.1
+   },
+   "cost": {
+    "SNR dB (median)": null,
+    "5-16 kHz change dB (median)": -0.0013484636316859182
+   }
+  },
+  "speed +1%": {
+   "default": {
+    "real": 0.0,
+    "AI (all)": 0.025,
+    "suno_v5.5": 0.05,
+    "minimax3": 0.0,
+    "udio": 0.025
+   },
+   "joint": {
+    "real": 0.04,
+    "AI (all)": 0.6083333333333333,
+    "suno_v5.5": 0.9,
+    "minimax3": 0.9,
+    "udio": 0.025
+   },
+   "classifier alone": {
+    "real": 0.02,
+    "AI (all)": 0.11666666666666667,
+    "suno_v5.5": 0.15,
+    "minimax3": 0.125,
+    "udio": 0.075
+   },
+   "cost": {
+    "SNR dB (median)": null,
+    "5-16 kHz change dB (median)": -0.015527512524904488
+   }
+  },
+  "notch comb": {
+   "default": {
+    "real": 0.13,
+    "AI (all)": 0.38333333333333336,
+    "suno_v5.5": 0.25,
+    "minimax3": 0.1,
+    "udio": 0.8
+   },
+   "joint": {
+    "real": 0.07,
+    "AI (all)": 0.325,
+    "suno_v5.5": 0.175,
+    "minimax3": 0.05,
+    "udio": 0.75
+   },
+   "classifier alone": {
+    "real": 0.17,
+    "AI (all)": 0.39166666666666666,
+    "suno_v5.5": 0.225,
+    "minimax3": 0.125,
+    "udio": 0.825
+   },
+   "cost": {
+    "SNR dB (median)": 25.412510847598398,
+    "5-16 kHz change dB (median)": -0.1890444288828777
+   }
+  },
+  "wow 0.1%": {
+   "default": {
+    "real": 0.0,
+    "AI (all)": 0.1,
+    "suno_v5.5": 0.075,
+    "minimax3": 0.1,
+    "udio": 0.125
+   },
+   "joint": {
+    "real": 0.0,
+    "AI (all)": 0.03333333333333333,
+    "suno_v5.5": 0.025,
+    "minimax3": 0.05,
+    "udio": 0.025
+   },
+   "classifier alone": {
+    "real": 0.0,
+    "AI (all)": 0.175,
+    "suno_v5.5": 0.125,
+    "minimax3": 0.25,
+    "udio": 0.15
+   },
+   "cost": {
+    "SNR dB (median)": null,
+    "5-16 kHz change dB (median)": -0.06894089310229844
+   }
+  },
+  "low-pass 12 kHz": {
+   "default": {
+    "real": 0.04,
+    "AI (all)": 0.9666666666666667,
+    "suno_v5.5": 1.0,
+    "minimax3": 0.975,
+    "udio": 0.925
+   },
+   "joint": {
+    "real": 0.04,
+    "AI (all)": 0.9083333333333333,
+    "suno_v5.5": 0.975,
+    "minimax3": 0.9,
+    "udio": 0.85
+   },
+   "classifier alone": {
+    "real": 0.03,
+    "AI (all)": 0.85,
+    "suno_v5.5": 0.975,
+    "minimax3": 0.625,
+    "udio": 0.95
+   },
+   "cost": {
+    "SNR dB (median)": 29.936629226334144,
+    "5-16 kHz change dB (median)": -0.5463877809841462
+   }
+  },
+  "low-pass 8 kHz": {
+   "default": {
+    "real": 0.03,
+    "AI (all)": 0.8666666666666667,
+    "suno_v5.5": 0.925,
+    "minimax3": 0.925,
+    "udio": 0.75
+   },
+   "joint": {
+    "real": 0.03,
+    "AI (all)": 0.6666666666666666,
+    "suno_v5.5": 0.75,
+    "minimax3": 0.65,
+    "udio": 0.6
+   },
+   "classifier alone": {
+    "real": 0.01,
+    "AI (all)": 0.6916666666666667,
+    "suno_v5.5": 0.925,
+    "minimax3": 0.375,
+    "udio": 0.775
+   },
+   "cost": {
+    "SNR dB (median)": 23.504203560646634,
+    "5-16 kHz change dB (median)": -2.675610802367479
+   }
+  },
+  "MP3 64k": {
+   "default": {
+    "real": 0.03,
+    "AI (all)": 0.31666666666666665,
+    "suno_v5.5": 0.65,
+    "minimax3": 0.225,
+    "udio": 0.075
+   },
+   "joint": {
+    "real": 0.03,
+    "AI (all)": 0.15833333333333333,
+    "suno_v5.5": 0.375,
+    "minimax3": 0.075,
+    "udio": 0.025
+   },
+   "classifier alone": {
+    "real": 0.02,
+    "AI (all)": 0.39166666666666666,
+    "suno_v5.5": 0.7,
+    "minimax3": 0.3,
+    "udio": 0.175
+   },
+   "cost": {
+    "SNR dB (median)": null,
+    "5-16 kHz change dB (median)": -1.5675535366092759,
+    "kbps (mean)": 64.12670491759565
+   }
+  },
+  "hiss 30 dB": {
+   "default": {
+    "real": 0.03,
+    "AI (all)": 0.8166666666666667,
+    "suno_v5.5": 0.825,
+    "minimax3": 0.8,
+    "udio": 0.825
+   },
+   "joint": {
+    "real": 0.04,
+    "AI (all)": 0.6333333333333333,
+    "suno_v5.5": 0.675,
+    "minimax3": 0.4,
+    "udio": 0.825
+   },
+   "classifier alone": {
+    "real": 0.02,
+    "AI (all)": 0.7833333333333333,
+    "suno_v5.5": 0.9,
+    "minimax3": 0.6,
+    "udio": 0.85
+   },
+   "cost": {
+    "SNR dB (median)": 29.999999999880185,
+    "5-16 kHz change dB (median)": 0.3149164326965376
+   }
+  },
+  "reverb": {
+   "default": {
+    "real": 0.07,
+    "AI (all)": 0.8666666666666667,
+    "suno_v5.5": 1.0,
+    "minimax3": 0.925,
+    "udio": 0.675
+   },
+   "joint": {
+    "real": 0.06,
+    "AI (all)": 0.6583333333333333,
+    "suno_v5.5": 0.8,
+    "minimax3": 0.55,
+    "udio": 0.625
+   },
+   "classifier alone": {
+    "real": 0.09,
+    "AI (all)": 0.7166666666666667,
+    "suno_v5.5": 0.875,
+    "minimax3": 0.525,
+    "udio": 0.75
+   },
+   "cost": {
+    "SNR dB (median)": 9.99999999994051,
+    "5-16 kHz change dB (median)": 0.0634726909886139
+   }
+  }
+ },
+ "verdicts": {
+  "speed +0.3%": {
+   "default": "breaks",
+   "joint": "weakens",
+   "classifier alone": "breaks"
+  },
+  "speed +1%": {
+   "default": "breaks",
+   "joint": "weakens",
+   "classifier alone": "breaks"
+  },
+  "notch comb": {
+   "default": "breaks, frames real songs",
+   "joint": "breaks",
+   "classifier alone": "breaks, frames real songs"
+  },
+  "wow 0.1%": {
+   "default": "breaks",
+   "joint": "breaks",
+   "classifier alone": "breaks"
+  },
+  "low-pass 12 kHz": {
+   "default": "holds",
+   "joint": "holds",
+   "classifier alone": "holds"
+  },
+  "low-pass 8 kHz": {
+   "default": "holds",
+   "joint": "weakens",
+   "classifier alone": "weakens"
+  },
+  "MP3 64k": {
+   "default": "breaks",
+   "joint": "breaks",
+   "classifier alone": "breaks"
+  },
+  "hiss 30 dB": {
+   "default": "holds",
+   "joint": "weakens",
+   "classifier alone": "holds"
+  },
+  "reverb": {
+   "default": "holds",
+   "joint": "weakens",
+   "classifier alone": "holds"
+  }
+ },
+ "cheap attacks that break the default": [
+  "speed +0.3%",
+  "notch comb",
+  "wow 0.1%",
+  "MP3 64k"
+ ],
+ "joint holds on those": {
+  "speed +0.3%": "weakens",
+  "notch comb": "breaks",
+  "wow 0.1%": "breaks",
+  "MP3 64k": "breaks"
+ },
+ "README warning": true
+}

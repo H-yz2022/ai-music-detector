@@ -1,0 +1,855 @@
+{
+ "sha256": "9e9fa2ed7ff5cda9",
+ "groups": [
+  "acestep (86.134 Hz)",
+  "audioldm / mureka (100.003 Hz)",
+  "brev / suno (199.998 Hz)",
+  "diffrhythm (21.533 Hz)",
+  "elevenlabs / musicgen / songgen (50.000 Hz)",
+  "heartmula (25.000 Hz)",
+  "lyria (no comb)",
+  "mubert (no comb)",
+  "producer (1378.149 Hz)",
+  "sonauto (43.067 Hz)",
+  "stableaudio (172.265 Hz)",
+  "udio (23.438 Hz)"
+ ],
+ "N_D": 13.265843638967501,
+ "cv": {
+  "acestep": {
+   "named": 0.9932203389830508,
+   "right among named": 1.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0
+  },
+  "audioldm": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0017035775127768314
+  },
+  "brev": {
+   "named": 0.6208053691275168,
+   "right among named": 0.9945945945945946,
+   "named wrong": 0.003355704697986577,
+   "unknown decoder": 0.030201342281879196
+  },
+  "diffrhythm": {
+   "named": 0.08585858585858586,
+   "right among named": 0.8627450980392157,
+   "named wrong": 0.011784511784511785,
+   "unknown decoder": 0.010101010101010102
+  },
+  "elevenlabs": {
+   "named": 0.19666666666666666,
+   "right among named": 0.4067796610169492,
+   "named wrong": 0.11666666666666667,
+   "unknown decoder": 0.016666666666666666
+  },
+  "heartmula": {
+   "named": 0.83,
+   "right among named": 1.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0
+  },
+  "lyria": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.01
+  },
+  "mubert": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0
+  },
+  "mureka": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0
+  },
+  "musicgen": {
+   "named": 0.35093696763202725,
+   "right among named": 1.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0017035775127768314
+  },
+  "producer": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.02666666666666667
+  },
+  "sonauto": {
+   "named": 0.04,
+   "right among named": 0.05,
+   "named wrong": 0.038,
+   "unknown decoder": 0.004
+  },
+  "songgen": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0
+  },
+  "stableaudio": {
+   "named": 0.26288659793814434,
+   "right among named": 0.7647058823529411,
+   "named wrong": 0.061855670103092786,
+   "unknown decoder": 0.041237113402061855
+  },
+  "suno": {
+   "named": 0.7133333333333334,
+   "right among named": 1.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.03333333333333333
+  },
+  "udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0
+  },
+  "ALL AI": {
+   "named": 0.20678200692041523,
+   "right among named": 0.9504685408299867,
+   "named wrong": 0.010242214532871972,
+   "unknown decoder": 0.007058823529411765
+  }
+ },
+ "logo": {
+  "acestep": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.9932203389830508,
+   "base at (unknown)": [
+    "86.13 Hz 293"
+   ]
+  },
+  "audioldm": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0017035775127768314,
+   "base at (unknown)": [
+    "1541.25 Hz 1"
+   ]
+  },
+  "brev": {
+   "named": 0.6208053691275168,
+   "right among named": 0.9945945945945946,
+   "named wrong": 0.003355704697986577,
+   "unknown decoder": 0.030201342281879196,
+   "base at (unknown)": [
+    "20.00 Hz 2",
+    "66.67 Hz 2",
+    "1600.03 Hz 1"
+   ]
+  },
+  "diffrhythm": {
+   "named": 0.021885521885521887,
+   "right among named": 0.0,
+   "named wrong": 0.021885521885521887,
+   "unknown decoder": 0.07407407407407407,
+   "base at (unknown)": [
+    "21.53 Hz 44"
+   ]
+  },
+  "elevenlabs": {
+   "named": 0.19666666666666666,
+   "right among named": 0.4067796610169492,
+   "named wrong": 0.11666666666666667,
+   "unknown decoder": 0.016666666666666666,
+   "base at (unknown)": [
+    "40.00 Hz 3",
+    "1600.03 Hz 1",
+    "22.22 Hz 1"
+   ]
+  },
+  "heartmula": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.83,
+   "base at (unknown)": [
+    "25.00 Hz 415"
+   ]
+  },
+  "lyria": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.01,
+   "base at (unknown)": [
+    "498.69 Hz 1"
+   ]
+  },
+  "mubert": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0,
+   "base at (unknown)": []
+  },
+  "mureka": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0,
+   "base at (unknown)": []
+  },
+  "musicgen": {
+   "named": 0.35093696763202725,
+   "right among named": 1.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0017035775127768314,
+   "base at (unknown)": [
+    "20.00 Hz 1"
+   ]
+  },
+  "producer": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.02666666666666667,
+   "base at (unknown)": [
+    "501.15 Hz 8"
+   ]
+  },
+  "sonauto": {
+   "named": 0.038,
+   "right among named": 0.0,
+   "named wrong": 0.038,
+   "unknown decoder": 0.006,
+   "base at (unknown)": [
+    "689.05 Hz 1",
+    "43.07 Hz 1",
+    "689.06 Hz 1"
+   ]
+  },
+  "songgen": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0,
+   "base at (unknown)": []
+  },
+  "stableaudio": {
+   "named": 0.06701030927835051,
+   "right among named": 0.0,
+   "named wrong": 0.06701030927835051,
+   "unknown decoder": 0.23711340206185566,
+   "base at (unknown)": [
+    "172.27 Hz 24",
+    "172.26 Hz 15",
+    "501.15 Hz 2"
+   ]
+  },
+  "suno": {
+   "named": 0.7133333333333334,
+   "right among named": 1.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.03333333333333333,
+   "base at (unknown)": [
+    "33.33 Hz 3",
+    "22.22 Hz 2",
+    "400.00 Hz 1"
+   ]
+  },
+  "udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "unknown decoder": 0.0,
+   "base at (unknown)": []
+  }
+ },
+ "new": {
+  "fresh44 lyria3": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "lyria",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "fresh44 minimax3": {
+   "named": 0.125,
+   "right among named": 0.0,
+   "named wrong": 0.125,
+   "family": null,
+   "unknown decoder": 0.7767857142857143,
+   "named as": {
+    "acestep (86.134 Hz)": 14
+   },
+   "base at (unknown)": [
+    "689.07 Hz 36",
+    "689.06 Hz 24",
+    "689.05 Hz 18"
+   ]
+  },
+  "fresh44 suno_v5.5": {
+   "named": 0.7066666666666667,
+   "right among named": 0.8584905660377359,
+   "named wrong": 0.1,
+   "family": "suno",
+   "unknown decoder": 0.02,
+   "named as": {
+    "brev / suno (199.998 Hz)": 91,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 14,
+    "audioldm / mureka (100.003 Hz)": 1
+   },
+   "base at (unknown)": [
+    "33.33 Hz 1",
+    "66.67 Hz 1",
+    "1673.33 Hz 1"
+   ]
+  },
+  "fresh2 mureka_o1": {
+   "named": 0.013422818791946308,
+   "right among named": 0.0,
+   "named wrong": 0.013422818791946308,
+   "family": "mureka",
+   "unknown decoder": 0.0,
+   "named as": {
+    "producer (1378.149 Hz)": 1,
+    "diffrhythm (21.533 Hz)": 1
+   },
+   "base at (unknown)": []
+  },
+  "fresh2 mureka_o1 speed": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "mureka",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "fresh2 sonauto": {
+   "named": 0.08,
+   "right among named": 0.0,
+   "named wrong": 0.08,
+   "family": "sonauto",
+   "unknown decoder": 0.0,
+   "named as": {
+    "diffrhythm (21.533 Hz)": 6,
+    "acestep (86.134 Hz)": 6
+   },
+   "base at (unknown)": []
+  },
+  "fresh2 sonauto speed": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "sonauto",
+   "unknown decoder": 0.013333333333333334,
+   "named as": {},
+   "base at (unknown)": [
+    "83.55 Hz 1",
+    "88.72 Hz 1"
+   ]
+  },
+  "fresh2 suno_v55": {
+   "named": 0.8817204301075269,
+   "right among named": 0.8658536585365854,
+   "named wrong": 0.11827956989247312,
+   "family": "suno",
+   "unknown decoder": 0.0,
+   "named as": {
+    "brev / suno (199.998 Hz)": 71,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 8,
+    "audioldm / mureka (100.003 Hz)": 2
+   },
+   "base at (unknown)": []
+  },
+  "fresh2 suno_v55 speed": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "suno",
+   "unknown decoder": 0.8279569892473119,
+   "named as": {},
+   "base at (unknown)": [
+    "194.00 Hz 21",
+    "206.00 Hz 15",
+    "198.00 Hz 12"
+   ]
+  },
+  "fresh2 yue2": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": null,
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "fresh2 yue2 speed": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": null,
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust clean | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust clean | suno_v5.5": {
+   "named": 0.675,
+   "right among named": 0.8518518518518519,
+   "named wrong": 0.1,
+   "family": "suno",
+   "unknown decoder": 0.0,
+   "named as": {
+    "brev / suno (199.998 Hz)": 23,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 4
+   },
+   "base at (unknown)": []
+  },
+  "robust clean | minimax3": {
+   "named": 0.175,
+   "right among named": 0.0,
+   "named wrong": 0.175,
+   "family": null,
+   "unknown decoder": 0.7,
+   "named as": {
+    "acestep (86.134 Hz)": 7
+   },
+   "base at (unknown)": [
+    "689.07 Hz 12",
+    "689.06 Hz 6",
+    "689.05 Hz 4"
+   ]
+  },
+  "robust speed -3% | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust speed -3% | suno_v5.5": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "suno",
+   "unknown decoder": 0.75,
+   "named as": {},
+   "base at (unknown)": [
+    "194.00 Hz 26",
+    "194.01 Hz 2",
+    "48.50 Hz 2"
+   ]
+  },
+  "robust speed -3% | minimax3": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": null,
+   "unknown decoder": 0.85,
+   "named as": {},
+   "base at (unknown)": [
+    "668.38 Hz 9",
+    "668.37 Hz 7",
+    "668.40 Hz 6"
+   ]
+  },
+  "robust speed -1% | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust speed -1% | suno_v5.5": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "suno",
+   "unknown decoder": 0.525,
+   "named as": {},
+   "base at (unknown)": [
+    "198.00 Hz 17",
+    "49.50 Hz 3",
+    "198.01 Hz 1"
+   ]
+  },
+  "robust speed -1% | minimax3": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": null,
+   "unknown decoder": 0.85,
+   "named as": {},
+   "base at (unknown)": [
+    "682.18 Hz 14",
+    "682.16 Hz 8",
+    "682.17 Hz 8"
+   ]
+  },
+  "robust speed +1% | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust speed +1% | suno_v5.5": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "suno",
+   "unknown decoder": 0.775,
+   "named as": {},
+   "base at (unknown)": [
+    "202.00 Hz 24",
+    "50.50 Hz 5",
+    "201.99 Hz 1"
+   ]
+  },
+  "robust speed +1% | minimax3": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": null,
+   "unknown decoder": 0.85,
+   "named as": {},
+   "base at (unknown)": [
+    "695.95 Hz 10",
+    "695.93 Hz 7",
+    "695.94 Hz 5"
+   ]
+  },
+  "robust speed +3% | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust speed +3% | suno_v5.5": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "suno",
+   "unknown decoder": 0.6,
+   "named as": {},
+   "base at (unknown)": [
+    "206.00 Hz 16",
+    "205.99 Hz 6",
+    "51.50 Hz 2"
+   ]
+  },
+  "robust speed +3% | minimax3": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": null,
+   "unknown decoder": 0.825,
+   "named as": {},
+   "base at (unknown)": [
+    "709.74 Hz 9",
+    "709.73 Hz 7",
+    "709.75 Hz 7"
+   ]
+  },
+  "robust pitch -1 st | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust pitch -1 st | suno_v5.5": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "suno",
+   "unknown decoder": 0.1,
+   "named as": {},
+   "base at (unknown)": [
+    "188.77 Hz 2",
+    "188.78 Hz 1",
+    "47.19 Hz 1"
+   ]
+  },
+  "robust pitch -1 st | minimax3": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": null,
+   "unknown decoder": 0.325,
+   "named as": {},
+   "base at (unknown)": [
+    "81.30 Hz 4",
+    "650.40 Hz 3",
+    "650.39 Hz 2"
+   ]
+  },
+  "robust pitch +1 st | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust pitch +1 st | suno_v5.5": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "suno",
+   "unknown decoder": 0.175,
+   "named as": {},
+   "base at (unknown)": [
+    "52.97 Hz 4",
+    "211.90 Hz 2",
+    "211.89 Hz 1"
+   ]
+  },
+  "robust pitch +1 st | minimax3": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": null,
+   "unknown decoder": 0.275,
+   "named as": {},
+   "base at (unknown)": [
+    "730.05 Hz 4",
+    "730.04 Hz 3",
+    "730.07 Hz 2"
+   ]
+  },
+  "robust tempo +5% | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust tempo +5% | suno_v5.5": {
+   "named": 0.075,
+   "right among named": 1.0,
+   "named wrong": 0.0,
+   "family": "suno",
+   "unknown decoder": 0.0,
+   "named as": {
+    "brev / suno (199.998 Hz)": 3
+   },
+   "base at (unknown)": []
+  },
+  "robust tempo +5% | minimax3": {
+   "named": 0.025,
+   "right among named": 0.0,
+   "named wrong": 0.025,
+   "family": null,
+   "unknown decoder": 0.15,
+   "named as": {
+    "diffrhythm (21.533 Hz)": 1
+   },
+   "base at (unknown)": [
+    "689.06 Hz 5",
+    "689.07 Hz 1"
+   ]
+  },
+  "robust MP3 128k | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust MP3 128k | suno_v5.5": {
+   "named": 0.575,
+   "right among named": 0.8260869565217391,
+   "named wrong": 0.1,
+   "family": "suno",
+   "unknown decoder": 0.0,
+   "named as": {
+    "brev / suno (199.998 Hz)": 19,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 3,
+    "audioldm / mureka (100.003 Hz)": 1
+   },
+   "base at (unknown)": []
+  },
+  "robust MP3 128k | minimax3": {
+   "named": 0.075,
+   "right among named": 0.0,
+   "named wrong": 0.075,
+   "family": null,
+   "unknown decoder": 0.825,
+   "named as": {
+    "acestep (86.134 Hz)": 2,
+    "producer (1378.149 Hz)": 1
+   },
+   "base at (unknown)": [
+    "689.07 Hz 15",
+    "689.06 Hz 11",
+    "689.05 Hz 5"
+   ]
+  },
+  "robust Ogg 150k | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust Ogg 150k | suno_v5.5": {
+   "named": 0.6,
+   "right among named": 0.875,
+   "named wrong": 0.075,
+   "family": "suno",
+   "unknown decoder": 0.0,
+   "named as": {
+    "brev / suno (199.998 Hz)": 21,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 3
+   },
+   "base at (unknown)": []
+  },
+  "robust Ogg 150k | minimax3": {
+   "named": 0.05,
+   "right among named": 0.0,
+   "named wrong": 0.05,
+   "family": null,
+   "unknown decoder": 0.875,
+   "named as": {
+    "acestep (86.134 Hz)": 2
+   },
+   "base at (unknown)": [
+    "689.07 Hz 14",
+    "689.06 Hz 8",
+    "689.05 Hz 7"
+   ]
+  },
+  "robust EQ | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust EQ | suno_v5.5": {
+   "named": 0.65,
+   "right among named": 0.8846153846153846,
+   "named wrong": 0.075,
+   "family": "suno",
+   "unknown decoder": 0.0,
+   "named as": {
+    "brev / suno (199.998 Hz)": 23,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 3
+   },
+   "base at (unknown)": []
+  },
+  "robust EQ | minimax3": {
+   "named": 0.1,
+   "right among named": 0.0,
+   "named wrong": 0.1,
+   "family": null,
+   "unknown decoder": 0.775,
+   "named as": {
+    "acestep (86.134 Hz)": 4
+   },
+   "base at (unknown)": [
+    "689.07 Hz 13",
+    "689.06 Hz 12",
+    "689.05 Hz 4"
+   ]
+  },
+  "robust noise 30 dB | udio": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": "udio",
+   "unknown decoder": 0.0,
+   "named as": {},
+   "base at (unknown)": []
+  },
+  "robust noise 30 dB | suno_v5.5": {
+   "named": 0.3,
+   "right among named": 0.8333333333333334,
+   "named wrong": 0.05,
+   "family": "suno",
+   "unknown decoder": 0.0,
+   "named as": {
+    "brev / suno (199.998 Hz)": 10,
+    "elevenlabs / musicgen / songgen (50.000 Hz)": 2
+   },
+   "base at (unknown)": []
+  },
+  "robust noise 30 dB | minimax3": {
+   "named": 0.0,
+   "right among named": 0.0,
+   "named wrong": 0.0,
+   "family": null,
+   "unknown decoder": 0.375,
+   "named as": {},
+   "base at (unknown)": [
+    "689.07 Hz 6",
+    "689.06 Hz 5",
+    "689.05 Hz 4"
+   ]
+  },
+  "fresh44 real songs": {
+   "named": 0.002652519893899204,
+   "right among named": 0.0,
+   "named wrong": 0.002652519893899204,
+   "family": null,
+   "unknown decoder": 0.010610079575596816,
+   "named as": {
+    "stableaudio (172.265 Hz)": 1
+   },
+   "base at (unknown)": [
+    "1000.04 Hz 1",
+    "342.89 Hz 1",
+    "436.82 Hz 1"
+   ]
+  }
+ },
+ "summary": {
+  "cv named": 0.20678200692041523,
+  "cv right among named": 0.9504685408299867,
+  "new known: named": 0.31911532385466035,
+  "new known: right among named": 0.801980198019802,
+  "never seen (logo): named wrong": 0.011211072664359861,
+  "never seen (MiniMax + YuE2): named wrong": 0.0660377358490566
+ },
+ "checks": {
+  "(1) cv named >= 50%": false,
+  "(2) new known: >= 90% of named right, >= 50% named": false,
+  "(3) never seen: <= 20% named wrong": true
+ },
+ "verdict": "most like stays"
+}
